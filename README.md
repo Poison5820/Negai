@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-4.11.23-FF80AB?style=flat-square" alt="Version 4.11.23" />
+  <img src="https://img.shields.io/badge/version-4.11.24-FF80AB?style=flat-square" alt="Version 4.11.24" />
   <img src="https://img.shields.io/badge/package-app.negai.player-00B8D4?style=flat-square" alt="Package ID" />
   <img src="https://img.shields.io/badge/platform-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Platform" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -26,7 +26,7 @@
 
 ## Overview
 
-**Negai** is a modern, flagship-grade Android 4K video player engineered for anime enthusiasts and cinema purists. It combines a native **Vulkan 1.1 (`SPIR-V`)** and **OpenGL ES 3.1 (`FP16`)** compute video pipeline, **Anime4K** + **ArtCNN C4F16** + **AMD FSR 1.0** + **Qualcomm SGSR v1** + **16-bit Debanding**, **10-frame Lookahead MEMC** (**RIFE v4.22-lite** & **OpenCV DIS L5–L3 Bidirectional Optical Flow**), mobile **Adaptive Sync (`VRR / LFC`)**, natural **4K HDR10 / Dolby Vision**, zero-allocation **MIT KEMAR HRTF** spatial audio, refractive **Liquid & Frosted Glass** interfaces, **120+ world languages** for automatic track pairing, and direct **TorrServer P2P** streaming — with zero ads and zero tracking.
+**Negai** is a modern, flagship-grade Android 4K video player engineered for anime enthusiasts and cinema purists. It combines a native **Vulkan 1.1 (`SPIR-V`)** and **OpenGL ES 3.1 (`FP16`)** compute video pipeline, **Anime4K** + **ArtCNN C4F16** + **AMD FSR 1.0** + **Qualcomm SGSR v1** + **16-bit Debanding**, **10-frame Lookahead MEMC** (**RIFE v4.22-lite** & **OpenCV DIS L5–L2 Bidirectional Optical Flow**), mobile **Adaptive Sync (`VRR / LFC`)**, natural **4K HDR10 / Dolby Vision**, zero-allocation **MIT KEMAR HRTF** spatial audio, refractive **Liquid & Frosted Glass** interfaces, **120+ world languages** for automatic track pairing, and direct **TorrServer P2P** streaming — with zero ads and zero tracking.
 
 ---
 
@@ -42,11 +42,11 @@ Install and update Negai automatically via **Obtainium** or download the univers
 
 ---
 
-## ✨ What's New in Release 4.11.23
+## ✨ What's New in Release 4.11.24
 
-- **Edge-Aware 4-Candidate Flow Upsampling, Crisp Thin Arcs & Sub-6 ms 1080p Optical Flow (`v4.11.23`)**: Eliminated dark jagged notches and 12×12 block breakup along moving rings, beams, and silhouettes via motion-compensated 4-candidate flow upsampling; preserved full thin-line velocity via center-heavy bilateral smoothing; expanded SoftSplat coverage for `dupSpan = 2` anime swings; and cut 1080p GPU flow time below 6.0 ms via rational color edge-stopping, 13-tap checkerboard patches, and zero-delta atomic culling.
-- **Silhouette-Clean DIS Optical Flow & Pinhole Inpainting (`v4.11.22`)**: Eliminated motion halo bleed onto flat static backgrounds via DC brightness anchoring, compact `3×3` coarse patches, and RGB color-guided coarse upsampling + Charbonnier edge-stopping; removed stretched SoftSplat zero-pinholes via shared-memory hole inpainting; and fixed false double-exposure on high-contrast beams.
-- **Hole-Free SoftSplat & Flat-Interior Motion Lock (`v4.11.21`)**: Replaced sparse midpoint gathering with exact bilinear Shared-Memory SoftSplat to eliminate diagonal Swiss-cheese motion holes, guarded flat `L4`/`L3` anime interiors against zero-vector snapping, and restored 3×3 edge-preserving bilateral flow smoothing.
+- **True OpenCV DIS `L5–L2` (`320×180`), Single-Pass SoftSplat & Clean Bilinear Synthesis (`v4.11.24`)**: Doubled the optical flow motion grid to `320×180` (`L2`) with strided `4×4` patch search, overlapping patch densification, and coupled brightness-constancy + gradient-smoothness variational refinement; replaced tiled halo splatting with single-pass unlimited-range forward SoftSplat and pinhole filling; and restored continuous bilinear frame synthesis to eliminate blocky steps on wide-aspect cinema.
+- **Crisp Thin Arcs & Sub-6 ms 1080p Optical Flow Optimizations (`v4.11.23`)**: Preserved thin-line motion velocity via center-heavy bilateral smoothing, prevented fast anime swings from clipping on held frame pairs, and accelerated optical flow passes using rational color edge-stopping and zero-delta atomic culling.
+- **Silhouette-Clean DIS Optical Flow & Pinhole Inpainting (`v4.11.22`)**: Eliminated motion halo bleed onto flat static backgrounds via DC brightness anchoring and RGB color-guided edge-stopping, removed stretched SoftSplat zero-pinholes, and fixed false double-exposure on high-contrast beams.
 
 ---
 
@@ -60,7 +60,7 @@ Install and update Negai automatically via **Obtainium** or download the univers
   - **ArtCNN C4F16 (`MIT`)**: Compact 2× neural anime upscaler running in FP16 on Vulkan 1.1 Compute with lazy GPU tensor allocation for crisp contour restoration.
   - **AMD FidelityFX Super Resolution 1.0 (`EASU + RCAS`) & Qualcomm SGSR v1 (`BSD-3-Clause`)**: Choose between 2-pass elliptical Lanczos2 + RCAS or ultra-fast single-pass 12-tap directional mobile upscaling for cinema, series, and 3D CGI.
   - **Asynchronous GPU Style Probe (`Auto`)**: Classifies cel-shaded animation vs live-action gradients on the GPU with zero pipeline stalls (`Auto → Anime4K / AMD FSR`).
-- **10-Frame Lookahead MEMC (`RIFE v4.22-lite` & `OpenCV DIS L5–L3 Bidirectional Optical Flow`)**: Ahead-of-time decoder FIFO with exact `1s / 2s / 3s` anime cadence detection, double-buffered RIFE neural flow with 2-chunk scheduling at `>= 85 Hz`, and coarse-to-fine OpenCV DIS (`L5 → L4 → L3`, `160×90`) bidirectional optical flow with Charbonnier variational smoothing, pre-blurred forward-backward consistency masking, continuous bilinear synthesis, and crisp scene-cut snapping (`×2 / 60 FPS / Max Hz`), plus interactive **Split Compare** slider and **0ms instant live & paused redraws**.
+- **10-Frame Lookahead MEMC (`RIFE v4.22-lite` & `OpenCV DIS L5–L2 Bidirectional Optical Flow`)**: Ahead-of-time decoder FIFO with exact `1s / 2s / 3s` anime cadence detection, double-buffered RIFE neural flow with 2-chunk scheduling at `>= 85 Hz`, and coarse-to-fine OpenCV DIS (`L5 → L4 → L3 → L2`, `320×180`) bidirectional strided-patch optical flow with overlap densification, brightness-guided Charbonnier variational refinement, single-pass SoftSplat, continuous bilinear synthesis, and crisp scene-cut snapping (`×2 / 60 FPS / Max Hz`), plus interactive **Split Compare** slider and **0ms instant live & paused redraws**.
 
 ### 2. Adaptive Display Sync (`VRR / LFC`), 4K HDR/DV & Transport Formats
 - **Mobile Adaptive Sync (`VRR / LFC`) & Hybrid `VFR` Tracking**: Classifies your screen panel (`LTPO ARR`, `Multi-Hz Seamless VRR`, `Multi-Hz LFC`, or `Fixed 60 Hz`), locks onto peak harmonic refresh containers (such as `120 Hz` `5×` for `23.976 fps`) to eliminate `3:2 pulldown` judder and OLED mode-switch gamma flicker, and tracks hybrid anime `VFR` transitions (`23.976 ↔ 59.94 ↔ 29.97 fps`) in real time.
