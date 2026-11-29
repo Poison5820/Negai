@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-4.12.0-FF80AB?style=flat-square" alt="Version 4.12.0" />
+  <img src="https://img.shields.io/badge/version-4.12.4-FF80AB?style=flat-square" alt="Version 4.12.4" />
   <img src="https://img.shields.io/badge/package-app.negai.player-00B8D4?style=flat-square" alt="Package ID" />
   <img src="https://img.shields.io/badge/platform-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Platform" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -42,11 +42,11 @@ Install and update Negai automatically via **Obtainium** or download the univers
 
 ---
 
-## ✨ What's New in Release 4.12.0
+## ✨ What's New in Release 4.12.4
 
+- **Vulkan L2 Specialization & Optical Flow Flat-Interior Fill (`v4.12.1`–`v4.12.4`)**: Eliminated interior motion dropout pockets inside large flat-shaded anime objects (such as palms and mallets) without introducing dark-smoke artifacts across Vulkan `1.1` and OpenGL ES `3.1`, specialized the `L2` DIS search pipeline (`VkSpecializationInfo`) with streamlined patch densification for lower GPU frame times, and fixed `Stream HUD` overlap on compact landscape screens.
+- **Vulkan Paused Redraw for `BT.2390` & Color Engine (`v4.12.2`)**: Fixed paused-frame updates in Vulkan `1.1` so changing the `BT.2390` HDR → SDR peak luminance (`100–500 nits`) or Color Engine presets/sliders refreshes the frame immediately without unpausing.
 - **Real-Time Color Engine & Configurable HDR → SDR Peak (`v4.12.0`)**: Added live brightness, contrast, saturation, gamma, and luma-preserving color temperature grading fused into the final Vulkan `1.1` and OpenGL ES `3.1` `present_fp16` shader pass, instant viewing presets (`Neutral`, `Vivid`, `Cinema`, `Anime+`, `Night`, `Custom`), `100–500 nits` configurable `BT.2390` target luminance, and Before | After Split Compare while keeping zero-overhead `DIRECT_HWC` paths in neutral mode.
-- **Compact FPS / Hz Corner Indicator & Symmetrical Cutout HUD (`v4.11.30`)**: Added a toggleable single-line frame rate and display refresh badge in the HUD settings, symmetric display-cutout clearance around front cameras and corners, font-scale-safe control heights, neutral subtitle scaling, localized size/delay labels, and responsive in-window modal dropdowns.
-- **Aperture-Stabilized Flow, Static Halo Suppression & Full GLES 3.1 Parity (`v4.11.29`)**: Added proportional Levenberg-Marquardt damping, static-background leak suppression, 10-int foreground-boosted SoftSplat (`12×12` 3×3/5×5 hole fill), L2-only variational smoothing (`24` dispatches), and brought the full OpenCV DIS `L5–L2` + speed heatmap pipeline to OpenGL ES 3.1.
 
 ---
 
