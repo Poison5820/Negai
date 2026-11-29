@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-4.11.30-FF80AB?style=flat-square" alt="Version 4.11.30" />
+  <img src="https://img.shields.io/badge/version-4.12.0-FF80AB?style=flat-square" alt="Version 4.12.0" />
   <img src="https://img.shields.io/badge/package-app.negai.player-00B8D4?style=flat-square" alt="Package ID" />
   <img src="https://img.shields.io/badge/platform-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Platform" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -42,11 +42,11 @@ Install and update Negai automatically via **Obtainium** or download the univers
 
 ---
 
-## ✨ What's New in Release 4.11.30
+## ✨ What's New in Release 4.12.0
 
+- **Real-Time Color Engine & Configurable HDR → SDR Peak (`v4.12.0`)**: Added live brightness, contrast, saturation, gamma, and luma-preserving color temperature grading fused into the final Vulkan `1.1` and OpenGL ES `3.1` `present_fp16` shader pass, instant viewing presets (`Neutral`, `Vivid`, `Cinema`, `Anime+`, `Night`, `Custom`), `100–500 nits` configurable `BT.2390` target luminance, and Before | After Split Compare while keeping zero-overhead `DIRECT_HWC` paths in neutral mode.
 - **Compact FPS / Hz Corner Indicator & Symmetrical Cutout HUD (`v4.11.30`)**: Added a toggleable single-line frame rate and display refresh badge in the HUD settings, symmetric display-cutout clearance around front cameras and corners, font-scale-safe control heights, neutral subtitle scaling, localized size/delay labels, and responsive in-window modal dropdowns.
 - **Aperture-Stabilized Flow, Static Halo Suppression & Full GLES 3.1 Parity (`v4.11.29`)**: Added proportional Levenberg-Marquardt damping, static-background leak suppression, 10-int foreground-boosted SoftSplat (`12×12` 3×3/5×5 hole fill), L2-only variational smoothing (`24` dispatches), and brought the full OpenCV DIS `L5–L2` + speed heatmap pipeline to OpenGL ES 3.1.
-- **Coarse-to-Fine Flow Smoothing, Fast-Limb Preservation & Foreground Splat Priority (`v4.11.28`)**: Prevented fast flat-shaded hands and limbs from collapsing to zero flow, ran brightness-guided variational smoothing across `L5 → L4 → L3 → L2` to eliminate block dropouts on shrinking outer rings, prioritized moving foreground layers in SoftSplat scatter, and added a Lab-only ADB test trigger for reproducible `2×2 PNG` captures.
 
 ---
 
