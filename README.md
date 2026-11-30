@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-4.12.5-FF80AB?style=flat-square" alt="Version 4.12.5" />
+  <img src="https://img.shields.io/badge/version-4.12.6-FF80AB?style=flat-square" alt="Version 4.12.6" />
   <img src="https://img.shields.io/badge/package-app.negai.player-00B8D4?style=flat-square" alt="Package ID" />
   <img src="https://img.shields.io/badge/platform-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Platform" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -42,8 +42,9 @@ Install and update Negai automatically via **Obtainium** or download the univers
 
 ---
 
-## ✨ What's New in Release 4.12.5
+## ✨ What's New in Release 4.12.6
 
+- **Embedded MKV ASS/SSA & Font Attachments (`v4.12.6`)**: Extended the native `libass` subtitle renderer to embedded MKV ASS/SSA tracks with live packet streaming and automatic extraction of MKV-attached TTF/OTF/TTC fonts.
 - **Native ASS/SSA Subtitle Renderer (`v4.12.5`)**: Added a native `libass` subtitle rendering engine with full typesetting, positioning, vector drawings, animations, karaoke highlights, and complex CJK/RTL shaping via HarfBuzz and SheenBidi (zero LGPL dependencies), plus a quick toggle in Subtitle Settings.
 - **Vulkan L2 Specialization & Optical Flow Flat-Interior Fill (`v4.12.1`–`v4.12.4`)**: Eliminated interior motion dropout pockets inside large flat-shaded anime objects (such as palms and mallets) without introducing dark-smoke artifacts across Vulkan `1.1` and OpenGL ES `3.1`, specialized the `L2` DIS search pipeline (`VkSpecializationInfo`) with streamlined patch densification for lower GPU frame times, and fixed `Stream HUD` overlap on compact landscape screens.
 - **Vulkan Paused Redraw for `BT.2390` & Color Engine (`v4.12.2`)**: Fixed paused-frame updates in Vulkan `1.1` so changing the `BT.2390` HDR → SDR peak luminance (`100–500 nits`) or Color Engine presets/sliders refreshes the frame immediately without unpausing.
