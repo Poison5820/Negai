@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-4.12.6-FF80AB?style=flat-square" alt="Version 4.12.6" />
+  <img src="https://img.shields.io/badge/version-4.12.10-FF80AB?style=flat-square" alt="Version 4.12.10" />
   <img src="https://img.shields.io/badge/package-app.negai.player-00B8D4?style=flat-square" alt="Package ID" />
   <img src="https://img.shields.io/badge/platform-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Platform" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -42,13 +42,15 @@ Install and update Negai automatically via **Obtainium** or download the univers
 
 ---
 
-## ✨ What's New in Release 4.12.6
+## ✨ What's New in Release 4.12.8
 
+- **UI & Glass Optics Performance Optimization (`v4.12.8`)**: Eliminated scroll-time offscreen FBO allocations, isolated Theme Preview glass updates from parent scroll, throttled live video glass sampling for modals/HUD without removing any Liquid or Frosted Glass effects, and isolated Vulkan backdrop frame versions from HUD recomposition.
+- **Dual Subtitles (Top + Bottom Simultaneously, `v4.12.7`)**: Display two independent subtitle tracks at once (e.g., native `libass` bottom track + translated/learning top track from external files or embedded MKV `ASS/SRT/VTT`), with separate font preset (`Sans / Serif / Mono`), scale, color, top margin, and independent delay.
+- **Interactive Tap-on-Word Lookup (`v4.12.7`)**: Tap any word in a subtitle to auto-pause playback and open a glassmorphic lookup card with selectable word chips (including CJK), full sentence + parallel bilingual line, **Copy Word**, **Copy Line**, and **Translate** actions, automatically resuming playback when dismissed.
 - **Embedded MKV ASS/SSA & Font Attachments (`v4.12.6`)**: Extended the native `libass` subtitle renderer to embedded MKV ASS/SSA tracks with live packet streaming and automatic extraction of MKV-attached TTF/OTF/TTC fonts.
 - **Native ASS/SSA Subtitle Renderer (`v4.12.5`)**: Added a native `libass` subtitle rendering engine with full typesetting, positioning, vector drawings, animations, karaoke highlights, and complex CJK/RTL shaping via HarfBuzz and SheenBidi (zero LGPL dependencies), plus a quick toggle in Subtitle Settings.
 - **Vulkan L2 Specialization & Optical Flow Flat-Interior Fill (`v4.12.1`–`v4.12.4`)**: Eliminated interior motion dropout pockets inside large flat-shaded anime objects (such as palms and mallets) without introducing dark-smoke artifacts across Vulkan `1.1` and OpenGL ES `3.1`, specialized the `L2` DIS search pipeline (`VkSpecializationInfo`) with streamlined patch densification for lower GPU frame times, and fixed `Stream HUD` overlap on compact landscape screens.
-- **Vulkan Paused Redraw for `BT.2390` & Color Engine (`v4.12.2`)**: Fixed paused-frame updates in Vulkan `1.1` so changing the `BT.2390` HDR → SDR peak luminance (`100–500 nits`) or Color Engine presets/sliders refreshes the frame immediately without unpausing.
-- **Real-Time Color Engine & Configurable HDR → SDR Peak (`v4.12.0`)**: Added live brightness, contrast, saturation, gamma, and luma-preserving color temperature grading fused into the final Vulkan `1.1` and OpenGL ES `3.1` `present_fp16` shader pass, instant viewing presets (`Neutral`, `Vivid`, `Cinema`, `Anime+`, `Night`, `Custom`), `100–500 nits` configurable `BT.2390` target luminance, and Before | After Split Compare while keeping zero-overhead `DIRECT_HWC` paths in neutral mode.
+- **Real-Time Color Engine & Configurable HDR → SDR Peak (`v4.12.0` / `v4.12.2`)**: Added live brightness, contrast, saturation, gamma, and luma-preserving color temperature grading fused into `present_fp16` (Vulkan `1.1` + OpenGL ES `3.1`) with instant paused redraws, viewing presets, `100–500 nits` `BT.2390` target luminance, and Before | After Split Compare while keeping zero-overhead `DIRECT_HWC` paths in neutral mode.
 
 ---
 
