@@ -1,0 +1,28 @@
+Negai Player — Proprietary Software License
+
+Copyright (c) 2026 Negai Player (Poison5820). All Rights Reserved.
+
+1. License Grant (Binary Releases)
+Official compiled releases of Negai Player distributed through GitHub Releases
+(https://github.com/Poison5820/Negai) or Google Play are provided for personal,
+non-commercial use on compatible Android devices.
+
+2. Restrictions
+Unless expressly authorized in writing by the copyright holder:
+- You may not redistribute, resell, sublicense, or mirror Negai Player source code
+  or proprietary assets as your own product.
+- You may not decompile, disassemble, reverse-engineer, bypass licensing or
+  feature gates, or create unauthorized modified builds of Negai Player.
+
+3. Third-Party Open-Source Components
+Negai Player incorporates and distributes open-source libraries, shader ports, and
+model weights developed by their respective authors. Those components are NOT
+licensed under this proprietary agreement; they remain governed by their own
+open-source licenses, whose full texts and attributions are located in the
+`licenses/` directory of this repository and in the in-app "Open-Source Licenses"
+screen.
+
+4. Disclaimer
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
