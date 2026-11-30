@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/версия-4.12.4-FF80AB?style=flat-square" alt="Версия 4.12.4" />
+  <img src="https://img.shields.io/badge/версия-4.12.5-FF80AB?style=flat-square" alt="Версия 4.12.5" />
   <img src="https://img.shields.io/badge/пакет-app.negai.player-00B8D4?style=flat-square" alt="Пакет приложения" />
   <img src="https://img.shields.io/badge/платформа-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Платформа" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -42,8 +42,9 @@
 
 ---
 
-## ✨ Что нового в релизе 4.12.4
+## ✨ Что нового в релизе 4.12.5
 
+- **Нативный рендер субтитров ASS/SSA (`v4.12.5`)**: Добавлен нативный движок `libass` для внешних ASS/SSA-субтитров с полной поддержкой тайпсеттинга, позиционирования, векторной графики, анимаций, караоке и сложной письменности (HarfBuzz + SheenBidi без LGPL-зависимостей), а также переключатель в настройках субтитров.
 - **Специализация Vulkan L2 и доработка Optical Flow / HUD (`v4.12.1`–`v4.12.4`)**: Устранены провалы движения внутри крупных однотонных объектов (ладони, молотки) в Optical Flow на Vulkan `1.1` и OpenGL ES `3.1` без артефактов на тёмном дыме, добавлена специализация прохода `L2` (`VkSpecializationInfo`) с облегчённым смешиванием патчей, а также исправлено перекрытие панели «Монитор потока» на компактных экранах.
 - **Обновление кадра на паузе в Vulkan для `BT.2390` и Color Engine (`v4.12.2`)**: Исправлено мгновенное обновление кадра на паузе в Vulkan `1.1` при изменении целевой яркости `BT.2390` HDR → SDR (`100–500 нит`) и пресетов/ползунков цветокоррекции.
 - **Цветовой движок реального времени и настройка пика BT.2390 (`v4.12.0`)**: Добавлена живая цветокоррекция (яркость, контраст, насыщенность, гамма и цветовая температура с сохранением яркости) прямо в финальном проходе `present_fp16` на Vulkan `1.1` и OpenGL ES `3.1`, быстрые профили («Нейтральный», «Насыщенный», «Кино», «Аниме+», «Ночной», «Свой»), выбор целевой яркости HDR → SDR `100–500 нит` и сравнение До | После при нулевой нагрузке `DIRECT_HWC` в нейтральном режиме.
@@ -164,5 +165,9 @@
 - **RIFE / Practical-RIFE (MIT License)**: Архитектура нейросетевой интерполяции кадров на базе [megvii-research/ECCV2022-RIFE](https://github.com/megvii-research/ECCV2022-RIFE) и [hzwer/Practical-RIFE](https://github.com/hzwer/Practical-RIFE) (Copyright © 2020–2024 Megvii Research & Zhewei Huang). Конвертированные веса модели (`negai_rife_v422_lite_fp16.bin` и legacy `negai_rife_v426_fp16.bin`) распространяются по лицензии MIT в репозитории [Poison5820/Negai](https://github.com/Poison5820/Negai). См. [`LICENSE_RIFE.txt`](LICENSE_RIFE.txt).
 - **MIT KEMAR HRTF (MIT License)**: Бинауральные импульсные характеристики пространственного звука на базе набора [MIT Media Lab KEMAR HRTF](https://sound.media.mit.edu/resources/KEMAR.html) (Bill Gardner & Keith Martin). См. [`LICENSE_MIT_KEMAR_HRTF.txt`](LICENSE_MIT_KEMAR_HRTF.txt).
 - **FFmpeg (GNU LGPL v2.1+)**: Многоканальное программное декодирование звука через расширение AndroidX Media3 без компонентов под лицензией GPL. См. [`LICENSE_FFMPEG.txt`](LICENSE_FFMPEG.txt).
+- **libass (ISC License)**: Нативный рендерер разметки и тайпсеттинга субтитров ASS/SSA (`libass 0.17.5`) с системным провайдером шрифтов Android. См. [`LICENSE_LIBASS.txt`](LICENSE_LIBASS.txt).
+- **FreeType (FreeType License / FTL)**: Движок растеризации глифов и метрик шрифтов (`freetype 2.14.3`). Portions of this software are copyright © 2026 The FreeType Project (www.freetype.org). All rights reserved. См. [`LICENSE_FREETYPE.txt`](LICENSE_FREETYPE.txt).
+- **HarfBuzz (MIT License)**: Движок сложного шейпинга OpenType (`harfbuzz 15.2.0`). См. [`LICENSE_HARFBUZZ.txt`](LICENSE_HARFBUZZ.txt).
+- **SheenBidi (Apache License 2.0) и Unicode BidiBrackets**: Реализация алгоритма Unicode Bidirectional Algorithm (`SheenBidi v2.9.0`) для собственного FriBidi-совместимого слоя с таблицей скобок из Unicode `BidiBrackets.txt` (Unicode License v3). См. [`LICENSE_SHEENBIDI.txt`](LICENSE_SHEENBIDI.txt).
 - **AndroidX Media3 (Apache License 2.0)**: Мультимедийный стек воспроизведения от компании Google LLC.
 - **AndroidLiquidGlass (Backdrop & Capsule, Apache License 2.0)**: Физическое преломление стеклянных поверхностей и непрерывная геометрия капсул на базе [Kyant0/AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass).

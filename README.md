@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-4.12.4-FF80AB?style=flat-square" alt="Version 4.12.4" />
+  <img src="https://img.shields.io/badge/version-4.12.5-FF80AB?style=flat-square" alt="Version 4.12.5" />
   <img src="https://img.shields.io/badge/package-app.negai.player-00B8D4?style=flat-square" alt="Package ID" />
   <img src="https://img.shields.io/badge/platform-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Platform" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -42,8 +42,9 @@ Install and update Negai automatically via **Obtainium** or download the univers
 
 ---
 
-## ✨ What's New in Release 4.12.4
+## ✨ What's New in Release 4.12.5
 
+- **Native ASS/SSA Subtitle Renderer (`v4.12.5`)**: Added a native `libass` subtitle rendering engine with full typesetting, positioning, vector drawings, animations, karaoke highlights, and complex CJK/RTL shaping via HarfBuzz and SheenBidi (zero LGPL dependencies), plus a quick toggle in Subtitle Settings.
 - **Vulkan L2 Specialization & Optical Flow Flat-Interior Fill (`v4.12.1`–`v4.12.4`)**: Eliminated interior motion dropout pockets inside large flat-shaded anime objects (such as palms and mallets) without introducing dark-smoke artifacts across Vulkan `1.1` and OpenGL ES `3.1`, specialized the `L2` DIS search pipeline (`VkSpecializationInfo`) with streamlined patch densification for lower GPU frame times, and fixed `Stream HUD` overlap on compact landscape screens.
 - **Vulkan Paused Redraw for `BT.2390` & Color Engine (`v4.12.2`)**: Fixed paused-frame updates in Vulkan `1.1` so changing the `BT.2390` HDR → SDR peak luminance (`100–500 nits`) or Color Engine presets/sliders refreshes the frame immediately without unpausing.
 - **Real-Time Color Engine & Configurable HDR → SDR Peak (`v4.12.0`)**: Added live brightness, contrast, saturation, gamma, and luma-preserving color temperature grading fused into the final Vulkan `1.1` and OpenGL ES `3.1` `present_fp16` shader pass, instant viewing presets (`Neutral`, `Vivid`, `Cinema`, `Anime+`, `Night`, `Custom`), `100–500 nits` configurable `BT.2390` target luminance, and Before | After Split Compare while keeping zero-overhead `DIRECT_HWC` paths in neutral mode.
@@ -164,5 +165,9 @@ Install and update Negai automatically via **Obtainium** or download the univers
 - **RIFE / Practical-RIFE (MIT License)**: Neural frame interpolation architecture based on [megvii-research/ECCV2022-RIFE](https://github.com/megvii-research/ECCV2022-RIFE) and [hzwer/Practical-RIFE](https://github.com/hzwer/Practical-RIFE) (Copyright © 2020–2024 Megvii Research & Zhewei Huang). Converted model weights (`negai_rife_v422_lite_fp16.bin` and legacy `negai_rife_v426_fp16.bin`) are distributed under the MIT License in [Poison5820/Negai](https://github.com/Poison5820/Negai). See [`LICENSE_RIFE.txt`](LICENSE_RIFE.txt).
 - **MIT KEMAR HRTF (MIT License)**: Binaural spatial audio impulse responses derived from the [MIT Media Lab KEMAR HRTF Dataset](https://sound.media.mit.edu/resources/KEMAR.html) (Bill Gardner & Keith Martin). See [`LICENSE_MIT_KEMAR_HRTF.txt`](LICENSE_MIT_KEMAR_HRTF.txt).
 - **FFmpeg (GNU LGPL v2.1+)**: Multichannel software audio decoding via AndroidX Media3 extension compiled strictly without GPL modules. See [`LICENSE_FFMPEG.txt`](LICENSE_FFMPEG.txt).
+- **libass (ISC License)**: Native ASS/SSA subtitle layout and typesetting renderer (`libass 0.17.5`) using an Android system font provider. See [`LICENSE_LIBASS.txt`](LICENSE_LIBASS.txt).
+- **FreeType (FreeType License / FTL)**: Glyph rasterizer and outline/metric engine (`freetype 2.14.3`). Portions of this software are copyright © 2026 The FreeType Project (www.freetype.org). All rights reserved. See [`LICENSE_FREETYPE.txt`](LICENSE_FREETYPE.txt).
+- **HarfBuzz (MIT License)**: OpenType complex-script text shaping engine (`harfbuzz 15.2.0`). See [`LICENSE_HARFBUZZ.txt`](LICENSE_HARFBUZZ.txt).
+- **SheenBidi (Apache License 2.0) & Unicode BidiBrackets**: Unicode Bidirectional Algorithm (`SheenBidi v2.9.0`) backing our in-house FriBidi-API shim, with bracket pairing table derived from Unicode `BidiBrackets.txt` (Unicode License v3). See [`LICENSE_SHEENBIDI.txt`](LICENSE_SHEENBIDI.txt).
 - **AndroidX Media3 (Apache License 2.0)**: Core media playback framework by Google LLC.
 - **AndroidLiquidGlass (Backdrop & Capsule, Apache License 2.0)**: Real-time lens refraction and continuous superellipse geometry by [Kyant0/AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass).
