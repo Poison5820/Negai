@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-4.12.18-FF80AB?style=flat-square" alt="Version 4.12.18" />
+  <img src="https://img.shields.io/badge/version-4.13.1-FF80AB?style=flat-square" alt="Version 4.13.1" />
   <img src="https://img.shields.io/badge/package-app.negai.player-00B8D4?style=flat-square" alt="Package ID" />
   <img src="https://img.shields.io/badge/platform-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Platform" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -42,8 +42,9 @@ Install and update Negai automatically via **Obtainium** or download the univers
 
 ---
 
-## ✨ What's New in Release 4.13.0
+## ✨ What's New in Release 4.13.1
 
+- **Opt-In Audio DSP+ Suite & AI HF Upscale (`NovaSR`, `v4.13.1`)**: Added **Dialogue Clarity (Free)** (5.1/7.1 center channel + vocal range boost), **Mono Downmix & Clickless L/R Balance (Free)**, **ITU-R BS.1770-4 LUFS Loudness Normalizer (★)**, and **AI HF Upscale `NovaSR` (★)** via an on-demand 223 KB ONNX model (`0 MB` APK bloat), plus M3 Expressive cyclic quick tiles and accurate Spectrum Inspector brickwall cutoff detection.
 - **Video Quality Suite (`present_fp16` Vulkan 1.1 & GLES 3.1, `v4.13.0`)**: Added strictly opt-in **CAS (Contrast Adaptive Sharpening)**, procedural **Perceptual Film Grain (~0.1 ms)**, single-pass **De-Halo / Anti-Ringing** preserving thin 1px anime ink lines, and **Smart Black Bar Auto-Crop** with temporal hysteresis (including Dolby Vision), while keeping zero-overhead `DIRECT_HWC` when disabled.
 
 - **UI & Glass Optics Performance Optimization (`v4.12.8`)**: Eliminated scroll-time offscreen FBO allocations, isolated Theme Preview glass updates from parent scroll, throttled live video glass sampling for modals/HUD without removing any Liquid or Frosted Glass effects, and isolated Vulkan backdrop frame versions from HUD recomposition.
