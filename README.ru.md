@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/версия-4.12.17-FF80AB?style=flat-square" alt="Версия 4.12.17" />
+  <img src="https://img.shields.io/badge/версия-4.12.18-FF80AB?style=flat-square" alt="Версия 4.12.18" />
   <img src="https://img.shields.io/badge/пакет-app.negai.player-00B8D4?style=flat-square" alt="Пакет приложения" />
   <img src="https://img.shields.io/badge/платформа-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Платформа" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -170,7 +170,7 @@
 - **MIT KEMAR HRTF (MIT License)**: Бинауральные импульсные характеристики пространственного звука на базе набора [MIT Media Lab KEMAR HRTF](https://sound.media.mit.edu/resources/KEMAR.html) (Bill Gardner & Keith Martin). См. [`licenses/LICENSE_MIT_KEMAR_HRTF.txt`](licenses/LICENSE_MIT_KEMAR_HRTF.txt).
 - **FFmpeg (GNU LGPL v2.1+)**: Многоканальное программное декодирование звука через расширение AndroidX Media3 без компонентов под лицензией GPL. См. [`licenses/LICENSE_FFMPEG.txt`](licenses/LICENSE_FFMPEG.txt).
 - **libass (ISC License)**: Нативный рендерер разметки и тайпсеттинга субтитров ASS/SSA (`libass 0.17.5`) с системным провайдером шрифтов Android. См. [`licenses/LICENSE_LIBASS.txt`](licenses/LICENSE_LIBASS.txt).
-- **Google ML Kit On-Device Translation (Apache-2.0 / Google APIs Terms)**: Опциональные офлайн-пакеты перевода субтитров и слов на устройстве. См. [`licenses/LICENSE_MLKIT_TRANSLATE.txt`](licenses/LICENSE_MLKIT_TRANSLATE.txt).
+- **Microsoft ONNX Runtime (MIT License)**: Единый 16 КБ-выровненный движок нейросетевого инференса (`onnxruntime-android 1.23.2`) для опциональных докачиваемых TTS-голосов и будущих нейро-модулей. См. [`licenses/LICENSE_ONNX_RUNTIME.txt`](licenses/LICENSE_ONNX_RUNTIME.txt).
 - **FreeType (FreeType License / FTL)**: Движок растеризации глифов и метрик шрифтов (`freetype 2.14.3`). Portions of this software are copyright © 2026 The FreeType Project (www.freetype.org). All rights reserved. См. [`licenses/LICENSE_FREETYPE.txt`](licenses/LICENSE_FREETYPE.txt).
 - **HarfBuzz (MIT License)**: Движок сложного шейпинга OpenType (`harfbuzz 15.2.0`). См. [`licenses/LICENSE_HARFBUZZ.txt`](licenses/LICENSE_HARFBUZZ.txt).
 - **SheenBidi (Apache License 2.0) и Unicode BidiBrackets**: Реализация алгоритма Unicode Bidirectional Algorithm (`SheenBidi v2.9.0`) для собственного FriBidi-совместимого слоя с таблицей скобок из Unicode `BidiBrackets.txt` (Unicode License v3). См. [`licenses/LICENSE_SHEENBIDI.txt`](licenses/LICENSE_SHEENBIDI.txt).
