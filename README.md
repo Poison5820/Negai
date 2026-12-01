@@ -42,7 +42,9 @@ Install and update Negai automatically via **Obtainium** or download the univers
 
 ---
 
-## ✨ What's New in Release 4.12.8
+## ✨ What's New in Release 4.13.0
+
+- **Video Quality Suite (`present_fp16` Vulkan 1.1 & GLES 3.1, `v4.13.0`)**: Added strictly opt-in **CAS (Contrast Adaptive Sharpening)**, procedural **Perceptual Film Grain (~0.1 ms)**, single-pass **De-Halo / Anti-Ringing** preserving thin 1px anime ink lines, and **Smart Black Bar Auto-Crop** with temporal hysteresis (including Dolby Vision), while keeping zero-overhead `DIRECT_HWC` when disabled.
 
 - **UI & Glass Optics Performance Optimization (`v4.12.8`)**: Eliminated scroll-time offscreen FBO allocations, isolated Theme Preview glass updates from parent scroll, throttled live video glass sampling for modals/HUD without removing any Liquid or Frosted Glass effects, and isolated Vulkan backdrop frame versions from HUD recomposition.
 - **Dual Subtitles (Top + Bottom Simultaneously, `v4.12.7`)**: Display two independent subtitle tracks at once (e.g., native `libass` bottom track + translated/learning top track from external files or embedded MKV `ASS/SRT/VTT`), with separate font preset (`Sans / Serif / Mono`), scale, color, top margin, and independent delay.
