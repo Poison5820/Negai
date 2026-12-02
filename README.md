@@ -38,7 +38,7 @@ Install and update Negai automatically via **Obtainium** or download the APK for
 - **Supported CPU ABIs**: `arm64-v8a`, `armeabi-v7a` (16 KB memory-page aligned)
 - **Minimum OS**: Android 8.0+ (API 26+; Android 10+ API 29 required for native Vulkan 1.1 zero-copy playback)
 - **Automatic Updates via Obtainium**: Tap the badge above or add `https://github.com/Poison5820/Negai` in [Obtainium](https://github.com/ImranR98/Obtainium).
-- **Release Notes & Privacy**: [GitHub Releases](https://github.com/Poison5820/Negai/releases) · [`PRIVACY.md`](PRIVACY.md)
+- **Release Notes & Privacy**: [GitHub Releases](https://github.com/Poison5820/Negai/releases) · [`PRIVACY.md`](PRIVACY.md) · [Web Privacy Policy](https://miracle-production.github.io/negai/privacy/)
 
 ---
 

@@ -1,9 +1,10 @@
 # Privacy Policy — Negai Media Player
 
 **Effective Date:** November 7, 2026  
-**Last Updated:** November 23, 2026  
+**Last Updated:** December 2, 2026  
+**Publisher:** Miracle Production  
 **Application Name:** Negai Media Player (`negai`)  
-**Public Privacy Policy URL:** [https://github.com/Poison5820/Negai/blob/main/PRIVACY.md](https://github.com/Poison5820/Negai/blob/main/PRIVACY.md)  
+**Public Privacy Policy URL:** [https://miracle-production.github.io/negai/privacy/](https://miracle-production.github.io/negai/privacy/)  
 **Source & Issue Tracker:** [https://github.com/Poison5820/Negai/issues](https://github.com/Poison5820/Negai/issues)
 
 ---
@@ -49,6 +50,7 @@ Negai requests only the minimum Android permissions strictly necessary to play y
 | **`INTERNET`** | Used strictly for **user-initiated** network actions: playing direct network streams (`http://`, `https://`, HLS `.m3u8`, DASH `.mpd`), connecting to a user-configured local or LAN **TorrServer** daemon (e.g., `http://127.0.0.1:8090`), and performing user-initiated P2P stream searches (including optional DNS-over-HTTPS resolution when enabled in Settings). Negai never transmits background telemetry or usage logs over the internet. |
 | **`MODIFY_AUDIO_SETTINGS`** | Used locally by the audio engine to configure spatial audio routing (3D HRTF binaural convolution and XTC speaker crosstalk cancellation), detect headphone/Bluetooth audio routing changes, and apply hardware `LoudnessEnhancer` volume boost. |
 | **`FOREGROUND_SERVICE`** & **`FOREGROUND_SERVICE_MEDIA_PLAYBACK`** | Used to keep media playback active in a standard Android `MediaSessionService` notification when using Picture-in-Picture (PiP) mode or when background audio playback is enabled by the user. |
+| **`POST_NOTIFICATIONS`** *(Android 13 / API 33+, requested on demand)* | Requested only when enabling Audio-Only playback so the system media playback notification can be displayed. |
 
 ---
 

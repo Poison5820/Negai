@@ -38,7 +38,7 @@
 - **Поддерживаемые архитектуры**: `arm64-v8a`, `armeabi-v7a` (выравнивание страниц памяти 16 КБ)
 - **Минимальная версия ОС**: Android 8.0+ (API 26+; для нативного zero-copy конвейера Vulkan 1.1 требуется Android 10+ API 29)
 - **Автообновления через Obtainium**: Нажмите на бейдж выше или добавьте `https://github.com/Poison5820/Negai` в [Obtainium](https://github.com/ImranR98/Obtainium).
-- **Описания релизов и приватность**: [GitHub Releases](https://github.com/Poison5820/Negai/releases) · [`PRIVACY.md`](PRIVACY.md)
+- **Описания релизов и приватность**: [GitHub Releases](https://github.com/Poison5820/Negai/releases) · [`PRIVACY.md`](PRIVACY.md) · [Политика конфиденциальности (веб)](https://miracle-production.github.io/negai/privacy/)
 
 ---
 
