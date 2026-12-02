@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-4.14.5-FF80AB?style=flat-square" alt="Version 4.14.5" />
+  <img src="https://img.shields.io/badge/version-4.14.6-FF80AB?style=flat-square" alt="Version 4.14.6" />
   <img src="https://img.shields.io/badge/package-app.negai.player-00B8D4?style=flat-square" alt="Package ID" />
   <img src="https://img.shields.io/badge/platform-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Platform" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -42,8 +42,10 @@ Install and update Negai automatically via **Obtainium** or download the APK for
 
 ---
 
-## What's New in Release 4.14.5
+## What's New in Release 4.14.6
 
+- **Offline Episode Caching & Cache Manager (`v4.14.6`)**: Download full episodes from network servers or torrents in one tap with pause/resume, configurable storage limits (`2 / 4 / 8 / 16 GB` or unlimited), a home-screen cache manager, and automatic offline playback.
+- **Jellyfin, Emby & Plex Watch Sync (`v4.14.6`)**: Enable in Settings to automatically send your playback position and watched status back to your media server.
 - **Progressive Swipe-Seek & Audio Waveform (`v4.14.5`)**: Choose between **Linear** and **Progressive** horizontal swipe-seek (with slide-down fine precision) in Gesture Settings, and optionally display a compact **Audio Waveform** above the seek bar for local videos.
 - **Video Bookmarks with Frame Preview (`v4.14.4`)**: Save favorite scenes with a thumbnail and optional note directly from the player—saved moments appear as gold pins on the seek bar for instant jump-back.
 - **Audio-Only & Screen-Off Listening (`v4.14.3`)**: Tap the headphones icon in the player to switch off video and keep listening with your screen off or while using other apps via media notification controls, with **Blackout OLED** and one-tap **Return to Video**.
@@ -106,8 +108,8 @@ Install and update Negai automatically via **Obtainium** or download the APK for
 - **`v4.12.x` & `v4.13.x` (Completed — Subtitles, Color Engine, Audio DSP+, Network & Scrobbling)**:
   - Native NDK `libass` subtitle renderer (`ASS/SSA`, MKV font attachments), dual subtitles, Tap-on-Word lookup, online subtitle search, VAD auto-sync, translation + Anki vocabulary, and local ONNX TTS voiceover;
   - Real-time Color Engine (`BT.2390` HDR→SDR, Before/After Split), Video Quality Suite (`CAS`, Film Grain, De-Halo, Smart Auto-Crop), Audio DSP+ (`Dialogue Clarity`, `LUFS`, `NovaSR`), **SMB/WebDAV/FTP/SFTP**, **Jellyfin/Emby/Plex**, and **Shikimori/AniList/MAL/Trakt** scrobbling.
-- **`v4.14.x` (Current — UX, Bookmarks, Audio Mode, Tablets & Backup)**:
-  - **Completed (`v4.14.0`–`v4.14.4`)**: Per-Folder & Series Profiles (`Negai Premium ★`), Up Next Preview Card, One-Tap Night Mode Macro, Audio-Only Screen-Off Mode, and Video Bookmarks with Frame Preview;
+- **`v4.14.x` (Current — UX, Bookmarks, Audio Mode, Offline Cache & Media Sync)**:
+  - **Completed (`v4.14.0`–`v4.14.6`)**: Per-Folder & Series Profiles (`Negai Premium ★`), Up Next Preview Card, One-Tap Night Mode Macro, Audio-Only Screen-Off Mode, Video Bookmarks with Frame Preview, Progressive Swipe-Seek & Audio Waveform, Offline Episode Caching & Cache Manager, and Jellyfin/Emby/Plex Watch-Progress Sync;
   - **Upcoming**: Audio Waveform Strip above the timeline + Linear/Progressive swipe-seek mode, adaptive Tablet & Foldable layouts, keyboard/mouse/gamepad/D-Pad navigation, GPU thermal step-down guard, and JSON backup/restore.
 - **`v5.0` (Google Play Release & Cross-GPU Polish)**:
   - Full Google Play (`com.negai.player`) release audit (Play Billing edge cases, 16 KB page alignment, Android 15/16 compliance, clean license verification);
