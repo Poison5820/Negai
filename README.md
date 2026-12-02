@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-4.14.4-FF80AB?style=flat-square" alt="Version 4.14.4" />
+  <img src="https://img.shields.io/badge/version-4.14.5-FF80AB?style=flat-square" alt="Version 4.14.5" />
   <img src="https://img.shields.io/badge/package-app.negai.player-00B8D4?style=flat-square" alt="Package ID" />
   <img src="https://img.shields.io/badge/platform-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Platform" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -42,8 +42,9 @@ Install and update Negai automatically via **Obtainium** or download the APK for
 
 ---
 
-## What's New in Release 4.14.4
+## What's New in Release 4.14.5
 
+- **Progressive Swipe-Seek & Audio Waveform (`v4.14.5`)**: Choose between **Linear** and **Progressive** horizontal swipe-seek (with slide-down fine precision) in Gesture Settings, and optionally display a compact **Audio Waveform** above the seek bar for local videos.
 - **Video Bookmarks with Frame Preview (`v4.14.4`)**: Save favorite scenes with a thumbnail and optional note directly from the player—saved moments appear as gold pins on the seek bar for instant jump-back.
 - **Audio-Only & Screen-Off Listening (`v4.14.3`)**: Tap the headphones icon in the player to switch off video and keep listening with your screen off or while using other apps via media notification controls, with **Blackout OLED** and one-tap **Return to Video**.
 - **One-Tap Night Mode Macro (`v4.14.2`)**: Toggle warm night colors, dialogue-friendly night sound, gentler subtitle brightness (`55% / 70% / 85%`), and ambient backlight off in a single tap, restoring your previous settings automatically when toggled off.
