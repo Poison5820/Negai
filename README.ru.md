@@ -179,3 +179,7 @@
 - **SheenBidi (Apache License 2.0) и Unicode BidiBrackets**: Реализация алгоритма Unicode Bidirectional Algorithm (`SheenBidi v2.9.0`) для собственного FriBidi-совместимого слоя с таблицей скобок из Unicode `BidiBrackets.txt` (Unicode License v3). См. [`licenses/LICENSE_SHEENBIDI.txt`](licenses/LICENSE_SHEENBIDI.txt).
 - **AndroidX Media3 (Apache License 2.0)**: Мультимедийный стек воспроизведения от компании Google LLC.
 - **AndroidLiquidGlass (Backdrop & Capsule, Apache License 2.0)**: Физическое преломление стеклянных поверхностей и непрерывная геометрия капсул на базе [Kyant0/AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass).
+- **Hierynomus SMBJ (Apache License 2.0)**: Клиент сетевых папок SMB2/SMB3 (`com.hierynomus:smbj`). См. [`licenses/LICENSE_SMBJ.txt`](licenses/LICENSE_SMBJ.txt).
+- **Bouncy Castle Crypto (`bcprov-jdk18on`, лицензия типа MIT)**: Криптографические примитивы для SMB2/SMB3 NTLM/AES-GCM на Android. См. [`licenses/LICENSE_BOUNCY_CASTLE.txt`](licenses/LICENSE_BOUNCY_CASTLE.txt).
+- **Apache Commons Net (Apache License 2.0)**: Клиент FTP/FTPS (`commons-net`). См. [`licenses/LICENSE_COMMONS_NET.txt`](licenses/LICENSE_COMMONS_NET.txt).
+- **JSch (`mwiede/jsch`, BSD-3-Clause License)**: Клиент SSH2/SFTP (`com.github.mwiede:jsch`). См. [`licenses/LICENSE_JSCH.txt`](licenses/LICENSE_JSCH.txt).

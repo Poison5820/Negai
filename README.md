@@ -178,3 +178,7 @@ Install and update Negai automatically via **Obtainium** or download the univers
 - **SheenBidi (Apache License 2.0) & Unicode BidiBrackets**: Unicode Bidirectional Algorithm (`SheenBidi v2.9.0`) backing our in-house FriBidi-API shim, with bracket pairing table derived from Unicode `BidiBrackets.txt` (Unicode License v3). See [`licenses/LICENSE_SHEENBIDI.txt`](licenses/LICENSE_SHEENBIDI.txt).
 - **AndroidX Media3 (Apache License 2.0)**: Core media playback framework by Google LLC.
 - **AndroidLiquidGlass (Backdrop & Capsule, Apache License 2.0)**: Real-time lens refraction and continuous superellipse geometry by [Kyant0/AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass).
+- **Hierynomus SMBJ (Apache License 2.0)**: Pure-Java SMB2/SMB3 network share client (`com.hierynomus:smbj`). See [`licenses/LICENSE_SMBJ.txt`](licenses/LICENSE_SMBJ.txt).
+- **Bouncy Castle Crypto (`bcprov-jdk18on`, MIT-style Bouncy Castle License)**: Cryptographic primitives for SMBv2/v3 NTLM/AES-GCM on Android. See [`licenses/LICENSE_BOUNCY_CASTLE.txt`](licenses/LICENSE_BOUNCY_CASTLE.txt).
+- **Apache Commons Net (Apache License 2.0)**: Pure-Java FTP/FTPS client (`commons-net`). See [`licenses/LICENSE_COMMONS_NET.txt`](licenses/LICENSE_COMMONS_NET.txt).
+- **JSch (`mwiede/jsch`, BSD-3-Clause License)**: SSH2/SFTP client (`com.github.mwiede:jsch`). See [`licenses/LICENSE_JSCH.txt`](licenses/LICENSE_JSCH.txt).
