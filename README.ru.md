@@ -1,7 +1,7 @@
 # Negai — Аниме и кино 4K видеоплеер для Android
 
 <p align="center">
-  <img src="assets/ic_negai_launcher_fg.png" alt="Логотип Negai" width="128" height="128" />
+  <img src="assets/ic_negai_launcher.png" alt="Логотип Negai" width="128" height="128" />
 </p>
 
 <p align="center">
