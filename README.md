@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-4.13.1-FF80AB?style=flat-square" alt="Version 4.13.1" />
+  <img src="https://img.shields.io/badge/version-4.14.4-FF80AB?style=flat-square" alt="Version 4.14.4" />
   <img src="https://img.shields.io/badge/package-app.negai.player-00B8D4?style=flat-square" alt="Package ID" />
   <img src="https://img.shields.io/badge/platform-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Platform" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -30,30 +30,26 @@
 
 ---
 
-## 📥 Downloads & Installation
+## Downloads & Installation
 
-Install and update Negai automatically via **Obtainium** or download the universal APK:
+Install and update Negai automatically via **Obtainium** or download the APK for your device:
 
-- **Universal APK (`Community Edition`)**: [`negai.apk`](https://github.com/Poison5820/Negai/releases/latest/download/negai.apk)
-- **Supported CPU ABIs**: `arm64-v8a`, `armeabi-v7a`, `x86_64`, `x86` (16 KB memory-page aligned)
-- **Minimum OS**: Android 8.0+ (API 26+; Android 10+ API 29 required for native Vulkan 1.1 `AHardwareBuffer` zero-copy path)
+- **Split ARM APKs (`Community Edition`)**: [`negai-arm64-v8a.apk`](https://github.com/Poison5820/Negai/releases/latest/download/negai-arm64-v8a.apk) *(modern 64-bit devices)* · [`negai-armeabi-v7a.apk`](https://github.com/Poison5820/Negai/releases/latest/download/negai-armeabi-v7a.apk) *(32-bit ARM)*
+- **Supported CPU ABIs**: `arm64-v8a`, `armeabi-v7a` (16 KB memory-page aligned)
+- **Minimum OS**: Android 8.0+ (API 26+; Android 10+ API 29 required for native Vulkan 1.1 zero-copy playback)
 - **Automatic Updates via Obtainium**: Tap the badge above or add `https://github.com/Poison5820/Negai` in [Obtainium](https://github.com/ImranR98/Obtainium).
 - **Release Notes & Privacy**: [GitHub Releases](https://github.com/Poison5820/Negai/releases) · [`PRIVACY.md`](PRIVACY.md)
 
 ---
 
-## ✨ What's New in Release 4.13.1
+## What's New in Release 4.14.4
 
-- **Opt-In Audio DSP+ Suite & AI HF Upscale (`NovaSR`, `v4.13.1`)**: Added **Dialogue Clarity (Free)** (5.1/7.1 center channel + vocal range boost), **Mono Downmix & Clickless L/R Balance (Free)**, **ITU-R BS.1770-4 LUFS Loudness Normalizer (★)**, and **AI HF Upscale `NovaSR` (★)** via an on-demand 223 KB ONNX model (`0 MB` APK bloat), plus M3 Expressive cyclic quick tiles and accurate Spectrum Inspector brickwall cutoff detection.
-- **Video Quality Suite (`present_fp16` Vulkan 1.1 & GLES 3.1, `v4.13.0`)**: Added strictly opt-in **CAS (Contrast Adaptive Sharpening)**, procedural **Perceptual Film Grain (~0.1 ms)**, single-pass **De-Halo / Anti-Ringing** preserving thin 1px anime ink lines, and **Smart Black Bar Auto-Crop** with temporal hysteresis (including Dolby Vision), while keeping zero-overhead `DIRECT_HWC` when disabled.
-
-- **UI & Glass Optics Performance Optimization (`v4.12.8`)**: Eliminated scroll-time offscreen FBO allocations, isolated Theme Preview glass updates from parent scroll, throttled live video glass sampling for modals/HUD without removing any Liquid or Frosted Glass effects, and isolated Vulkan backdrop frame versions from HUD recomposition.
-- **Dual Subtitles (Top + Bottom Simultaneously, `v4.12.7`)**: Display two independent subtitle tracks at once (e.g., native `libass` bottom track + translated/learning top track from external files or embedded MKV `ASS/SRT/VTT`), with separate font preset (`Sans / Serif / Mono`), scale, color, top margin, and independent delay.
-- **Interactive Tap-on-Word Lookup (`v4.12.7`)**: Tap any word in a subtitle to auto-pause playback and open a glassmorphic lookup card with selectable word chips (including CJK), full sentence + parallel bilingual line, **Copy Word**, **Copy Line**, and **Translate** actions, automatically resuming playback when dismissed.
-- **Embedded MKV ASS/SSA & Font Attachments (`v4.12.6`)**: Extended the native `libass` subtitle renderer to embedded MKV ASS/SSA tracks with live packet streaming and automatic extraction of MKV-attached TTF/OTF/TTC fonts.
-- **Native ASS/SSA Subtitle Renderer (`v4.12.5`)**: Added a native `libass` subtitle rendering engine with full typesetting, positioning, vector drawings, animations, karaoke highlights, and complex CJK/RTL shaping via HarfBuzz and SheenBidi (zero LGPL dependencies), plus a quick toggle in Subtitle Settings.
-- **Vulkan L2 Specialization & Optical Flow Flat-Interior Fill (`v4.12.1`–`v4.12.4`)**: Eliminated interior motion dropout pockets inside large flat-shaded anime objects (such as palms and mallets) without introducing dark-smoke artifacts across Vulkan `1.1` and OpenGL ES `3.1`, specialized the `L2` DIS search pipeline (`VkSpecializationInfo`) with streamlined patch densification for lower GPU frame times, and fixed `Stream HUD` overlap on compact landscape screens.
-- **Real-Time Color Engine & Configurable HDR → SDR Peak (`v4.12.0` / `v4.12.2`)**: Added live brightness, contrast, saturation, gamma, and luma-preserving color temperature grading fused into `present_fp16` (Vulkan `1.1` + OpenGL ES `3.1`) with instant paused redraws, viewing presets, `100–500 nits` `BT.2390` target luminance, and Before | After Split Compare while keeping zero-overhead `DIRECT_HWC` paths in neutral mode.
+- **Video Bookmarks with Frame Preview (`v4.14.4`)**: Save favorite scenes with a thumbnail and optional note directly from the player—saved moments appear as gold pins on the seek bar for instant jump-back.
+- **Audio-Only & Screen-Off Listening (`v4.14.3`)**: Tap the headphones icon in the player to switch off video and keep listening with your screen off or while using other apps via media notification controls, with **Blackout OLED** and one-tap **Return to Video**.
+- **One-Tap Night Mode Macro (`v4.14.2`)**: Toggle warm night colors, dialogue-friendly night sound, gentler subtitle brightness (`55% / 70% / 85%`), and ambient backlight off in a single tap, restoring your previous settings automatically when toggled off.
+- **Up Next Preview Card (`v4.14.1`)**: Compact corner card near the end of an episode (or during ending credits) showing the next episode's thumbnail, title, and auto-play countdown (`5s / 10s / 15s / 20s`).
+- **Per-Folder & Series Profiles (`v4.14.0`, `Negai Premium ★`)**: Automatically remember playback speed, color preset, upscaling, motion smoothing, audio settings, equalizer, and track delays per folder or anime series.
+- **Network Libraries, Media Servers & Scrobbling (`v4.13.x`)**: Stream from **SMB v2/v3**, **WebDAV**, **FTP/FTPS**, **SFTP**, **Jellyfin**, **Emby**, and **Plex** directly in Folders, scrobble watched episodes to **Shikimori / AniList / MAL / Trakt**, and enhance audio/video with **Audio DSP+** (`NovaSR`, `LUFS`, Dialogue Clarity) and **Video Quality Suite** (`CAS`, Film Grain, De-Halo, Smart Auto-Crop).
 
 ---
 
@@ -91,7 +87,7 @@ Install and update Negai automatically via **Obtainium** or download the univers
 
 ---
 
-## 📦 Editions (`GitHub Community` vs `Google Play Store`)
+## Editions (GitHub Community vs Google Play Store)
 
 | Feature | Community Edition (`app.negai.player`) | Store Edition (`com.negai.player`) |
 | :--- | :--- | :--- |
@@ -104,37 +100,22 @@ Install and update Negai automatically via **Obtainium** or download the univers
 
 ---
 
-## 🗺️ Roadmap (Android)
+## Roadmap (Android)
 
-- **`v4.11.x` (Current — Core Polish, Audio Inspector & Scalers)**:
-  - Field validation of the direct `SurfaceView` + `AHardwareBuffer` glass backdrop, MEMC PLL pacing, live 2.0 Stereo Virtualizer toggle, and Audio Spectrum Inspector (Pre/Post-DSP + stereo width);
-  - High-quality 2-pass separable scaling filters (`Catmull-Rom`, `Mitchell-Netravali`, `Spline36 + AR`, `Lanczos3 + AR`) for upscaling and 4K downscaling while keeping zero-overhead direct hardware presentation on Bilinear;
-  - Optional 2-tier RIFE model selection (default Fast `v4.22-lite` 4-scale + downloadable Quality `v4.25-lite`/`v4.26` 5-scale for flagship GPUs).
-- **`v4.12.0` (Next-Gen Subtitles, Translation, Local TTS & Color Engine)**:
-  - Native NDK `libass` subtitle renderer for full ASS/SSA typesetting, vector drawings, animations, and embedded fonts;
-  - Dual subtitles (simultaneous two-track display);
-  - Subtitle auto-translation: offline on-device translation (`ML Kit` / `Bergamot` / `Opus-MT`) plus optional cached batch online API translation;
-  - Local neural subtitle voiceover (TTS) via `Sherpa-ONNX` with downloadable `Piper` / `Kokoro` voice models and automatic original-audio ducking;
-  - Real-time picture & color adjustments (brightness, contrast, saturation, gamma, color temperature, presets) and configurable `BT.2390` HDR→SDR target luminance.
-- **`v4.13.0` (Neural Audio Super-Resolution, Local Network & Media Servers)**:
-  - Neural Audio Super-Resolution (`NovaSR` / `LavaSR v2` via `ONNX Runtime` / `LiteRT`, MIT / Apache-2.0) for phase-coherent high-frequency reconstruction and low-bitrate compression artifact removal;
-  - Built-in SMB (v2/v3), WebDAV, and FTP/SFTP local network sources;
-  - Native Jellyfin, Emby, and Plex media server integration;
-  - Online subtitle search/download (OpenSubtitles / SubDL) and optional watch-progress scrobbling (Shikimori / AniList / MAL / Trakt).
-- **`v4.14.0` (Form Factors, Thermal Guard & Backup)**:
-  - Adaptive Tablet & Foldable multi-pane layouts;
-  - Full keyboard, mouse, gamepad, and D-Pad navigation;
-  - Automatic GPU thermal step-down profiles (graceful shader/MEMC scaling under sustained heat);
-  - JSON backup/restore for settings, EQ presets, audio/video profiles, and quick-action layouts.
+- **`v4.12.x` & `v4.13.x` (Completed — Subtitles, Color Engine, Audio DSP+, Network & Scrobbling)**:
+  - Native NDK `libass` subtitle renderer (`ASS/SSA`, MKV font attachments), dual subtitles, Tap-on-Word lookup, online subtitle search, VAD auto-sync, translation + Anki vocabulary, and local ONNX TTS voiceover;
+  - Real-time Color Engine (`BT.2390` HDR→SDR, Before/After Split), Video Quality Suite (`CAS`, Film Grain, De-Halo, Smart Auto-Crop), Audio DSP+ (`Dialogue Clarity`, `LUFS`, `NovaSR`), **SMB/WebDAV/FTP/SFTP**, **Jellyfin/Emby/Plex**, and **Shikimori/AniList/MAL/Trakt** scrobbling.
+- **`v4.14.x` (Current — UX, Bookmarks, Audio Mode, Tablets & Backup)**:
+  - **Completed (`v4.14.0`–`v4.14.4`)**: Per-Folder & Series Profiles (`Negai Premium ★`), Up Next Preview Card, One-Tap Night Mode Macro, Audio-Only Screen-Off Mode, and Video Bookmarks with Frame Preview;
+  - **Upcoming**: Audio Waveform Strip above the timeline + Linear/Progressive swipe-seek mode, adaptive Tablet & Foldable layouts, keyboard/mouse/gamepad/D-Pad navigation, GPU thermal step-down guard, and JSON backup/restore.
 - **`v5.0` (Google Play Release & Cross-GPU Polish)**:
-  - Full Google Play (`com.negai.player`) release audit (Play Billing edge cases, strict store edition isolation, 16 KB page alignment, Android 15/16 compliance, clean open-source/commercial license verification);
-  - First-run onboarding wizard;
-  - Cross-vendor GPU verification matrix (Adreno, Mali, Xclipse).
+  - Full Google Play (`com.negai.player`) release audit (Play Billing edge cases, 16 KB page alignment, Android 15/16 compliance, clean license verification);
+  - First-run onboarding wizard and cross-vendor GPU verification matrix (`Adreno`, `Mali`, `Xclipse`).
 
 ---
 
 <details>
-<summary><b>🔬 Architecture Overview</b></summary>
+<summary><b>Architecture Overview</b></summary>
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────┐
@@ -160,7 +141,7 @@ Install and update Negai automatically via **Obtainium** or download the univers
 
 ---
 
-## 📄 Licensing, Privacy & Open-Source Attributions
+## Licensing, Privacy & Open-Source Attributions
 
 - **Negai Player**: Proprietary, closed-source software. Copyright © 2026 Negai Player. All Rights Reserved. This public repository serves as the official release distribution hub, issue tracker, and open-source attribution notice. See [`LICENSE`](LICENSE) and [`PRIVACY.md`](PRIVACY.md).
 - **Anime4K (MIT License)**: Real-time anime line reconstruction shaders based on [bloc97/Anime4K](https://github.com/bloc97/Anime4K) (Copyright © 2019–2021 bloc97). See [`licenses/LICENSE_ANIME4K.txt`](licenses/LICENSE_ANIME4K.txt).
