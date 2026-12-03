@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-4.14.7-FF80AB?style=flat-square" alt="Version 4.14.7" />
+  <img src="https://img.shields.io/badge/version-5.0.0-FF80AB?style=flat-square" alt="Version 5.0.0" />
   <img src="https://img.shields.io/badge/package-app.negai.player-00B8D4?style=flat-square" alt="Package ID" />
   <img src="https://img.shields.io/badge/platform-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Platform" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -42,8 +42,10 @@ Install and update Negai automatically via **Obtainium** or download the APK for
 
 ---
 
-## What's New in Release 4.14.7
+## What's New in Release 5.0.0
 
+- **Full UI & Glass Optics Polish (`v5.0.0`)**: Smoother 60 Hz / 120 Hz list scrolling, refined Frosted & Liquid Glass blur and animations, and lower memory allocation in floating player menus.
+- **Smarter GPU Auto-Recommendations (`v5.0.0`)**: More accurate automatic engine recommendations for motion smoothing and neural upscaling tailored to your GPU's FP16 hardware capabilities.
 - **Built-in P2P Engine (`v4.14.7`, GitHub Edition)**: Enable in Settings or directly from the P2P tab to stream torrents inside Negai without installing an external TorrServer app, with configurable cache limits (`512 MB / 1 GB / 2 GB / 4 GB`) and one-tap clearing.
 - **Offline Episode Caching & Cache Manager (`v4.14.6`)**: Download full episodes from network servers or torrents in one tap with pause/resume, configurable storage limits (`2 / 4 / 8 / 16 GB` or unlimited), a home-screen cache manager, and automatic offline playback.
 - **Jellyfin, Emby & Plex Watch Sync (`v4.14.6`)**: Enable in Settings to automatically send your playback position and watched status back to your media server.
