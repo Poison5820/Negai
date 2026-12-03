@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-4.14.6-FF80AB?style=flat-square" alt="Version 4.14.6" />
+  <img src="https://img.shields.io/badge/version-4.14.7-FF80AB?style=flat-square" alt="Version 4.14.7" />
   <img src="https://img.shields.io/badge/package-app.negai.player-00B8D4?style=flat-square" alt="Package ID" />
   <img src="https://img.shields.io/badge/platform-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Platform" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -42,8 +42,9 @@ Install and update Negai automatically via **Obtainium** or download the APK for
 
 ---
 
-## What's New in Release 4.14.6
+## What's New in Release 4.14.7
 
+- **Built-in P2P Engine (`v4.14.7`, GitHub Edition)**: Enable in Settings or directly from the P2P tab to stream torrents inside Negai without installing an external TorrServer app, with configurable cache limits (`512 MB / 1 GB / 2 GB / 4 GB`) and one-tap clearing.
 - **Offline Episode Caching & Cache Manager (`v4.14.6`)**: Download full episodes from network servers or torrents in one tap with pause/resume, configurable storage limits (`2 / 4 / 8 / 16 GB` or unlimited), a home-screen cache manager, and automatic offline playback.
 - **Jellyfin, Emby & Plex Watch Sync (`v4.14.6`)**: Enable in Settings to automatically send your playback position and watched status back to your media server.
 - **Progressive Swipe-Seek & Audio Waveform (`v4.14.5`)**: Choose between **Linear** and **Progressive** horizontal swipe-seek (with slide-down fine precision) in Gesture Settings, and optionally display a compact **Audio Waveform** above the seek bar for local videos.
@@ -109,8 +110,8 @@ Install and update Negai automatically via **Obtainium** or download the APK for
   - Native NDK `libass` subtitle renderer (`ASS/SSA`, MKV font attachments), dual subtitles, Tap-on-Word lookup, online subtitle search, VAD auto-sync, translation + Anki vocabulary, and local ONNX TTS voiceover;
   - Real-time Color Engine (`BT.2390` HDR→SDR, Before/After Split), Video Quality Suite (`CAS`, Film Grain, De-Halo, Smart Auto-Crop), Audio DSP+ (`Dialogue Clarity`, `LUFS`, `NovaSR`), **SMB/WebDAV/FTP/SFTP**, **Jellyfin/Emby/Plex**, and **Shikimori/AniList/MAL/Trakt** scrobbling.
 - **`v4.14.x` (Current — UX, Bookmarks, Audio Mode, Offline Cache & Media Sync)**:
-  - **Completed (`v4.14.0`–`v4.14.6`)**: Per-Folder & Series Profiles (`Negai Premium ★`), Up Next Preview Card, One-Tap Night Mode Macro, Audio-Only Screen-Off Mode, Video Bookmarks with Frame Preview, Progressive Swipe-Seek & Audio Waveform, Offline Episode Caching & Cache Manager, and Jellyfin/Emby/Plex Watch-Progress Sync;
-  - **Upcoming**: Audio Waveform Strip above the timeline + Linear/Progressive swipe-seek mode, adaptive Tablet & Foldable layouts, keyboard/mouse/gamepad/D-Pad navigation, GPU thermal step-down guard, and JSON backup/restore.
+  - **Completed (`v4.14.0`–`v4.14.7`)**: Per-Folder & Series Profiles (`Negai Premium ★`), Up Next Preview Card, One-Tap Night Mode Macro, Audio-Only Screen-Off Mode, Video Bookmarks with Frame Preview, Progressive Swipe-Seek & Audio Waveform, Offline Episode Caching & Cache Manager, Jellyfin/Emby/Plex Watch-Progress Sync, and Built-in Rust P2P Engine (GitHub Edition);
+  - **Upcoming**: Android TV / Google TV edition (`LEANBACK` + D-Pad navigation), In-App File & Folder Picker (for TV and devices without system SAF picker), adaptive Tablet & Foldable layouts, keyboard/mouse/gamepad navigation, GPU thermal step-down guard, and JSON backup/restore.
 - **`v5.0` (Google Play Release & Cross-GPU Polish)**:
   - Full Google Play (`com.negai.player`) release audit (Play Billing edge cases, 16 KB page alignment, Android 15/16 compliance, clean license verification);
   - First-run onboarding wizard and cross-vendor GPU verification matrix (`Adreno`, `Mali`, `Xclipse`).
@@ -166,3 +167,4 @@ Install and update Negai automatically via **Obtainium** or download the APK for
 - **Bouncy Castle Crypto (`bcprov-jdk18on`, MIT-style Bouncy Castle License)**: Cryptographic primitives for SMBv2/v3 NTLM/AES-GCM on Android. See [`licenses/LICENSE_BOUNCY_CASTLE.txt`](licenses/LICENSE_BOUNCY_CASTLE.txt).
 - **Apache Commons Net (Apache License 2.0)**: Pure-Java FTP/FTPS client (`commons-net`). See [`licenses/LICENSE_COMMONS_NET.txt`](licenses/LICENSE_COMMONS_NET.txt).
 - **JSch (`mwiede/jsch`, BSD-3-Clause License)**: SSH2/SFTP client (`com.github.mwiede:jsch`). See [`licenses/LICENSE_JSCH.txt`](licenses/LICENSE_JSCH.txt).
+- **librqbit (`ikatson/rqbit`, Apache License 2.0)**: Built-in sequential BitTorrent streaming engine in Rust (GitHub Edition only). See [`licenses/LICENSE_LIBRQBIT.txt`](licenses/LICENSE_LIBRQBIT.txt).
