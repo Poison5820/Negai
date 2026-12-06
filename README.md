@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-5.0.1-FF80AB?style=flat-square" alt="Version 5.0.1" />
+  <img src="https://img.shields.io/badge/version-5.0.2-FF80AB?style=flat-square" alt="Version 5.0.2" />
   <img src="https://img.shields.io/badge/package-app.negai.player-00B8D4?style=flat-square" alt="Package ID" />
   <img src="https://img.shields.io/badge/platform-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Platform" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -42,8 +42,10 @@ Install and update Negai automatically via **Obtainium** or download the APK for
 
 ---
 
-## What's New in Release 5.0.1
+## What's New in Release 5.0.2
 
+- **P2P Bookmarks, Managed Seeding & Clearer Network Settings (`v5.0.2`)**: Replaced P2P favorite stars with bookmark icons, moved the **Magnet / .torrent** button into the compact top bar, added optional P2P seeding with Wi-Fi-only guard and upload speed limit (off by default), added per-torrent cache size and status in **Streams / Cache**, and reorganized **Network & P2P** into three clear sections.
+- **Browser Sign-In for Scrobbling (`v5.0.2`)**: Sign in to **AniList**, **MyAnimeList**, **Shikimori**, and **Trakt** directly from the website with automatic token setup and refresh.
 - **P2P Favorites, History Resume & Built-in Engine by Default (`v5.0.1`)**: Built-in Rust P2P is now enabled out of the box (GitHub Edition), a dedicated **Favorites** list joins **Streams / Cache** in the redesigned P2P library window, P2P streams resume reliably from History, and the P2P tab and Settings Hub have been decluttered.
 - **Scroll Edge Fade & Mali Motion Smoothing Fix (`v5.0.1`)**: Restored smooth edge fading on main screens across all themes and significantly improved RIFE neural motion-smoothing stability on Mali GPUs.
 - **Full UI & Glass Optics Polish (`v5.0.0`)**: Smoother 60 Hz / 120 Hz list scrolling, refined Frosted & Liquid Glass blur and animations, and lower memory allocation in floating player menus.
