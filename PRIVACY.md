@@ -1,10 +1,10 @@
 # Privacy Policy — Negai Media Player
 
 **Effective Date:** November 7, 2026  
-**Last Updated:** December 2, 2026  
-**Publisher:** Miracle Production  
+**Last Updated:** December 6, 2026  
+**Publisher:** Phosphene Software  
 **Application Name:** Negai Media Player (`negai`)  
-**Public Privacy Policy URL:** [https://miracle-production.github.io/negai/privacy/](https://miracle-production.github.io/negai/privacy/)  
+**Public Privacy Policy URL:** [https://phosphene-software.github.io/negai/privacy/](https://phosphene-software.github.io/negai/privacy/)  
 **Source & Issue Tracker:** [https://github.com/Poison5820/Negai/issues](https://github.com/Poison5820/Negai/issues)
 
 ---
