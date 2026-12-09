@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-5.0.3-FF80AB?style=flat-square" alt="Version 5.0.3" />
+  <img src="https://img.shields.io/badge/version-5.0.4-FF80AB?style=flat-square" alt="Version 5.0.4" />
   <img src="https://img.shields.io/badge/package-app.negai.player-00B8D4?style=flat-square" alt="Package ID" />
   <img src="https://img.shields.io/badge/platform-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Platform" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -42,7 +42,10 @@ Install and update Negai automatically via **Obtainium** or download the APK for
 
 ---
 
-## What's New in Release 5.0.3
+## What's New in Release 5.0.4
+
+- **Smoother Subtitle Voiceover & Smart Skip (`v5.0.4`)**: Subtitle voiceover now works seamlessly with auto-translated and dual subtitles, end-of-episode rewind loops are fixed, and opening/ending detection works reliably across local folders, Jellyfin/Emby/Plex, playlists, and online streams.
+- **Fluid Glass, Refined HUD & Multichannel Audio (`v5.0.4`)**: Smoother frosted and liquid glass updates during motion smoothing, updated player quick-bar presets keeping motion smoothing and upscaling centered, P2P favorites marked with a heart icon, and improved multichannel audio balance.
 
 - **Smarter Anime Scrobbling & Ready-to-Use Sign-In (`v5.0.3`)**: Browser sign-in now works out of the box for **AniList**, **MyAnimeList**, **Shikimori**, and **Trakt**, with cleaner title and season matching for anime folders and multi-part episodes.
 - **Smooth P2P Bookmarks Window & Unified Modal Polish (`v5.0.3`)**: Switching between **Bookmarks** and **Streams / Cache** tabs no longer redraws the entire sheet or resets scroll position, and all modal loaders, menus, and headers share a consistent design across **Flat**, **Frosted Glass**, and **Liquid Glass** themes.
