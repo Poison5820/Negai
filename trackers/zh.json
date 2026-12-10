@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "language": "zh",
+  "description": "Chinese / East Asia Anime P2P Trackers (DMHY, Nyaa Non-English, AnimeTosho)",
+  "nyaa_mirrors": [
+    "https://share.dmhy.org",
+    "https://nyaa.si/?c=1_3",
+    "https://feed.animetosho.org"
+  ]
+}
