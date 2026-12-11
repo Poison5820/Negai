@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-5.0.6-FF80AB?style=flat-square" alt="Version 5.0.6" />
+  <img src="https://img.shields.io/badge/version-5.0.7-FF80AB?style=flat-square" alt="Version 5.0.7" />
   <img src="https://img.shields.io/badge/package-app.negai.player-00B8D4?style=flat-square" alt="Package ID" />
   <img src="https://img.shields.io/badge/platform-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Platform" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -42,7 +42,9 @@ Install and update Negai automatically via **Obtainium** or download the APK for
 
 ---
 
-## What's New in Release 5.0.6
+## What's New in Release 5.0.7
+
+- **Cleaner Motion Smoothing & Halo-Free Upscaling (`v5.0.7`)**: Rebuilt optical flow and neural frame interpolation for sharper silhouettes and accurate intermediate pacing, eliminated vertical/horizontal stairstepping in Qualcomm SGSR, reduced bright edge halos in AMD FSR, fixed 120 Hz Liquid Glass backdrop updates during motion smoothing and paused-resume black screens, and refined Velvet Bordeaux & Mint palette accents.
 
 - **Refreshed Vivid-Balanced v2 Palettes & Two New Themes (`v5.0.6`)**: Brighter, sharper-contrast accents across Dark, AMOLED, and Light modes, plus **Deep Amber & Cobalt** (Free) and **Velvet Bordeaux** (Negai Premium ★), pure borderless Flat AMOLED cards, and harmonized tertiary colors.
 

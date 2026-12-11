@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/версия-5.0.6-FF80AB?style=flat-square" alt="Версия 5.0.6" />
+  <img src="https://img.shields.io/badge/версия-5.0.7-FF80AB?style=flat-square" alt="Версия 5.0.7" />
   <img src="https://img.shields.io/badge/пакет-app.negai.player-00B8D4?style=flat-square" alt="Пакет приложения" />
   <img src="https://img.shields.io/badge/платформа-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Платформа" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -42,7 +42,9 @@
 
 ---
 
-## Что нового в релизе 5.0.6
+## Что нового в релизе 5.0.7
+
+- **Чище интерполяция, апскейл без ореолов и плавное стекло (`v5.0.7`)**: Переработаны оптический поток и нейросетевая плавность движений в динамичных сценах, устранены ступеньки в Qualcomm SGSR и светлые ореолы в AMD FSR, исправлено замедление «Жидкого стекла» на 120 Гц и чёрный экран при возврате к паузе, а также освежены акценты «Винного Бархата» и «Мяты».
 
 - **Обновлённые палитры Vivid-Balanced v2 и две новые темы (`v5.0.6`)**: Более сочные акценты с улучшенным контрастом в тёмном, AMOLED и светлом режимах, новые палитры **«Янтарь и Кобальт»** (бесплатно) и **«Винный Бархат»** (Negai Premium ★), чистый AMOLED без обводок в плоской теме и гармонизированные третичные акценты.
 
