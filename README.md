@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-5.1.0-FF80AB?style=flat-square" alt="Version 5.1.0" />
+  <img src="https://img.shields.io/badge/version-5.1.1-FF80AB?style=flat-square" alt="Version 5.1.1" />
   <img src="https://img.shields.io/badge/package-app.negai.player-00B8D4?style=flat-square" alt="Package ID" />
   <img src="https://img.shields.io/badge/platform-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Platform" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -42,7 +42,9 @@ Install and update Negai automatically via **Obtainium** or download the APK for
 
 ---
 
-## What's New in Release 5.1.0
+## What's New in Release 5.1.1
+
+- **Reliability, Audio Accuracy & Faster Startup (`v5.1.1`)**: Resolved rare crashes in offline subtitle translation, voiceover, and scene analysis; hardened download cancellation, backup rules, and built-in P2P local access; restored crisp contrast in Light-theme player controls; improved mono/surround playback and speed stretching while removing overhead when effects are off; kept offline translation strictly offline; moved neural upscaler warm-up into the background; and aligned settings search across Basic and Advanced modes.
 
 - **Upgraded Glass Optics, Richer Gradients, Mobile HUD Polish & On-Demand AI Packs (`v5.1.0`)**: Upgraded liquid-glass refraction and luminance-adaptive frosted micro-grain on Android 13+, smoother perceptual color gradients with optional cover palette cohesion, right-edge landscape glass panel, Quiet HUD mode, soft waveform edges, inline subtitle track switcher and delay bar, Basic / Advanced settings modes, and new downloadable AI packs for offline EN↔RU subtitle translation, neural speech auto-sync, compact 8-voice English TTS, and visual intro/ending fallback plus smarter thumbnails.
 
