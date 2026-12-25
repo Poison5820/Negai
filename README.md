@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-5.0.9-FF80AB?style=flat-square" alt="Version 5.0.9" />
+  <img src="https://img.shields.io/badge/version-5.1.0-FF80AB?style=flat-square" alt="Version 5.1.0" />
   <img src="https://img.shields.io/badge/package-app.negai.player-00B8D4?style=flat-square" alt="Package ID" />
   <img src="https://img.shields.io/badge/platform-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Platform" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -42,9 +42,9 @@ Install and update Negai automatically via **Obtainium** or download the APK for
 
 ---
 
-## What's New in Release 5.0.9
+## What's New in Release 5.1.0
 
-- **Smooth 2× Speed Audio, Reliable P2P Search, 3D/PGS/HDR Fixes & Cleaner Settings (`v5.0.9`)**: Rebuilt speed stretching for artifact-free 1.5×–2.0× playback and 5.1/7.1 Opus/Vorbis surround audio, replaced dead tracker mirrors with fault-isolated search and accurate sizes across VPN/DNS switches, fixed 3D stereo framing, Blu-ray/TV graphical subtitles (PGS, VobSub, DVB), and HLG/HDR10+/Dolby Vision/10-bit SDR handling, plus streamlined settings with unified (i) info tips and overlap-free landscape HUD.
+- **Upgraded Glass Optics, Richer Gradients, Mobile HUD Polish & On-Demand AI Packs (`v5.1.0`)**: Upgraded liquid-glass refraction and luminance-adaptive frosted micro-grain on Android 13+, smoother perceptual color gradients with optional cover palette cohesion, right-edge landscape glass panel, Quiet HUD mode, soft waveform edges, inline subtitle track switcher and delay bar, Basic / Advanced settings modes, and new downloadable AI packs for offline EN↔RU subtitle translation, neural speech auto-sync, compact 8-voice English TTS, and visual intro/ending fallback plus smarter thumbnails.
 
 - **Consistent Accent Tinting, Flat Header Controls & Desktop Input (`v5.0.8`)**: Turning off accent tinting now cleanly neutralizes inactive panels while preserving active buttons and selected controls, restores Flat top-bar button backdrops, adds player keyboard shortcuts and mouse-wheel volume/seek, adds battery-temperature thermal fallback, and fixes 180° OpenGL ES video rotation.
 
@@ -190,3 +190,8 @@ Install and update Negai automatically via **Obtainium** or download the APK for
 - **Apache Commons Net (Apache License 2.0)**: Pure-Java FTP/FTPS client (`commons-net`). See [`licenses/LICENSE_COMMONS_NET.txt`](licenses/LICENSE_COMMONS_NET.txt).
 - **JSch (`mwiede/jsch`, BSD-3-Clause License)**: SSH2/SFTP client (`com.github.mwiede:jsch`). See [`licenses/LICENSE_JSCH.txt`](licenses/LICENSE_JSCH.txt).
 - **librqbit (`ikatson/rqbit`, Apache License 2.0)**: Built-in sequential BitTorrent streaming engine in Rust (GitHub Edition only). See [`licenses/LICENSE_LIBRQBIT.txt`](licenses/LICENSE_LIBRQBIT.txt).
+- **rust-glass (MIT OR Apache-2.0)**: Reference optical glass shader model adapted for Android 13+. See [`licenses/LICENSE_RUST_GLASS.txt`](licenses/LICENSE_RUST_GLASS.txt).
+- **Silero VAD v5 (MIT License)**: Optional on-demand speech activity detection model for sharper auto-sync. See [`licenses/LICENSE_SILERO_VAD.txt`](licenses/LICENSE_SILERO_VAD.txt).
+- **KittenTTS v0.8 Nano (Apache License 2.0)**: Optional compact 8-voice English neural subtitle voiceover pack. See [`licenses/LICENSE_KITTENTTS.txt`](licenses/LICENSE_KITTENTTS.txt).
+- **OPUS-MT EN↔RU (Apache-2.0 / CC-BY-4.0)**: Optional on-demand local subtitle translation packs. See [`licenses/LICENSE_OPUS_MT.txt`](licenses/LICENSE_OPUS_MT.txt).
+- **MobileNetV4-Conv-Small (Apache License 2.0)**: Optional visual feature model for Smart Skip fallback and thumbnail selection. See [`licenses/LICENSE_MOBILENETV4.txt`](licenses/LICENSE_MOBILENETV4.txt).

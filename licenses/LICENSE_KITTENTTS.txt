@@ -1,0 +1,12 @@
+KittenTTS v0.8 Nano (ONNX Text-to-Speech Model)
+Copyright (c) 2025–2026 KittenML
+Repository: https://github.com/KittenML/KittenTTS
+Model: https://huggingface.co/KittenML/kitten-tts-nano-0.8
+License: Apache License, Version 2.0
+
+Note: Negai Player uses only the Apache-2.0 KittenTTS v0.8 ONNX weights and voice style
+embeddings with a clean-room Kotlin tokenizer (NO espeak-ng / GPL components are included).
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file
+except in compliance with the License. You may obtain a copy of the License at
+http://www.apache.org/licenses/LICENSE-2.0.

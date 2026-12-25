@@ -1,0 +1,13 @@
+Helsinki-NLP OPUS-MT (en-ru & ru-en ONNX Quantized Translation Models)
+Copyright (c) Helsinki-NLP / Language Technology Research Group at the University of Helsinki
+Models:
+- Helsinki-NLP/opus-mt-en-ru (Apache License, Version 2.0)
+- Helsinki-NLP/opus-mt-ru-en (Creative Commons Attribution 4.0 International — CC-BY-4.0)
+ONNX Quantized Distributions: Xenova/opus-mt-en-ru, Xenova/opus-mt-ru-en
+
+These optional models are downloaded on demand and NOT bundled inside the APK.
+Attribution: Tiedemann, J., & Thottingal, S. (2020). OPUS-MT — Building open translation
+services for the World. In Proceedings of EAMT 2020.
+
+Apache-2.0: http://www.apache.org/licenses/LICENSE-2.0
+CC-BY-4.0: https://creativecommons.org/licenses/by/4.0/

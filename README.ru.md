@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/версия-5.0.9-FF80AB?style=flat-square" alt="Версия 5.0.9" />
+  <img src="https://img.shields.io/badge/версия-5.1.0-FF80AB?style=flat-square" alt="Версия 5.1.0" />
   <img src="https://img.shields.io/badge/пакет-app.negai.player-00B8D4?style=flat-square" alt="Пакет приложения" />
   <img src="https://img.shields.io/badge/платформа-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Платформа" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -42,9 +42,9 @@
 
 ---
 
-## Что нового в релизе 5.0.9
+## Что нового в релизе 5.1.0
 
-- **Чистый звук 2×, надёжный поиск P2P, фиксы 3D/PGS/HDR и чистые настройки (`v5.0.9`)**: Переработан алгоритм ускорения без щелчков и искажений на 1.5×–2.0× и многоканальное декодирование Opus/Vorbis 5.1/7.1, убраны нерабочие зеркала трекеров с изоляцией сбоев, точными размерами и устойчивостью при смене VPN/DNS, исправлены пропорции 3D-видео, субтитры Blu-ray/ТВ (PGS, VobSub, DVB) и работа HLG/HDR10+/Dolby Vision/10-битного SDR, а также упорядочены настройки с едиными подсказками (i) и шапка плеера в альбомном режиме.
+- **Обновлённое стекло, живые градиенты, удобный мобильный HUD и новые ИИ-пакеты (`v5.1.0`)**: Улучшенное преломление жидкого стекла и адаптивное матовое микрозерно на Android 13+, плавные градиенты с опциональной подкраской обложек, боковая стеклянная шторка справа в альбомной ориентации, режим «Тихий интерфейс», мягкие края звуковой дорожки, быстрый выбор дорожки и задержки в шапке субтитров, режим настроек «Базовый / Расширенный», а также скачиваемые ИИ-модели для офлайн-перевода EN↔RU, более точной авто-синхронизации по речи, компактной англоязычной озвучки на 8 голосов и визуального поиска заставок и превью.
 
 - **Единая тонировка, подложка шапки Flat и управление с клавиатуры (`v5.0.8`)**: Выключение тонировки акцентов равномерно делает нейтральными неактивные панели с сохранением яркости выбранных кнопок и бейджей, возвращены подложки кнопок верхней панели в плоской теме, добавлены горячие клавиши и колесо мыши в плеере, резервная термозащита по батарее и фикс поворота на 180° в OpenGL ES.
 
@@ -189,3 +189,8 @@
 - **Apache Commons Net (Apache License 2.0)**: Клиент FTP/FTPS (`commons-net`). См. [`licenses/LICENSE_COMMONS_NET.txt`](licenses/LICENSE_COMMONS_NET.txt).
 - **JSch (`mwiede/jsch`, BSD-3-Clause License)**: Клиент SSH2/SFTP (`com.github.mwiede:jsch`). См. [`licenses/LICENSE_JSCH.txt`](licenses/LICENSE_JSCH.txt).
 - **librqbit (`ikatson/rqbit`, Apache License 2.0)**: Встроенный последовательный BitTorrent-движок на Rust (только в сборке GitHub). См. [`licenses/LICENSE_LIBRQBIT.txt`](licenses/LICENSE_LIBRQBIT.txt).
+- **rust-glass (MIT OR Apache-2.0)**: Референс оптической шейдерной модели жидкого стекла для Android 13+. См. [`licenses/LICENSE_RUST_GLASS.txt`](licenses/LICENSE_RUST_GLASS.txt).
+- **Silero VAD v5 (MIT License)**: Опциональная модель определения речи для более точной авто-синхронизации субтитров. См. [`licenses/LICENSE_SILERO_VAD.txt`](licenses/LICENSE_SILERO_VAD.txt).
+- **KittenTTS v0.8 Nano (Apache License 2.0)**: Опциональная компактная англоязычная нейро-озвучка субтитров на 8 голосов. См. [`licenses/LICENSE_KITTENTTS.txt`](licenses/LICENSE_KITTENTTS.txt).
+- **OPUS-MT EN↔RU (Apache-2.0 / CC-BY-4.0)**: Опциональные локальные пакеты офлайн-перевода субтитров. См. [`licenses/LICENSE_OPUS_MT.txt`](licenses/LICENSE_OPUS_MT.txt).
+- **MobileNetV4-Conv-Small (Apache License 2.0)**: Опциональная модель визуальных признаков для резервного поиска заставок и оценки превью. См. [`licenses/LICENSE_MOBILENETV4.txt`](licenses/LICENSE_MOBILENETV4.txt).

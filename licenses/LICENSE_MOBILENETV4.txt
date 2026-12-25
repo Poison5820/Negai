@@ -1,0 +1,12 @@
+MobileNetV4-Conv-Small (ONNX INT8 Visual Feature Embedder)
+Copyright (c) Google LLC / timm contributors
+Base Model: timm/mobilenetv4_conv_small.e2400_r224_in1k
+ONNX Distribution: onnx-community/mobilenetv4_conv_small.e2400_r224_in1k
+License: Apache License, Version 2.0
+
+Used optionally on demand (not bundled inside the APK) for visual scene similarity,
+opening/ending detection fallback, and semantic thumbnail quality scoring.
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file
+except in compliance with the License. You may obtain a copy of the License at
+http://www.apache.org/licenses/LICENSE-2.0.
