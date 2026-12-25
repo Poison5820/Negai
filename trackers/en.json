@@ -1,15 +1,13 @@
 {
   "version": 1,
   "language": "en",
-  "description": "English & Global P2P Trackers (Nyaa, AnimeTosho, Torrents-CSV, ApiBay)",
+  "description": "English & Global P2P Trackers (Nyaa, Torrents-CSV, ApiBay, YTS)",
   "nyaa_mirrors": [
-    "https://nyaa.si/?c=1_2",
-    "https://nyaa.land/?c=1_2",
-    "https://feed.animetosho.org"
+    "https://nyaa.si/?c=1_2"
   ],
   "apibay_mirrors": [
+    "https://torrents-csv.com",
     "https://apibay.org",
-    "https://piratebay.party/apibay",
-    "https://torrents-csv.com"
+    "https://movies-api.accel.li"
   ]
 }

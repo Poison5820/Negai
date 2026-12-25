@@ -1,10 +1,11 @@
 {
   "version": 1,
   "language": "ja",
-  "description": "Japanese / Raw Anime P2P Trackers (Nyaa Raw, TokyoTosho, AnimeTosho)",
+  "description": "Japanese / Raw Anime P2P Trackers (Nyaa Raw, Mikan, Bangumi.moe, ACG.RIP)",
   "nyaa_mirrors": [
     "https://nyaa.si/?c=1_4",
-    "https://www.tokyotosho.info",
-    "https://feed.animetosho.org"
+    "https://mikanani.me",
+    "https://bangumi.moe",
+    "https://acg.rip"
   ]
 }

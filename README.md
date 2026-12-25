@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-5.0.8-FF80AB?style=flat-square" alt="Version 5.0.8" />
+  <img src="https://img.shields.io/badge/version-5.0.9-FF80AB?style=flat-square" alt="Version 5.0.9" />
   <img src="https://img.shields.io/badge/package-app.negai.player-00B8D4?style=flat-square" alt="Package ID" />
   <img src="https://img.shields.io/badge/platform-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Platform" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -42,7 +42,9 @@ Install and update Negai automatically via **Obtainium** or download the APK for
 
 ---
 
-## What's New in Release 5.0.8
+## What's New in Release 5.0.9
+
+- **Smooth 2× Speed Audio, Reliable P2P Search, 3D/PGS/HDR Fixes & Cleaner Settings (`v5.0.9`)**: Rebuilt speed stretching for artifact-free 1.5×–2.0× playback and 5.1/7.1 Opus/Vorbis surround audio, replaced dead tracker mirrors with fault-isolated search and accurate sizes across VPN/DNS switches, fixed 3D stereo framing, Blu-ray/TV graphical subtitles (PGS, VobSub, DVB), and HLG/HDR10+/Dolby Vision/10-bit SDR handling, plus streamlined settings with unified (i) info tips and overlap-free landscape HUD.
 
 - **Consistent Accent Tinting, Flat Header Controls & Desktop Input (`v5.0.8`)**: Turning off accent tinting now cleanly neutralizes inactive panels while preserving active buttons and selected controls, restores Flat top-bar button backdrops, adds player keyboard shortcuts and mouse-wheel volume/seek, adds battery-temperature thermal fallback, and fixes 180° OpenGL ES video rotation.
 
