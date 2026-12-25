@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "language": "en",
+  "description": "English & Global P2P Trackers (Nyaa, Torrents-CSV, ApiBay, YTS)",
+  "nyaa_mirrors": [
+    "https://nyaa.si/?c=1_2"
+  ],
+  "apibay_mirrors": [
+    "https://torrents-csv.com",
+    "https://apibay.org",
+    "https://movies-api.accel.li"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "language": "ru",
+  "description": "Russian & CIS P2P Trackers (JacRed, Rutor, AniLibria)",
+  "jacred_mirrors": [
+    "https://jr.maxvol.pro"
+  ],
+  "rutor_mirrors": [
+    "https://rutor.info",
+    "https://rutor.is"
+  ],
+  "rutracker_mirrors": [],
+  "anilibria_mirrors": [
+    "https://anilibria.top",
+    "https://aniliberty.top"
+  ]
+}
