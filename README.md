@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-5.1.1-FF80AB?style=flat-square" alt="Version 5.1.1" />
+  <img src="https://img.shields.io/badge/version-5.1.2-FF80AB?style=flat-square" alt="Version 5.1.2" />
   <img src="https://img.shields.io/badge/package-app.negai.player-00B8D4?style=flat-square" alt="Package ID" />
   <img src="https://img.shields.io/badge/platform-Android_8.0%2B_(API_26%2B)-3DDC84?style=flat-square&logo=android" alt="Platform" />
   <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1_FP16-7C4DFF?style=flat-square" alt="GPU Compute" />
@@ -42,7 +42,9 @@ Install and update Negai automatically via **Obtainium** or download the APK for
 
 ---
 
-## What's New in Release 5.1.1
+## What's New in Release 5.1.2
+
+- **AI & Models Hub, Clearer Subtitles/TTS & Streamlined Player (`v5.1.2`)**: Added a dedicated «AI & Models» section with category storage bar, 1-tap starter packs, and on-demand motion smoothing weights (−8.5 MB APK, tiny ArtCNN kept built in); streamlined the landscape subtitles panel into 3 tabs (Tracks, Translate, Voiceover) with a 1-line pipeline bar, explicit voiceover language picker, 1-tap Translate & Voiceover, honest online/offline translators, and restored ±60 s delay range; grouped player controls into clean icon-only glass islands with resolution/HDR under the title, one unified Stream button for quality switching & offline downloads, dead-center outward-expanding Motion Smoothing & Upscale buttons, preserved hold menus (plus new Scale & Tools hold), a 4-tab Player Menu, crisp Light Liquid Glass contrast, and destructive action confirmations.
 
 - **Reliability, Audio Accuracy & Faster Startup (`v5.1.1`)**: Resolved rare crashes in offline subtitle translation, voiceover, and scene analysis; hardened download cancellation, backup rules, and built-in P2P local access; restored crisp contrast in Light-theme player controls; improved mono/surround playback and speed stretching while removing overhead when effects are off; kept offline translation strictly offline; moved neural upscaler warm-up into the background; and aligned settings search across Basic and Advanced modes.
 
@@ -197,3 +199,6 @@ Install and update Negai automatically via **Obtainium** or download the APK for
 - **KittenTTS v0.8 Nano (Apache License 2.0)**: Optional compact 8-voice English neural subtitle voiceover pack. See [`licenses/LICENSE_KITTENTTS.txt`](licenses/LICENSE_KITTENTTS.txt).
 - **OPUS-MT EN↔RU (Apache-2.0 / CC-BY-4.0)**: Optional on-demand local subtitle translation packs. See [`licenses/LICENSE_OPUS_MT.txt`](licenses/LICENSE_OPUS_MT.txt).
 - **MobileNetV4-Conv-Small (Apache License 2.0)**: Optional visual feature model for Smart Skip fallback and thumbnail selection. See [`licenses/LICENSE_MOBILENETV4.txt`](licenses/LICENSE_MOBILENETV4.txt).
+- **Kokoro-82M v1.0 INT8 (Apache License 2.0)**: Optional studio-grade 5-voice English neural subtitle voiceover pack. See [`licenses/LICENSE_KOKORO.txt`](licenses/LICENSE_KOKORO.txt).
+- **Utrobin VITS RU (Apache License 2.0)**: Optional Russian neural subtitle voiceover pack. See [`licenses/LICENSE_UTROBIN_VITS.txt`](licenses/LICENSE_UTROBIN_VITS.txt).
+- **NovaSR (Apache License 2.0)**: Optional lightweight neural high-frequency audio restoration model. See [`licenses/LICENSE_NOVASR.txt`](licenses/LICENSE_NOVASR.txt).

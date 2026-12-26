@@ -1,0 +1,18 @@
+Utrobin VITS Russian TTS (ONNX)
+Upstream: https://huggingface.co/utrobinmv/tts_ru_free_hf_vits_low_multispeaker
+Copyright (c) Nikolay Utrobin (utrobinmv)
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+Note: Utrobin VITS RU weights are NOT bundled in the Negai APK. They are
+downloaded strictly on demand by the user via the AI Models hub with SHA-256 verification.
