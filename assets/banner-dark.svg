@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="Negai v6.0.0 — Android Video &amp; Anime Player">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="1278" height="338" rx="28" ry="28"/>
+    </clipPath>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0B12"/>
+      <stop offset="52%" stop-color="#110F1B"/>
+      <stop offset="100%" stop-color="#151120"/>
+    </linearGradient>
+    <radialGradient id="glow-sakura" cx="16%" cy="86%" r="54%">
+      <stop offset="0%" stop-color="#FF4D8D" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#FF4D8D" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FF4D8D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-cyan" cx="84%" cy="46%" r="40%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="58%" stop-color="#8B5CF6" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top-edge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF6BA3" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#FF6BA3" stop-opacity="0.55"/>
+      <stop offset="68%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glass-back" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="glass-mid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5C93" stop-opacity="0.28"/>
+      <stop offset="52%" stop-color="#1E1930" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.26"/>
+    </linearGradient>
+    <linearGradient id="glass-front" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#221D34" stop-opacity="0.90"/>
+      <stop offset="55%" stop-color="#141322" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#162134" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="rim-front" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFB3CE" stop-opacity="0.78"/>
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="prism-play" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE4EE"/>
+      <stop offset="50%" stop-color="#FF6BA3"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="waveform-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF5C93" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#FF80AB" stop-opacity="0.90"/>
+      <stop offset="68%" stop-color="#7DD3FC" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="arc-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF5C93" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C4B5FD" stop-opacity="0.50"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="progress-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF4D8D"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="1280" height="340" fill="url(#bg-dark)"/>
+    <rect x="0" y="0" width="1280" height="340" fill="url(#glow-sakura)"/>
+    <rect x="0" y="0" width="1280" height="340" fill="url(#glow-cyan)"/>
+    <rect x="36" y="1" width="1208" height="1.5" fill="url(#top-edge)"/>
+
+    <!-- Subtle optical refraction arcs across right side -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M 760 328 C 865 208 1030 96 1295 34" stroke="url(#arc-grad)" stroke-width="1.4"/>
+      <path d="M 792 345 C 905 224 1068 118 1295 62" stroke="url(#arc-grad)" stroke-width="1" stroke-opacity="0.55"/>
+      <circle cx="1028" cy="170" r="146" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1" stroke-dasharray="3 7"/>
+      <circle cx="1028" cy="170" r="112" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+    </g>
+
+    <!-- Right Abstract Layered Cinema Glass & Prism Visual -->
+    <g>
+      <!-- Back translucent frame -->
+      <g transform="translate(1058, 134) rotate(8)">
+        <rect x="-126" y="-72" width="252" height="144" rx="22" fill="url(#glass-back)" stroke="#C4B5FD" stroke-opacity="0.30" stroke-width="1.2"/>
+      </g>
+
+      <!-- Middle refracting glass frame -->
+      <g transform="translate(1008, 198) rotate(-7)">
+        <rect x="-132" y="-75" width="264" height="150" rx="22" fill="url(#glass-mid)" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1.25"/>
+      </g>
+
+      <!-- Foreground sleek cinema player glass card -->
+      <g transform="translate(1030, 170) rotate(-1.5)">
+        <rect x="-138" y="-82" width="276" height="164" rx="24" fill="url(#glass-front)" stroke="url(#rim-front)" stroke-width="1.6"/>
+        <!-- Inner subtle sheen -->
+        <path d="M -114 -81 L 114 -81 C 127 -81 137 -71 137 -58 L 137 -26 C 68 -48 -42 -42 -137 -12 L -137 -58 C -137 -71 -127 -81 -114 -81 Z" fill="#FFFFFF" fill-opacity="0.045"/>
+
+        <!-- Top pill indicator inside frame -->
+        <rect x="-116" y="-62" width="58" height="18" rx="9" fill="#0B0C14" fill-opacity="0.65" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8"/>
+        <circle cx="-104" cy="-53" r="3" fill="#38BDF8"/>
+        <text x="-82" y="-49.5" text-anchor="middle" font-family="'Inter','Manrope','Segoe UI',system-ui,-apple-system,sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.4" fill="#E4F4FF">FP16</text>
+
+        <rect x="64" y="-62" width="52" height="18" rx="9" fill="#0B0C14" fill-opacity="0.65" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8"/>
+        <text x="90" y="-49.5" text-anchor="middle" font-family="'Inter','Manrope','Segoe UI',system-ui,-apple-system,sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.4" fill="#FFE0EC">HDR</text>
+
+        <!-- Center circular lens halo + crisp play prism -->
+        <circle cx="0" cy="-6" r="40" fill="#FF5C93" fill-opacity="0.10"/>
+        <circle cx="0" cy="-6" r="30" fill="#181528" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.3"/>
+        <path d="M -8 -20 L 16 -6 L -8 8 Z" fill="url(#prism-play)"/>
+
+        <!-- Perceptual audio waveform line -->
+        <path d="M -116 42 Q -96 32 -76 42 T -36 42 T 4 36 T 44 42 T 84 40 T 116 42" fill="none" stroke="url(#waveform-grad)" stroke-width="2.1" stroke-linecap="round"/>
+
+        <!-- Sleek 3dp progress bar -->
+        <rect x="-116" y="58" width="232" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.16"/>
+        <rect x="-116" y="58" width="154" height="4" rx="2" fill="url(#progress-grad)"/>
+        <circle cx="38" cy="60" r="5.5" fill="#FAFAFC"/>
+      </g>
+
+      <!-- Subtle floating refraction accent pill -->
+      <rect x="1116" y="232" width="76" height="24" rx="12" fill="#141827" fill-opacity="0.88" stroke="#7DD3FC" stroke-opacity="0.48" stroke-width="1.15"/>
+      <text x="1154" y="248" text-anchor="middle" font-family="'Inter','Manrope','Segoe UI',system-ui,-apple-system,sans-serif" font-size="11" font-weight="700" letter-spacing="0.3" fill="#B8ECFF">60 / 120</text>
+    </g>
+
+    <!-- Left Brand Copy -->
+    <g>
+      <!-- Studio Eyebrow -->
+      <path d="M 74 71 L 79 78 L 74 85 L 69 78 Z" fill="#FF6BA3"/>
+      <text x="89" y="82.5" font-family="'Inter','Manrope','Segoe UI',system-ui,-apple-system,sans-serif" font-size="12.5" font-weight="700" letter-spacing="2.4" fill="#B7B0C9">PHOSPHENE SOFTWARE</text>
+
+      <!-- Wordmark + Version Pill -->
+      <text x="66" y="158" font-family="'Inter','Manrope','Segoe UI',system-ui,-apple-system,sans-serif" font-size="72" font-weight="800" letter-spacing="-2.4" fill="#FAFAFC">negai</text>
+      <g transform="translate(304, 118)">
+        <rect width="108" height="36" rx="18" fill="#331728" stroke="#FF6BA3" stroke-width="1.4"/>
+        <text x="54" y="23.5" text-anchor="middle" font-family="'Inter','Manrope','Segoe UI',system-ui,-apple-system,sans-serif" font-size="16" font-weight="700" letter-spacing="0.2" fill="#FFB0CC">v6.0.0</text>
+      </g>
+
+      <!-- Concise Tagline -->
+      <text x="68" y="206" font-family="'Inter','Manrope','Segoe UI',system-ui,-apple-system,sans-serif" font-size="22" font-weight="500" letter-spacing="-0.15" fill="#D7D3E3">Android Video &amp; Anime Player · Vulkan FP16 · AI</text>
+
+      <!-- Feature Pills (generous width + centered text with clear dot breathing room) -->
+      <g transform="translate(68, 244)">
+        <rect width="92" height="34" rx="17" fill="#1B1826" stroke="#362F47" stroke-width="1.15"/>
+        <circle cx="18" cy="17" r="3.8" fill="#FF5C93"/>
+        <text x="31" y="21.5" font-family="'Inter','Manrope','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#F1EEF8">MEMC</text>
+      </g>
+      <g transform="translate(170, 244)">
+        <rect width="178" height="34" rx="17" fill="#1B1826" stroke="#362F47" stroke-width="1.15"/>
+        <circle cx="18" cy="17" r="3.8" fill="#38BDF8"/>
+        <text x="31" y="21.5" font-family="'Inter','Manrope','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#F1EEF8">Anime4K / ArtCNN</text>
+      </g>
+      <g transform="translate(358, 244)">
+        <rect width="136" height="34" rx="17" fill="#1B1826" stroke="#362F47" stroke-width="1.15"/>
+        <circle cx="18" cy="17" r="3.8" fill="#4ADE80"/>
+        <text x="31" y="21.5" font-family="'Inter','Manrope','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#F1EEF8">32-bit Audio</text>
+      </g>
+      <g transform="translate(504, 244)">
+        <rect width="178" height="34" rx="17" fill="#1B1826" stroke="#362F47" stroke-width="1.15"/>
+        <circle cx="18" cy="17" r="3.8" fill="#C084FC"/>
+        <text x="31" y="21.5" font-family="'Inter','Manrope','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#F1EEF8">AI Subtitles &amp; TTS</text>
+      </g>
+      <g transform="translate(692, 244)">
+        <rect width="168" height="34" rx="17" fill="#1B1826" stroke="#362F47" stroke-width="1.15"/>
+        <circle cx="18" cy="17" r="3.8" fill="#FBBF24"/>
+        <text x="31" y="21.5" font-family="'Inter','Manrope','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#F1EEF8">Direct P2P / NAS</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1278" height="338" rx="28" ry="28" fill="none" stroke="#2F2840" stroke-width="1.5"/>
+</svg>

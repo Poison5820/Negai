@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 566 170" width="566" height="170" role="img" aria-label="Download APK from GitHub Releases">
+  <defs>
+    <linearGradient id="dl-accent-en" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6BA3"/>
+      <stop offset="55%" stop-color="#E11D6D"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="560" height="164" rx="30" ry="30" fill="#050508" stroke="#8C8C96" stroke-width="6"/>
+  <!-- Crisp Download Icon inside rounded brand squircle -->
+  <g transform="translate(32, 35)">
+    <rect x="0" y="0" width="100" height="100" rx="25" fill="url(#dl-accent-en)"/>
+    <path d="M 50 23 L 50 61" fill="none" stroke="#FFFFFF" stroke-width="9.5" stroke-linecap="round"/>
+    <path d="M 32 47 L 50 65 L 68 47" fill="none" stroke="#FFFFFF" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 26 77 L 74 77" fill="none" stroke="#FFFFFF" stroke-width="9.5" stroke-linecap="round"/>
+  </g>
+  <!-- Text Block matching Obtainium visual hierarchy -->
+  <text x="156" y="66" font-family="'Inter','Manrope','Segoe UI',system-ui,-apple-system,sans-serif" font-size="24" font-weight="600" letter-spacing="1.2" fill="#F2F2F7">GITHUB RELEASES</text>
+  <text x="156" y="121" font-family="'Inter','Manrope','Segoe UI',system-ui,-apple-system,sans-serif" font-size="44" font-weight="600" letter-spacing="-0.6" fill="#FFFFFF">Download APK</text>
+</svg>
