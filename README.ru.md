@@ -12,11 +12,13 @@
   </p>
 
   <p>
-    <a href="https://github.com/Poison5820/Negai/releases/latest"><img src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-v6.0.0-C2185B?style=flat-square&amp;labelColor=16141D" alt="Версия v6.0.0" /></a>
-    <img src="https://img.shields.io/badge/Android-8.0%2B_(API_26%2B)-1B873F?style=flat-square&amp;labelColor=16141D" alt="Android 8.0+" />
-    <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1-007B8F?style=flat-square&amp;labelColor=16141D" alt="Vulkan 1.1 и GLES 3.1" />
-    <img src="https://img.shields.io/badge/ELF-%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B_16_%D0%9A%D0%91-5E35B1?style=flat-square&amp;labelColor=16141D" alt="Выравнивание 16 КБ" />
-    <img src="https://img.shields.io/badge/%D0%9F%D1%80%D0%B8%D0%B2%D0%B0%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%91%D0%B5%D0%B7_%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B_%E2%80%A2_%D0%91%D0%B5%D0%B7_%D1%82%D1%80%D0%B5%D0%BA%D0%B8%D0%BD%D0%B3%D0%B0-0E7A4E?style=flat-square&amp;labelColor=16141D" alt="Без рекламы и трекинга" />
+    <a href="https://github.com/Poison5820/Negai/releases/latest">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/meta-badges-ru-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="assets/meta-badges-ru-light.svg" />
+        <img src="assets/meta-badges-ru-dark.svg" alt="v6.0.0 · Android 8.0+ · Vulkan 1.1 · GLES 3.1 · Страницы 16 КБ · Без рекламы и трекинга" height="34" />
+      </picture>
+    </a>
   </p>
 
   <p>

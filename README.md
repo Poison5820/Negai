@@ -12,11 +12,13 @@
   </p>
 
   <p>
-    <a href="https://github.com/Poison5820/Negai/releases/latest"><img src="https://img.shields.io/badge/version-v6.0.0-C2185B?style=flat-square&amp;labelColor=16141D" alt="Version v6.0.0" /></a>
-    <img src="https://img.shields.io/badge/Android-8.0%2B_(API_26%2B)-1B873F?style=flat-square&amp;labelColor=16141D" alt="Android 8.0+" />
-    <img src="https://img.shields.io/badge/GPU-Vulkan_1.1_%E2%80%A2_GLES_3.1-007B8F?style=flat-square&amp;labelColor=16141D" alt="Vulkan 1.1 and GLES 3.1" />
-    <img src="https://img.shields.io/badge/ELF-16_KB_Page_Size-5E35B1?style=flat-square&amp;labelColor=16141D" alt="16 KB Page Size" />
-    <img src="https://img.shields.io/badge/Privacy-Zero_Ads_%E2%80%A2_Zero_Tracking-0E7A4E?style=flat-square&amp;labelColor=16141D" alt="Zero Ads and Zero Tracking" />
+    <a href="https://github.com/Poison5820/Negai/releases/latest">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/meta-badges-en-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="assets/meta-badges-en-light.svg" />
+        <img src="assets/meta-badges-en-dark.svg" alt="v6.0.0 · Android 8.0+ · Vulkan 1.1 · GLES 3.1 · 16 KB Page Size · Zero Ads &amp; Tracking" height="34" />
+      </picture>
+    </a>
   </p>
 
   <p>

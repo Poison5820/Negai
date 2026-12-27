@@ -15,6 +15,6 @@
     <path d="M 26 77 L 74 77" fill="none" stroke="#FFFFFF" stroke-width="9.5" stroke-linecap="round"/>
   </g>
   <!-- Text Block matching Obtainium visual hierarchy -->
-  <text x="156" y="66" font-family="'Inter','Manrope','Segoe UI',system-ui,-apple-system,sans-serif" font-size="23" font-weight="600" letter-spacing="1.0" fill="#F2F2F7">ПОСЛЕДНИЙ РЕЛИЗ</text>
+  <text x="156" y="66" font-family="'Inter','Manrope','Segoe UI',system-ui,-apple-system,sans-serif" font-size="25" font-weight="700" letter-spacing="1.1" fill="#F2F2F7">ПОСЛЕДНИЙ РЕЛИЗ</text>
   <text x="156" y="121" font-family="'Inter','Manrope','Segoe UI',system-ui,-apple-system,sans-serif" font-size="44" font-weight="600" letter-spacing="-0.5" fill="#FFFFFF">Скачать APK</text>
 </svg>

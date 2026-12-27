@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 882 34" width="882" height="34" role="img" aria-label="v6.0.0 · Android 8.0+ · Vulkan 1.1 · GLES 3.1 · 16 KB Page Size · Zero Ads &amp; Tracking">
+  <g font-family="'Inter','Manrope','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" text-anchor="start" dominant-baseline="central">
+    <!-- Pill 1: v6.0.0 -->
+    <rect x="10" y="3" width="96" height="28" rx="14" fill="#FCE8F0" stroke="#C2185B" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="28" cy="17" r="3.5" fill="#C2185B"/>
+    <text x="40" y="17.5" fill="#8C0D42">v6.0.0</text>
+    <!-- Pill 2: Android 8.0+ -->
+    <rect x="118" y="3" width="146" height="28" rx="14" fill="#F5F6FA" stroke="#D5D8E4" stroke-width="1.2"/>
+    <circle cx="136" cy="17" r="3.5" fill="#0F7A4D"/>
+    <text x="148" y="17.5" fill="#1E2130">Android 8.0+</text>
+    <!-- Pill 3: Vulkan 1.1 · GLES 3.1 -->
+    <rect x="276" y="3" width="206" height="28" rx="14" fill="#F5F6FA" stroke="#D5D8E4" stroke-width="1.2"/>
+    <circle cx="294" cy="17" r="3.5" fill="#0274A8"/>
+    <text x="306" y="17.5" fill="#1E2130">Vulkan 1.1 · GLES 3.1</text>
+    <!-- Pill 4: 16 KB Page Size -->
+    <rect x="494" y="3" width="168" height="28" rx="14" fill="#F5F6FA" stroke="#D5D8E4" stroke-width="1.2"/>
+    <circle cx="512" cy="17" r="3.5" fill="#633BB3"/>
+    <text x="524" y="17.5" fill="#1E2130">16 KB Page Size</text>
+    <!-- Pill 5: Zero Ads & Tracking -->
+    <rect x="674" y="3" width="198" height="28" rx="14" fill="#F5F6FA" stroke="#D5D8E4" stroke-width="1.2"/>
+    <circle cx="692" cy="17" r="3.5" fill="#B45309"/>
+    <text x="704" y="17.5" fill="#1E2130">Zero Ads &amp; Tracking</text>
+  </g>
+</svg>
