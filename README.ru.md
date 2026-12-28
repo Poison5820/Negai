@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-    <img src="assets/banner-dark.svg" alt="Negai — 4K видеоплеер для аниме и кино на Android" width="100%" />
+    <img src="assets/banner-dark.svg" alt="Negai — аппаратный 4K видеоплеер для аниме и кино на Android" width="100%" />
   </picture>
 
   <br /><br />
@@ -12,21 +12,33 @@
   </p>
 
   <p>
+    <strong>Аппаратный 4K-видеоплеер для Android, созданный для ценителей аниме и кино — без рекламы и трекеров.</strong>
+  </p>
+
+  <p>
+    <a href="#галерея-интерфейса">Галерея</a> &nbsp;·&nbsp;
+    <a href="#основные-возможности">Возможности</a> &nbsp;·&nbsp;
+    <a href="#загрузка-и-проверка-целостности">Загрузка</a> &nbsp;·&nbsp;
+    <a href="#технический-справочник">Справочник</a>
+  </p>
+
+  <p>
     <a href="https://github.com/Poison5820/Negai/releases/latest">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="assets/meta-badges-ru-dark.svg" />
         <source media="(prefers-color-scheme: light)" srcset="assets/meta-badges-ru-light.svg" />
-        <img src="assets/meta-badges-ru-dark.svg" alt="v6.0.0 · Android 8.0+ · Vulkan 1.1 · GLES 3.1 · Страницы 16 КБ · Без рекламы и трекинга" height="34" />
+        <img src="assets/meta-badges-ru-dark.svg" alt="Android 8.0+ · Vulkan 1.1 · GLES 3.1 · Страницы 16 КБ · Без рекламы и трекинга" height="34" />
       </picture>
     </a>
   </p>
 
   <p>
-    <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/Poison5820/Negai"><img src="assets/badge_obtainium.png" alt="Скачать через Obtainium" width="160" height="48" /></a>&#160;&#160;<a href="https://github.com/Poison5820/Negai/releases/latest"><img src="assets/badge_download_ru.svg" alt="Скачать APK из последнего релиза" width="160" height="48" /></a>
+    <a href="https://github.com/Poison5820/Negai/releases/latest"><img src="https://img.shields.io/github/v/release/Poison5820/Negai?style=flat-square&amp;label=%D1%80%D0%B5%D0%BB%D0%B8%D0%B7&amp;color=e83e8c&amp;labelColor=181822" alt="Последний релиз на GitHub" height="20" /></a>&nbsp;
+    <a href="https://github.com/Poison5820/Negai/releases"><img src="https://img.shields.io/github/downloads/Poison5820/Negai/total?style=flat-square&amp;label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&amp;color=38bdf8&amp;labelColor=181822" alt="Всего скачиваний на GitHub" height="20" /></a>
   </p>
 
   <p>
-    <strong>Negai</strong> от студии <strong>Phosphene Software</strong> — аппаратный 4K-видеоплеер для Android, созданный для ценителей аниме и кино: нативный конвейер <strong>Vulkan 1.1 SPIR-V</strong> и <strong>OpenGL ES 3.1 FP16</strong>, упреждающий <strong>MEMC</strong>, естественный <strong>4K HDR10 / Dolby Vision</strong>, акустически откалиброванный <strong>32-битный звук+</strong>, локальные <strong>ИИ-модели</strong> и прямой стриминг <strong>P2P / NAS</strong> — полностью без рекламы и трекеров.
+    <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/Poison5820/Negai"><img src="assets/badge_obtainium.png" alt="Скачать через Obtainium" width="160" height="48" /></a>&#160;&#160;<a href="https://github.com/Poison5820/Negai/releases/latest"><img src="assets/badge_download_ru.svg" alt="Скачать APK из последнего релиза" width="160" height="48" /></a>
   </p>
 </div>
 
@@ -37,22 +49,35 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="assets/screenshots/player-hud-ru.png" alt="Жидкое стекло в плеере Negai с MEMC и звуковой волной" width="100%" /><br />
-      <sub><strong>Жидкое стекло в плеере</strong> — активный MEMC (<code>A · ×2</code>), звуковая волна <code>18 dp</code> и высокий контраст поверх светлых сцен</sub>
+      <a href="assets/screenshots/player-hud-ru.png"><img src="assets/screenshots/player-hud-ru.png" alt="Жидкое стекло в плеере Negai Precision Studio" width="100%" /></a><br />
+      <sub><strong>HUD плеера Precision Studio</strong> — полноразмерное Жидкое стекло без задержек, единый лоток MEMC (<code>A · ×2</code>) и <code>A4K · Чёткий</code>, минималистичная волна <code>10 dp</code></sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="assets/screenshots/player-drawer-eq-ru.png" alt="Боковое меню плеера Negai с 10-полосным эквалайзером" width="100%" /><br />
-      <sub><strong>Боковое меню в ландшафте</strong> — откалиброванный 10-полосный эквалайзер и настройки прямо поверх живого видео</sub>
+      <a href="assets/screenshots/player-drawer-eq-ru.png"><img src="assets/screenshots/player-drawer-eq-ru.png" alt="Боковое меню плеера Negai с 10-полосным эквалайзером" width="100%" /></a><br />
+      <sub><strong>10-полосный эквалайзер в стиле Poweramp</strong> — вертикальный Преамп, сброс в <code>0 дБ</code> по двойному тапу, свои пресеты, привязка к устройствам вывода и Авто-запас</sub>
     </td>
   </tr>
+</table>
+
+<p align="center">
+  <a href="assets/screenshots/themes-triptych-ru.png"><img src="assets/screenshots/themes-triptych-ru.png" alt="Сравнение материалов плеера Negai: Плоский, Минеральное матовое и Жидкое стекло" width="100%" /></a><br />
+  <sub><strong>Три единых материала на одном живом кадре</strong> — непрозрачный <strong>Плоский</strong>, калиброванное <strong>Минеральное матовое</strong> и <strong>Жидкое стекло</strong> без задержек</sub>
+</p>
+
+<p align="center">
+  <a href="assets/screenshots/split-compare-upscale.png"><img src="assets/screenshots/split-compare-upscale.png" alt="Шторка До / После в реальном времени: Оригинал против Anime4K Ultra" width="100%" /></a><br />
+  <sub><strong>Живая шторка «До / После»</strong> — интерактивное сравнение качества апскейла прямо внутри compute-конвейера Vulkan 1.1</sub>
+</p>
+
+<table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="assets/screenshots/library-amoled-ru.png" alt="Библиотека Negai в режиме AMOLED" width="276" /><br />
-      <sub><strong>Библиотека AMOLED</strong> — единые сквирклы, индикаторы прогресса <code>3 dp</code> и табличные цифры счётчиков</sub>
+      <a href="assets/screenshots/library-amoled-ru.png"><img src="assets/screenshots/library-amoled-ru.png" alt="Библиотека Negai в режиме AMOLED" width="276" /></a><br />
+      <sub><strong>Библиотека AMOLED</strong> — архитектурные карточки со скосами, лаконичный нижний док и табличные счётчики</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="assets/screenshots/ai-hub-ru.png" alt="Раздел Нейросети и модели в Negai" width="276" /><br />
-      <sub><strong>Нейросети и модели</strong> — учёт места по категориям, готовые наборы, проверка SHA-256 и встроенная ArtCNN (24 КБ)</sub>
+      <a href="assets/screenshots/ai-hub-ru.png"><img src="assets/screenshots/ai-hub-ru.png" alt="Раздел Нейросети и модели в Negai" width="276" /></a><br />
+      <sub><strong>Нейросети и модели</strong> — учёт места по категориям, наборы в одно нажатие, проверка SHA-256 и встроенная ArtCNN (24 КБ)</sub>
     </td>
   </tr>
 </table>
@@ -61,47 +86,87 @@
 
 ## Основные возможности
 
-Неиспользуемые эффекты полностью обходятся на CPU, GPU и в аудиоконвейере — заряд батареи и плавность интерфейса не страдают.
+Неиспользуемые эффекты полностью обходятся на CPU, GPU и в аудиоконвейере — батарея и отзывчивость интерфейса не страдают.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h4>Апскейл и постобработка</h4>
-      Нативный GPU Compute на <strong>Vulkan 1.1 SPIR-V</strong> и <strong>GLES 3.1 FP16</strong>: встроенная нейросеть <strong>ArtCNN C4F16</strong> (24 КБ, 2×), <strong>Anime4K v4</strong>, <strong>AMD FSR 1.0</strong> (EASU + RCAS без ореолов), <strong>Qualcomm SGSR v1</strong>, <strong>16-битный дебандинг</strong>, резкость CAS, зерно плёнки, подавление ореолов, умное автокадрирование и GPU-детектор стиля.
+      <ul>
+        <li>Нативный zero-copy конвейер <strong>Vulkan 1.1 SPIR-V</strong> и <strong>GLES 3.1 FP16</strong></li>
+        <li>Встроенная нейросеть <strong>ArtCNN C4F16</strong> (24 КБ, 2×), <strong>Anime4K v4</strong>, <strong>AMD FSR 1.0</strong> и <strong>Qualcomm SGSR v1</strong></li>
+        <li><strong>16-битный дебандинг</strong>, резкость CAS, зерно плёнки, подавление ореолов, автокадрирование и детектор стиля</li>
+        <li>Интерактивная шторка <strong>«До / После»</strong> в реальном времени</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
       <h4>Плавность движений (MEMC) и VRR</h4>
-      10-кадровое FIFO-опережение с определением темпа аниме <code>1s / 2s / 3s</code>, скачиваемая нейросеть <strong>RIFE v4.22-lite</strong> и двунаправленный оптический поток <strong>OpenCV DIS L5–L2</strong> (<code>×2 / 60 к/с / Макс. Гц</code>), шторка <strong>«До / После»</strong> и адаптивная синхронизация <strong>LTPO ARR / VRR / LFC</strong>.
+      <ul>
+        <li>10-кадровое FIFO-опережение с определением темпа аниме <code>1s / 2s / 3s</code></li>
+        <li>Скачиваемая нейросеть <strong>RIFE v4.22-lite</strong> и двунаправленный оптический поток <strong>OpenCV DIS</strong></li>
+        <li>Профили контента <code>Авто / Аниме / Кино</code> и цели <code>×2 / 60 к/с / Макс. Гц</code></li>
+        <li>Адаптивная синхронизация частоты экрана <strong>LTPO ARR / VRR / LFC</strong></li>
+      </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>Цвет, HDR10 / Dolby Vision и 3D</h4>
-      Аппаратный 10-битный <strong>HDR10</strong>, <strong>HDR10+</strong>, <strong>HLG</strong> и <strong>Dolby Vision</strong> (включая тонмаппинг Profile 7 / 8 <code>BT.2390</code>), 7 профилей цвета (включая <code>День</code>) + 5 слайдеров, <strong>3D SBS / TAB / Full-SBS</strong> и асинхронная подсветка <strong>Ambient Glow</strong> <code>64×36</code>.
+      <ul>
+        <li>Аппаратный 10-битный <strong>HDR10</strong>, <strong>HDR10+</strong>, <strong>HLG</strong> и <strong>Dolby Vision</strong> (включая Profile 7/8 <code>BT.2390</code>)</li>
+        <li>7 откалиброванных профилей цвета (включая <code>День</code>) и 5 точных ползунков</li>
+        <li>Режимы просмотра <strong>3D SBS / TAB / Full-SBS</strong></li>
+        <li>Асинхронная фоновая подсветка <strong>Ambient Glow</strong> <code>64×36</code></li>
+      </ul>
     </td>
     <td width="50%" valign="top">
-      <h4>Оптика, темы и Центр ИИ</h4>
-      Три единых графических стиля — <strong>Жидкое стекло</strong> (AGSL на Android 13+), адаптивное <strong>матовое акриловое стекло</strong> и безобводочный матовый <strong>Плоский (Flat)</strong> — в Светлом, Тёмном и AMOLED режимах с выразительными палитрами и разделом <strong>«Нейросети и модели»</strong>.
+      <h4>Интерфейс, оптика и Центр ИИ</h4>
+      <ul>
+        <li>Единооконное <strong>Жидкое стекло без задержек</strong> (AGSL), <strong>Минеральное матовое</strong> и непрозрачный <strong>Плоский</strong></li>
+        <li>Библиотека и Центр ИИ со скосами и строгий плеер <strong>Precision Studio</strong> (<code>8/6 dp</code>)</li>
+        <li>Прокручиваемое меню плеера на 8 вкладок (открывается на «Видео») и единые «Жесты и ориентация»</li>
+        <li>Независимый режим <strong>«Панели HUD без фона»</strong> и раздел <strong>«Нейросети и модели»</strong></li>
+      </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>Студийный Звук+ и 10-полосный EQ</h4>
-      32-битный <code>PCM_FLOAT</code>, откалиброванный <strong>10-полосный эквалайзер ISO</strong> (9 пресетов), бинауральный <strong>MIT KEMAR HRTF</strong> 5.1/7.1, расширение стерео, <strong>XTC</strong> для динамиков, реставрация ВЧ <strong>NovaSR</strong>, автогромкость <strong>LUFS</strong>, плавный <strong>WSOLA</strong> 2×, <strong>FFmpeg</strong> TrueHD/DTS-HD MA, синхронизация Bluetooth LE Audio и усиление до 300%.
+      <h4>Студийный Звук+ и Эквалайзер</h4>
+      <ul>
+        <li>32-битный <code>PCM_FLOAT</code>, <strong>10-полосный ISO EQ</strong>, вертикальный <strong>Преамп</strong> и сброс в <code>0 дБ</code> по двойному тапу</li>
+        <li>Сохранение своих пресетов и автоподстановка под устройство вывода (Динамик, BT, USB, Наушники)</li>
+        <li>Бинауральный <strong>MIT KEMAR HRTF</strong> 5.1/7.1, расширение стерео и <strong>XTC</strong> для динамиков</li>
+        <li>Реставрация ВЧ <strong>NovaSR</strong>, <strong>LUFS</strong>, плавный <strong>WSOLA</strong> 2×, <strong>FFmpeg</strong> TrueHD/DTS-HD MA и буст до 300%</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
       <h4>Субтитры, перевод и ИИ-озвучка</h4>
-      Нативный <strong>libass 0.17.5</strong> (ASS/SSA + шрифты из MKV), графические PGS/VobSub/DVB, кириллический шрифт <code>Жирный кино</code>, двойные субтитры, перевод по нажатию и экспорт в Anki, офлайновый перевод <strong>OPUS-MT EN↔RU</strong>, авто-синхронизация <strong>Silero VAD v5</strong> и озвучка с автоподбором пола по голосу оригинала (<strong>Utrobin VITS RU</strong>, <strong>Kokoro-82M</strong>, <strong>KittenTTS</strong>, системный TTS).
+      <ul>
+        <li>Нативный <strong>libass 0.17.5</strong> (ASS/SSA + шрифты MKV), PGS/VobSub/DVB и двойные субтитры</li>
+        <li>Перевод по нажатию на слово с экспортом в <strong>Anki</strong> и офлайн-переводом <strong>OPUS-MT EN↔RU</strong></li>
+        <li>Авто-синхронизация субтитров по речи <strong>Silero VAD v5</strong></li>
+        <li>Нейро-озвучка с подбором голоса (<strong>Utrobin VITS RU</strong>, <strong>Kokoro-82M</strong>, <strong>KittenTTS</strong>, системный TTS)</li>
+      </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>Умный пропуск и комфорт просмотра</h4>
-      Пропуск опенингов, повторов и титров (главы, опциональные онлайн-таймкоды, аудио Chroma FFT и визуальный <strong>MobileNetV4</strong>), профили на папку/сериал, бэкап и восстановление настроек в JSON, карточка «Следующая серия», Ночной режим, режим «Только звук», видео-закладки, звуковая волна <code>18 dp</code>, таймеры сна <code>90</code>/<code>120</code> мин и горячие клавиши.
+      <ul>
+        <li>Пропуск опенингов, повторов и титров: главы, онлайн-таймкоды, Chroma FFT и <strong>MobileNetV4</strong></li>
+        <li>Профили на папку/сериал, бэкап настроек в JSON, «Следующая серия» и видео-закладки</li>
+        <li>Минималистичная логарифмическая <strong>звуковая волна <code>10 dp</code></strong> и режим «Только звук»</li>
+        <li>Ночной режим, таймеры сна (<code>90 / 120 мин</code>) и управление с клавиатуры/мыши</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
       <h4>Сеть, медиасерверы и P2P</h4>
-      Прямой стриминг по <strong>SMB v2/v3</strong>, <strong>WebDAV</strong>, <strong>FTP/FTPS</strong> и <strong>SFTP</strong> (TOFU), синхронизация прогресса с <strong>Jellyfin / Emby / Plex</strong>, OAuth-скробблинг <strong>AniList / MAL / Shikimori / Trakt</strong>, офлайн-кэш серий и встроенный 16 КБ ELF движок <strong>Rust P2P</strong> (<code>librqbit</code>) + <strong>TorrServer</strong> в GitHub Community Edition.
+      <ul>
+        <li>Прямой стриминг по <strong>SMB v2/v3</strong>, <strong>WebDAV</strong>, <strong>FTP/FTPS</strong> и <strong>SFTP</strong> (TOFU)</li>
+        <li>Синхронизация прогресса с <strong>Jellyfin / Emby / Plex</strong> и офлайн-кэш серий</li>
+        <li>OAuth-скробблинг для <strong>AniList / MAL / Shikimori / Trakt</strong></li>
+        <li>16 КБ-выровненный <strong>Rust P2P</strong> (<code>librqbit</code>) + <strong>TorrServer</strong> в GitHub Community Edition</li>
+      </ul>
     </td>
   </tr>
 </table>
@@ -110,15 +175,22 @@
 
 ## Загрузка и проверка целостности
 
-Устанавливайте и автоматически обновляйте Negai через **[Obtainium](https://github.com/ImranR98/Obtainium)** (нажмите бейдж выше или добавьте `https://github.com/Poison5820/Negai`) либо скачайте подписанный APK под архитектуру вашего процессора:
+> [!TIP]
+> Устанавливайте и обновляйте Negai автоматически через **[Obtainium](https://github.com/ImranR98/Obtainium)** (`https://github.com/Poison5820/Negai`). Все официальные сборки `app.negai.player` подписаны постоянным сертификатом Phosphene Software, указанным ниже.
+
+- **Постоянный сертификат подписи APK (`SHA-256`)**: `25014c9151ce77586bb5fab69da3f13a0a13dfe65044fd138f93ec63a0128c16`
+- **Постоянные ссылки на последний релиз**: [`negai-arm64-v8a.apk` (Рекомендуется · 64-бит)](https://github.com/Poison5820/Negai/releases/latest/download/negai-arm64-v8a.apk) &nbsp;·&nbsp; [`negai-armeabi-v7a.apk` (32-битный ARM)](https://github.com/Poison5820/Negai/releases/latest/download/negai-armeabi-v7a.apk) &nbsp;·&nbsp; [Все релизы на GitHub](https://github.com/Poison5820/Negai/releases)
+- **Требования**: Android 8.0+ (`API 26+`); Android 10+ (`API 29+`) для нативного zero-copy конвейера Vulkan 1.1; Android 13+ (`API 33+`) для AGSL-преломления «Жидкого стекла». Все нативные библиотеки `.so` выровнены под **страницы памяти 16 КБ**.
+
+<details>
+<summary><strong>Контрольные суммы последнего опубликованного релиза (<code>SHA-256</code>)</strong></summary>
 
 | Файл (`app.negai.player`) | Точный размер | Контрольная сумма SHA-256 |
 | :--- | :--- | :--- |
-| [**`negai-arm64-v8a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.0.0/negai-arm64-v8a.apk)<br /><sub><code>arm64-v8a</code> · рекомендуется</sub> | `21 954 943 Б`<br /><sub><code>20.9 MiB</code> / <code>22.0 МБ</code></sub> | <sub><code>a29850aa1e7a5a840c3f480236dd7cc7d458743f585493adc29c0646df64f3fb</code></sub><br /><sub>Проверка: <a href="https://github.com/Poison5820/Negai/releases/download/v6.0.0/negai-arm64-v8a.apk.sha256"><code>.sha256</code></a></sub> |
-| [**`negai-armeabi-v7a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.0.0/negai-armeabi-v7a.apk)<br /><sub><code>armeabi-v7a</code> · 32-битный ARM</sub> | `20 393 651 Б`<br /><sub><code>19.5 MiB</code> / <code>20.4 МБ</code></sub> | <sub><code>b8a698f68a0d5a111a1892d6b4f89de2e5e6dfc405bc3df5df5509d69531d8a0</code></sub><br /><sub>Проверка: <a href="https://github.com/Poison5820/Negai/releases/download/v6.0.0/negai-armeabi-v7a.apk.sha256"><code>.sha256</code></a></sub> |
+| [**`negai-arm64-v8a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.1.0/negai-arm64-v8a.apk)<br /><sub><code>arm64-v8a</code> · рекомендуется</sub> | `22 101 674 Б`<br /><sub><code>21.1 MiB</code> / <code>22.1 МБ</code></sub> | <sub><code>6ef91bd70b9c2e33a6354c5b45ba88356f8093d3cf48c30253e0c3de11783843</code></sub><br /><sub>Проверка: <a href="https://github.com/Poison5820/Negai/releases/download/v6.1.0/negai-arm64-v8a.apk.sha256"><code>.sha256</code></a></sub> |
+| [**`negai-armeabi-v7a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.1.0/negai-armeabi-v7a.apk)<br /><sub><code>armeabi-v7a</code> · 32-битный ARM</sub> | `20 540 853 Б`<br /><sub><code>19.6 MiB</code> / <code>20.5 МБ</code></sub> | <sub><code>32976aeae251f8d13876e8fc5685c6fe339c44875ed858c079c22536be0e4830</code></sub><br /><sub>Проверка: <a href="https://github.com/Poison5820/Negai/releases/download/v6.1.0/negai-armeabi-v7a.apk.sha256"><code>.sha256</code></a></sub> |
 
-- **Постоянные ссылки на последний релиз**: [`negai-arm64-v8a.apk` (Latest)](https://github.com/Poison5820/Negai/releases/latest/download/negai-arm64-v8a.apk) · [`negai-armeabi-v7a.apk` (Latest)](https://github.com/Poison5820/Negai/releases/latest/download/negai-armeabi-v7a.apk) · [Все релизы на GitHub](https://github.com/Poison5820/Negai/releases)
-- **Требования**: Android 8.0+ (`API 26+`); Android 10+ (`API 29+`) для нативного zero-copy конвейера Vulkan 1.1; Android 13+ (`API 33+`) для AGSL-преломления «Жидкого стекла». Все нативные библиотеки `.so` выровнены под **страницы памяти 16 КБ**.
+</details>
 
 ---
 
@@ -130,8 +202,8 @@
 ```text
 ┌────────────────────────────────────────────────────────────────────────────┐
 │                        Слой UI (Jetpack Compose)                           │
-│   Плоский (Flat) · Матовое стекло · Жидкое стекло (120+ Гц Adaptive)       │
-│   Библиотека · Папки серий · P2P и NAS · Центр ИИ · HUD и меню плеера      │
+│   Плоский · Минеральное матовое · Жидкое стекло (0-Lag в едином окне)      │
+│   Библиотека · Папки · P2P и NAS · Центр ИИ · HUD плеера Precision Studio  │
 └─────────────────────────────────────┬──────────────────────────────────────┘
                                       │
 ┌─────────────────────────────────────▼──────────────────────────────────────┐
@@ -148,18 +220,18 @@
 └────────────────────────────────────────┘  └────────────────────────────────┘
 ```
 
-- **Нативный Zero-Copy Vulkan 1.1 (`NDK 27 / C++20 / SPIR-V`)**: кадры SDR, HDR10/HDR10+/HLG и 3D поступают в Vulkan напрямую через `AImageReader` / `AHardwareBuffer` (`VkSamplerYcbcrConversion`), выводятся в 10-битный PQ/HLG swapchain или через тонмаппинг `ITU-R BT.2390` в SDR и синхронизируются по `VK_GOOGLE_display_timing`. Переключение `Авто / Vulkan 1.1 / OpenGL ES 3.1` работает на лету с безопасным резервированием.
-- **Диагностика**: живой монитор `Stream HUD` (бэкенд compute, декодируемый и выходной FPS, герцовка экрана и множитель VRR, внутреннее разрешение, время GPU в `мс`, скорость сети и буфер) и **15-этапный аппаратный бенчмарк видео и UI** с экспортом отчёта в JSON/Markdown.
+- **Нативный Zero-Copy Vulkan 1.1 (`NDK 27 / C++20 / SPIR-V`)**: кадры SDR, HDR10/HDR10+/HLG и 3D поступают в Vulkan напрямую через `AImageReader` / `AHardwareBuffer` (`VkSamplerYcbcrConversion`). Стеклянные темы работают в едином окне `TextureView` с истинной нулевой задержкой преломления в полном разрешении, а Плоская тема, нативный 10-битный PQ/HLG HDR и Dolby Vision выводятся напрямую на `SurfaceView` с синхронизацией `VK_GOOGLE_display_timing`.
+- **Диагностика**: живой монитор `Инфо потока` (тип поверхности и compute-бэкенд, декодируемый и выходной FPS, герцовка и VRR, разрешение шейдеров, время GPU в `мс`, активные модули Audio DSP, скорость сети и буфер) и **15-этапный аппаратный бенчмарк видео и UI** с экспортом в JSON/Markdown.
 
 </details>
 
 <details>
-<summary><strong>Форматы, HDR-стандарты и пресеты 10-полосного эквалайзера</strong></summary>
+<summary><strong>Форматы, HDR-стандарты и 10-полосный эквалайзер</strong></summary>
 
 - **Кодеки и контейнеры**: аппаратный приоритет для `H.264`, `HEVC Main10`, `VP9`, `AV1` (`Авто / HW+ / SW`), защита `Hi10P`, собственный 192-байтный демультиплексор **Blu-ray BDAV (`.m2ts` / `.ts`)** с PGS-субтитрами, `.mkv`, `.mp4`, `.mov`, `.webm`, `.avi`, HLS `.m3u8`, DASH `.mpd` и **3D SBS / TAB / Full-SBS**.
 - **HDR и цвет**: нативные `HDR10`, `HDR10+` (`KEY_HDR10_PLUS_INFO`), `HLG` (`arib-std-b67`) и `Dolby Vision` (Profile 5 / Profile 7 и 8 `BT.2390` / Profile 10 AV1) в режиме `COLOR_MODE_HDR` без принудительного задирания системной яркости.
 - **Аудио и многоканал**: 32-битный тракт с `FFmpeg` (`DTS`, `DTS-HD Master Audio 7.1`, `Dolby TrueHD + Atmos`, `EAC3`, `FLAC`, `Opus`, `Vorbis`), автоподключение внешних дорожек (`.mka`, `.flac`, `.aac`, `.ac3`, `.dts`) на 120+ языках и плавный `WSOLA` для ускорения.
-- **10-полосный эквалайзер ISO (`31 Гц – 16 кГц`)**: 9 акустически откалиброванных пресетов — `Ровный`, `Динамики`, `Диалоги`, `Кино`, `Аниме`, `Глубокий бас`, `Мягкий`, `Чёткость` и `Пользовательский` — с мгновенным A/B-обходом.
+- **10-полосный эквалайзер ISO в стиле Poweramp (`31 Гц – 16 кГц`)**: 9 акустически откалиброванных пресетов (`Ровный`, `Динамики`, `Диалоги`, `Кино`, `Аниме`, `Глубокий бас`, `Мягкий`, `Чёткость`, `Пользовательский`), отдельный вертикальный **Преамп** (`-12..+12 дБ`), сброс любой полосы в `0.0 дБ` по двойному нажатию, сохранение своих пресетов, автопривязка к устройствам вывода (Динамик, Проводные, Bluetooth, USB DAC), Авто-запас громкости и мгновенный A/B-обход.
 
 </details>
 

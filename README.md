@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-    <img src="assets/banner-dark.svg" alt="Negai — Android Video &amp; Anime Player" width="100%" />
+    <img src="assets/banner-dark.svg" alt="Negai — Hardware-Accelerated 4K Android Video &amp; Anime Player" width="100%" />
   </picture>
 
   <br /><br />
@@ -12,21 +12,33 @@
   </p>
 
   <p>
+    <strong>Hardware-accelerated 4K Android video player built for anime enthusiasts and cinema purists — zero ads, zero tracking.</strong>
+  </p>
+
+  <p>
+    <a href="#visual-showcase">Showcase</a> &nbsp;·&nbsp;
+    <a href="#core-capabilities">Features</a> &nbsp;·&nbsp;
+    <a href="#downloads--integrity-verification">Downloads</a> &nbsp;·&nbsp;
+    <a href="#technical-reference">Technical Reference</a>
+  </p>
+
+  <p>
     <a href="https://github.com/Poison5820/Negai/releases/latest">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="assets/meta-badges-en-dark.svg" />
         <source media="(prefers-color-scheme: light)" srcset="assets/meta-badges-en-light.svg" />
-        <img src="assets/meta-badges-en-dark.svg" alt="v6.0.0 · Android 8.0+ · Vulkan 1.1 · GLES 3.1 · 16 KB Page Size · Zero Ads &amp; Tracking" height="34" />
+        <img src="assets/meta-badges-en-dark.svg" alt="Android 8.0+ · Vulkan 1.1 · GLES 3.1 · 16 KB Page Size · Zero Ads &amp; Tracking" height="34" />
       </picture>
     </a>
   </p>
 
   <p>
-    <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/Poison5820/Negai"><img src="assets/badge_obtainium.png" alt="Get it on Obtainium" width="160" height="48" /></a>&#160;&#160;<a href="https://github.com/Poison5820/Negai/releases/latest"><img src="assets/badge_download_en.svg" alt="Download APK from GitHub Releases" width="160" height="48" /></a>
+    <a href="https://github.com/Poison5820/Negai/releases/latest"><img src="https://img.shields.io/github/v/release/Poison5820/Negai?style=flat-square&amp;label=release&amp;color=e83e8c&amp;labelColor=181822" alt="Latest GitHub Release" height="20" /></a>&nbsp;
+    <a href="https://github.com/Poison5820/Negai/releases"><img src="https://img.shields.io/github/downloads/Poison5820/Negai/total?style=flat-square&amp;label=downloads&amp;color=38bdf8&amp;labelColor=181822" alt="Total GitHub Downloads" height="20" /></a>
   </p>
 
   <p>
-    <strong>Negai</strong> by <strong>Phosphene Software</strong> is a hardware-accelerated 4K Android video player built for anime enthusiasts and cinema purists — uniting native <strong>Vulkan 1.1 SPIR-V</strong> &amp; <strong>OpenGL ES 3.1 FP16</strong> compute upscaling, lookahead <strong>MEMC</strong>, natural <strong>4K HDR10 / Dolby Vision</strong>, acoustically calibrated <strong>32-bit float Audio+</strong>, on-device <strong>AI packs</strong>, and <strong>Direct P2P / NAS</strong> streaming with zero ads and zero tracking.
+    <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/Poison5820/Negai"><img src="assets/badge_obtainium.png" alt="Get it on Obtainium" width="160" height="48" /></a>&#160;&#160;<a href="https://github.com/Poison5820/Negai/releases/latest"><img src="assets/badge_download_en.svg" alt="Download APK from GitHub Releases" width="160" height="48" /></a>
   </p>
 </div>
 
@@ -37,29 +49,39 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="assets/screenshots/player-hud-en.png" alt="Negai Liquid Glass Player HUD with MEMC and Subtitles" width="100%" /><br />
-      <sub><strong>Liquid Glass Player HUD</strong> — Live MEMC (<code>A · ×2</code>), <code>18 dp</code> perceptual audio waveform, grouped glass islands &amp; crisp bright-scene contrast</sub>
+      <a href="assets/screenshots/player-hud-en.png"><img src="assets/screenshots/player-hud-en.png" alt="Negai Precision Studio Liquid Glass Player HUD" width="100%" /></a><br />
+      <sub><strong>Precision Studio Player HUD</strong> — 0-lag full-res AGSL Liquid Glass, live MEMC (<code>A · ×2</code>) &amp; <code>A4K · HQ</code> in a unified tray, and minimalist <code>10 dp</code> logarithmic waveform</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="assets/screenshots/player-drawer-eq-en.png" alt="Negai Landscape Player Drawer with 10-Band Equalizer" width="100%" /><br />
-      <sub><strong>Right-Edge Landscape Drawer</strong> — Acoustically calibrated 10-band EQ &amp; playback controls while live video stays unobstructed</sub>
+      <a href="assets/screenshots/player-drawer-eq-en.png"><img src="assets/screenshots/player-drawer-eq-en.png" alt="Negai Right-Edge Drawer with Poweramp-Style 10-Band Equalizer" width="100%" /></a><br />
+      <sub><strong>Poweramp-Style 10-Band EQ Drawer</strong> — Dedicated vertical Preamp, double-tap <code>0 dB</code> reset, custom presets, per-output-device binding &amp; Auto Headroom</sub>
     </td>
   </tr>
 </table>
 
+<p align="center">
+  <a href="assets/screenshots/themes-triptych-en.png"><img src="assets/screenshots/themes-triptych-en.png" alt="Negai Player Material Comparison: Flat vs Mineral Frosted vs Liquid Glass" width="100%" /></a><br />
+  <sub><strong>Three Unified Materials on the Same Live Frame</strong> — Opaque matte <strong>Flat</strong>, calibrated <strong>Mineral Frosted</strong> grain, and real-time 0-lag <strong>Liquid Glass</strong> refraction</sub>
+</p>
+
+<p align="center">
+  <a href="assets/screenshots/split-compare-upscale.png"><img src="assets/screenshots/split-compare-upscale.png" alt="Negai Real-Time Split Compare: Original vs Anime4K Ultra" width="100%" /></a><br />
+  <sub><strong>Real-Time GPU Split Compare</strong> — Interactive <code>Before / After</code> curtain directly inside the Vulkan 1.1 compute shader pipeline</sub>
+</p>
+
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
-      <img src="assets/screenshots/library-amoled-en.png" alt="Negai Library in AMOLED Mode" width="100%" /><br />
-      <sub><strong>AMOLED Library</strong> — Unified squircles, <code>3 dp</code> progress bars &amp; tabular numerals</sub>
+      <a href="assets/screenshots/library-amoled-en.png"><img src="assets/screenshots/library-amoled-en.png" alt="Negai Library in AMOLED Mode" width="100%" /></a><br />
+      <sub><strong>AMOLED Library</strong> — Chamfered architectural cards, clean top-line dock &amp; tabular counters</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <img src="assets/screenshots/library-frosted-en.png" alt="Negai Library in Frosted Acrylic Glass Mode" width="100%" /><br />
-      <sub><strong>Frosted Acrylic Glass</strong> — Refined acrylic grain &amp; soft luminance adaptation</sub>
+      <a href="assets/screenshots/library-frosted-en.png"><img src="assets/screenshots/library-frosted-en.png" alt="Negai Library in Mineral Frosted Glass Mode" width="100%" /></a><br />
+      <sub><strong>Mineral Frosted Glass</strong> — Subtle optical grain without plastic sheen across Light, Dark &amp; OLED</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <img src="assets/screenshots/ai-hub-en.png" alt="Negai On-Device AI and Models Hub" width="100%" /><br />
-      <sub><strong>AI &amp; Models Hub</strong> — Category storage telemetry, starter packs &amp; SHA-256 verification</sub>
+      <a href="assets/screenshots/ai-hub-en.png"><img src="assets/screenshots/ai-hub-en.png" alt="Negai On-Device AI and Models Hub" width="100%" /></a><br />
+      <sub><strong>AI &amp; Models Hub</strong> — On-demand SHA-256 verified packs, storage breakdown &amp; 24 KB built-in ArtCNN</sub>
     </td>
   </tr>
 </table>
@@ -68,47 +90,87 @@
 
 ## Core Capabilities
 
-Negai keeps disabled features completely bypassed across CPU, GPU, and audio pipelines for crisp battery life and responsive playback.
+Disabled features stay completely bypassed across CPU, GPU, and audio pipelines for minimal battery draw and instant startup.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h4>Upscaling &amp; Post-FX</h4>
-      Native <strong>Vulkan 1.1 SPIR-V</strong> &amp; <strong>GLES 3.1 FP16</strong> compute pipeline with <strong>ArtCNN C4F16</strong> (24 KB built-in neural 2×), <strong>Anime4K v4</strong>, <strong>AMD FSR 1.0</strong> (EASU + halo-damped RCAS), <strong>Qualcomm SGSR v1</strong>, <strong>16-bit Debanding</strong>, CAS sharpening, film grain, de-halo, smart auto-crop, and GPU Auto style probing.
+      <ul>
+        <li>Native <strong>Vulkan 1.1 SPIR-V</strong> &amp; <strong>GLES 3.1 FP16</strong> zero-copy compute pipeline</li>
+        <li>Built-in <strong>ArtCNN C4F16</strong> (24 KB neural 2×), <strong>Anime4K v4</strong>, <strong>AMD FSR 1.0</strong> &amp; <strong>Qualcomm SGSR v1</strong></li>
+        <li><strong>16-bit Debanding</strong>, CAS sharpening, film grain, de-halo, smart auto-crop &amp; GPU style probe</li>
+        <li>Interactive live <strong>Split Compare</strong> curtain across active shaders</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
       <h4>Motion Smoothing (MEMC) &amp; VRR</h4>
-      10-frame lookahead decoder FIFO with <code>1s / 2s / 3s</code> anime cadence detection, on-demand <strong>RIFE v4.22-lite</strong> neural interpolation &amp; <strong>OpenCV DIS L5–L2</strong> bidirectional optical flow (<code>×2 / 60 FPS / Max Hz</code>), live <strong>Split Compare</strong>, and mobile <strong>LTPO ARR / VRR / LFC</strong> refresh pacing.
+      <ul>
+        <li>10-frame lookahead FIFO with <code>1s / 2s / 3s</code> anime cadence detection</li>
+        <li>On-demand <strong>RIFE v4.22-lite</strong> neural interpolation &amp; <strong>OpenCV DIS</strong> bidirectional optical flow</li>
+        <li><code>Auto / Anime / Cinema</code> content profiles &amp; <code>×2 / 60 FPS / Max Hz</code> targets</li>
+        <li>Adaptive <strong>LTPO ARR / VRR / LFC</strong> refresh-rate pacing</li>
+      </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>Color, HDR10 / Dolby Vision &amp; 3D</h4>
-      Hardware-accelerated 10-bit <strong>HDR10</strong>, <strong>HDR10+</strong>, <strong>HLG</strong>, and <strong>Dolby Vision</strong> (including Profile 7 / 8 <code>BT.2390</code> routing), 7 color presets (including <code>Daylight</code>) + 5 fine sliders, <strong>3D SBS / TAB / Full-SBS</strong>, and asynchronous <code>64×36</code> <strong>Ambient Glow</strong>.
+      <ul>
+        <li>Hardware 10-bit <strong>HDR10</strong>, <strong>HDR10+</strong>, <strong>HLG</strong> &amp; <strong>Dolby Vision</strong> (incl. Profile 7/8 <code>BT.2390</code>)</li>
+        <li>7 calibrated color presets (including <code>Daylight</code>) plus 5 fine-tuning sliders</li>
+        <li>Full <strong>3D SBS / TAB / Full-SBS</strong> viewing modes</li>
+        <li>Asynchronous <code>64×36</code> <strong>Ambient Glow</strong> synchronized with playback</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
-      <h4>Optics, Themes &amp; AI Hub</h4>
-      Three unified UI engines — <strong>Liquid Glass</strong> (AGSL refraction on Android 13+), luminance-adaptive <strong>Acrylic Frosted Glass</strong>, and borderless matte <strong>Flat</strong> — across Light, Dark, and pure AMOLED with hue-separated accent palettes and an on-demand <strong>AI &amp; Models Hub</strong>.
+      <h4>Precision UI, Optics &amp; AI Hub</h4>
+      <ul>
+        <li>Single-window <strong>0-lag AGSL Liquid Glass</strong> refraction, matte <strong>Mineral Frosted</strong> &amp; opaque <strong>Flat</strong></li>
+        <li>Unified chamfered Library/AI Hub paired with a clean <code>8/6 dp</code> <strong>Precision Studio</strong> Player HUD</li>
+        <li>8-tab scrollable Player Menu starting on Video &amp; unified Gestures/Orientation</li>
+        <li>Orthogonal <strong>Frameless HUD</strong> toggle &amp; on-demand <strong>AI &amp; Models Hub</strong></li>
+      </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>Studio Audio+ &amp; 10-Band EQ</h4>
-      32-bit <code>PCM_FLOAT</code> DSP with an acoustically calibrated <strong>10-band ISO EQ</strong> (9 presets), <strong>MIT KEMAR HRTF</strong> 5.1/7.1 binaural spatial audio, stereo widening, speaker <strong>XTC</strong>, <strong>NovaSR</strong> high-frequency restoration, <strong>LUFS</strong> loudness, smooth <strong>WSOLA</strong> 2× speed, <strong>FFmpeg</strong> TrueHD/DTS-HD MA, Bluetooth LE Audio sync &amp; 300% guarded boost.
+      <h4>Studio Audio+ &amp; Poweramp-Style EQ</h4>
+      <ul>
+        <li>32-bit <code>PCM_FLOAT</code> DSP with <strong>10-band ISO EQ</strong>, vertical <strong>Preamp</strong> &amp; double-tap <code>0 dB</code> reset</li>
+        <li>Custom named EQ presets &amp; automatic per-output-device binding (Speaker, BT, USB, Wired)</li>
+        <li><strong>MIT KEMAR HRTF</strong> 5.1/7.1 binaural spatial audio, stereo widening &amp; speaker <strong>XTC</strong></li>
+        <li><strong>NovaSR</strong> HF restore, <strong>LUFS</strong> loudness, <strong>WSOLA</strong> 2×, <strong>FFmpeg</strong> TrueHD/DTS-HD MA &amp; 300% boost</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
       <h4>Subtitles, Translation &amp; AI Dubbing</h4>
-      Native <strong>libass 0.17.5</strong> (ASS/SSA + embedded MKV fonts), PGS/VobSub/DVB graphical subtitles, Cyrillic-safe <code>Bold Cinema</code> font, dual tracks, Tap-on-Word + Anki export, offline <strong>OPUS-MT EN↔RU</strong> translation, <strong>Silero VAD v5</strong> speech sync, and pitch-matched neural voiceover (<strong>Utrobin VITS RU</strong>, <strong>Kokoro-82M</strong>, <strong>KittenTTS</strong>, Android TTS).
+      <ul>
+        <li>Native <strong>libass 0.17.5</strong> (ASS/SSA + MKV fonts), PGS/VobSub/DVB &amp; dual-subtitle tracks</li>
+        <li>Tap-on-word lookup with <strong>Anki</strong> export &amp; offline <strong>OPUS-MT EN↔RU</strong> translation</li>
+        <li><strong>Silero VAD v5</strong> speech-aligned subtitle auto-sync</li>
+        <li>Pitch-matched neural voiceover (<strong>Utrobin VITS RU</strong>, <strong>Kokoro-82M</strong>, <strong>KittenTTS</strong>, Android TTS)</li>
+      </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>Smart Skip &amp; Everyday Comfort</h4>
-      Intro, recap &amp; credits skip (chapters, optional online timestamps, audio Chroma FFT &amp; <strong>MobileNetV4</strong> visual fallback), per-folder profiles, JSON settings backup &amp; restore, Up Next card, Night Mode, Audio-Only Screen-Off, Video Bookmarks, <code>18 dp</code> Audio Waveform, extended sleep timers (<code>90</code>/<code>120</code> min), and keyboard/mouse shortcuts.
+      <ul>
+        <li>Intro, recap &amp; credits skip via chapters, online timestamps, Chroma FFT &amp; <strong>MobileNetV4</strong></li>
+        <li>Per-folder profiles, JSON settings backup/restore, Up Next card &amp; Video Bookmarks</li>
+        <li>Minimalist <code>10 dp</code> logarithmic <strong>Audio Waveform</strong> &amp; Audio-Only Screen-Off playback</li>
+        <li>Night Mode, extended sleep timers (<code>90 / 120 min</code>) &amp; keyboard/mouse shortcuts</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
       <h4>Network, Media Servers &amp; Direct P2P</h4>
-      Direct streaming over <strong>SMB v2/v3</strong>, <strong>WebDAV</strong>, <strong>FTP/FTPS</strong>, and <strong>SFTP</strong> (TOFU), <strong>Jellyfin / Emby / Plex</strong> watch-progress sync, <strong>AniList / MAL / Shikimori / Trakt</strong> OAuth scrobbling, Offline Episode Caching, and built-in 16 KB ELF <strong>Rust P2P</strong> (<code>librqbit</code>) + <strong>TorrServer</strong> in the GitHub Community Edition.
+      <ul>
+        <li>Direct streaming over <strong>SMB v2/v3</strong>, <strong>WebDAV</strong>, <strong>FTP/FTPS</strong> &amp; <strong>SFTP</strong> (TOFU)</li>
+        <li>Watch-progress sync for <strong>Jellyfin / Emby / Plex</strong> &amp; Offline Episode Caching</li>
+        <li>OAuth scrobbling for <strong>AniList / MAL / Shikimori / Trakt</strong></li>
+        <li>16 KB-aligned <strong>Rust P2P</strong> (<code>librqbit</code>) + <strong>TorrServer</strong> in the GitHub Community Edition</li>
+      </ul>
     </td>
   </tr>
 </table>
@@ -117,15 +179,22 @@ Negai keeps disabled features completely bypassed across CPU, GPU, and audio pip
 
 ## Downloads & Integrity Verification
 
-Install and keep Negai automatically updated via **[Obtainium](https://github.com/ImranR98/Obtainium)** (tap the badge above or add `https://github.com/Poison5820/Negai`), or download the verified signed APK for your CPU architecture:
+> [!TIP]
+> Install via **[Obtainium](https://github.com/ImranR98/Obtainium)** (`https://github.com/Poison5820/Negai`) for automatic signed updates directly from GitHub Releases. Every official `app.negai.player` APK is signed with the permanent Phosphene Software certificate below.
+
+- **Permanent APK Signing Certificate (`SHA-256`)**: `25014c9151ce77586bb5fab69da3f13a0a13dfe65044fd138f93ec63a0128c16`
+- **Direct Latest Downloads**: [`negai-arm64-v8a.apk` (Recommended · 64-bit)](https://github.com/Poison5820/Negai/releases/latest/download/negai-arm64-v8a.apk) &nbsp;·&nbsp; [`negai-armeabi-v7a.apk` (Legacy 32-bit)](https://github.com/Poison5820/Negai/releases/latest/download/negai-armeabi-v7a.apk) &nbsp;·&nbsp; [All Releases](https://github.com/Poison5820/Negai/releases)
+- **System Requirements**: Android 8.0+ (`API 26+`); Android 10+ (`API 29+`) for native Vulkan 1.1 zero-copy playback; Android 13+ (`API 33+`) for AGSL Liquid Glass refraction. All native `.so` libraries are **16 KB page-size aligned**.
+
+<details>
+<summary><strong>Latest Published APK Checksums (<code>SHA-256</code>)</strong></summary>
 
 | Artifact (`app.negai.player`) | Exact Size | SHA-256 Checksum |
 | :--- | :--- | :--- |
-| [**`negai-arm64-v8a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.0.0/negai-arm64-v8a.apk)<br /><sub><code>arm64-v8a</code> · recommended</sub> | `21,954,943 B`<br /><sub><code>20.9 MiB</code> / <code>22.0 MB</code></sub> | <sub><code>a29850aa1e7a5a840c3f480236dd7cc7d458743f585493adc29c0646df64f3fb</code></sub><br /><sub>Verify: <a href="https://github.com/Poison5820/Negai/releases/download/v6.0.0/negai-arm64-v8a.apk.sha256"><code>.sha256</code></a></sub> |
-| [**`negai-armeabi-v7a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.0.0/negai-armeabi-v7a.apk)<br /><sub><code>armeabi-v7a</code> · legacy 32-bit</sub> | `20,393,651 B`<br /><sub><code>19.5 MiB</code> / <code>20.4 MB</code></sub> | <sub><code>b8a698f68a0d5a111a1892d6b4f89de2e5e6dfc405bc3df5df5509d69531d8a0</code></sub><br /><sub>Verify: <a href="https://github.com/Poison5820/Negai/releases/download/v6.0.0/negai-armeabi-v7a.apk.sha256"><code>.sha256</code></a></sub> |
+| [**`negai-arm64-v8a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.1.0/negai-arm64-v8a.apk)<br /><sub><code>arm64-v8a</code> · recommended</sub> | `22,101,674 B`<br /><sub><code>21.1 MiB</code> / <code>22.1 MB</code></sub> | <sub><code>6ef91bd70b9c2e33a6354c5b45ba88356f8093d3cf48c30253e0c3de11783843</code></sub><br /><sub>Verify: <a href="https://github.com/Poison5820/Negai/releases/download/v6.1.0/negai-arm64-v8a.apk.sha256"><code>.sha256</code></a></sub> |
+| [**`negai-armeabi-v7a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.1.0/negai-armeabi-v7a.apk)<br /><sub><code>armeabi-v7a</code> · legacy 32-bit</sub> | `20,540,853 B`<br /><sub><code>19.6 MiB</code> / <code>20.5 MB</code></sub> | <sub><code>32976aeae251f8d13876e8fc5685c6fe339c44875ed858c079c22536be0e4830</code></sub><br /><sub>Verify: <a href="https://github.com/Poison5820/Negai/releases/download/v6.1.0/negai-armeabi-v7a.apk.sha256"><code>.sha256</code></a></sub> |
 
-- **Latest Release Shortcuts**: [`negai-arm64-v8a.apk` (Latest)](https://github.com/Poison5820/Negai/releases/latest/download/negai-arm64-v8a.apk) · [`negai-armeabi-v7a.apk` (Latest)](https://github.com/Poison5820/Negai/releases/latest/download/negai-armeabi-v7a.apk) · [All GitHub Releases](https://github.com/Poison5820/Negai/releases)
-- **Requirements**: Android 8.0+ (`API 26+`); Android 10+ (`API 29+`) for native Vulkan 1.1 zero-copy playback; Android 13+ (`API 33+`) for AGSL Liquid Glass refraction. All native `.so` libraries are **16 KB page-size aligned**.
+</details>
 
 ---
 
@@ -137,8 +206,8 @@ Install and keep Negai automatically updated via **[Obtainium](https://github.co
 ```text
 ┌────────────────────────────────────────────────────────────────────────────┐
 │                         Jetpack Compose UI Layer                           │
-│    Flat (Borderless) · Frosted Acrylic · Liquid Glass (120+ Hz Adaptive)   │
-│    Library · Folder Detail · P2P & NAS · AI Hub · Player HUD & Drawer      │
+│    Flat (Opaque) · Mineral Frosted · Liquid Glass (0-Lag Single-Window)    │
+│    Library · Folder Detail · P2P & NAS · AI Hub · Precision Studio HUD     │
 └─────────────────────────────────────┬──────────────────────────────────────┘
                                       │
 ┌─────────────────────────────────────▼──────────────────────────────────────┐
@@ -155,18 +224,18 @@ Install and keep Negai automatically updated via **[Obtainium](https://github.co
 └────────────────────────────────────────┘  └────────────────────────────────┘
 ```
 
-- **Zero-Copy Vulkan 1.1 (`NDK 27 / C++20 / SPIR-V`)**: Hardware-decoded SDR, HDR10/HDR10+/HLG, and 3D frames enter Vulkan via `AImageReader` / `AHardwareBuffer` (`VkSamplerYcbcrConversion`), output to native 10-bit PQ/HLG swapchains or `ITU-R BT.2390` SDR tone mapping, and pace presentation via `VK_GOOGLE_display_timing`. Live switching between `Auto`, `Vulkan 1.1`, and `OpenGL ES 3.1` falls back automatically without crashes.
-- **Built-In Diagnostics**: Live `Stream HUD` overlay (active compute backend, decoded vs presented FPS, real display Hz & VRR multiplier, shader resolution, GPU pass `ms`, live download speed & buffer) plus a **15-Stage Hardware Video & UI Benchmark** with JSON/Markdown export.
+- **Zero-Copy Vulkan 1.1 (`NDK 27 / C++20 / SPIR-V`)**: Hardware-decoded SDR, HDR10/HDR10+/HLG, and 3D frames enter Vulkan via `AImageReader` / `AHardwareBuffer` (`VkSamplerYcbcrConversion`). Glass themes render into a unified single-window `TextureView` for true `0-frame` refraction sync at full resolution, while Flat, native 10-bit PQ/HLG HDR, and Dolby Vision route directly to `SurfaceView` with `VK_GOOGLE_display_timing`.
+- **Built-In Diagnostics**: Live `Stream Info` overlay (active render surface & compute backend, decoded vs presented FPS, real display Hz & VRR multiplier, shader resolution, GPU pass `ms`, active Audio DSP modules, live download speed & buffer) plus a **15-Stage Hardware Video & UI Benchmark** with JSON/Markdown export.
 
 </details>
 
 <details>
-<summary><strong>Supported Formats, HDR Standards &amp; 10-Band EQ Presets</strong></summary>
+<summary><strong>Supported Formats, HDR Standards &amp; 10-Band EQ</strong></summary>
 
-- **Video Codecs & Containers**: Hardware-first `H.264`, `HEVC Main10`, `VP9`, `AV1` (`Auto / HW+ / SW`), `Hi10P` guard, dedicated 192-byte **Blu-ray BDAV (`.m2ts` / `.ts`)** demuxer with PGS subtitles, `.mkv`, `.mp4`, `.mov`, `.webm`, `.avi`, HLS `.m3u8`, DASH `.mpd`, and **3D SBS / TAB / Full-SBS**.
-- **HDR & Color**: Native `HDR10`, `HDR10+` (`KEY_HDR10_PLUS_INFO`), `HLG` (`arib-std-b67`), and `Dolby Vision` (Profile 5 / Profile 7 & 8 `BT.2390` / Profile 10 AV1) via native `COLOR_MODE_HDR` without forced system brightness overrides.
-- **Audio & Multichannel**: 32-bit float chain with `FFmpeg` (`DTS`, `DTS-HD Master Audio 7.1`, `Dolby TrueHD + Atmos`, `EAC3`, `FLAC`, `Opus`, `Vorbis`), external track pairing (`.mka`, `.flac`, `.aac`, `.ac3`, `.dts`) across 120+ languages, and smooth `WSOLA` speed stretching.
-- **10-Band ISO EQ (`31 Hz – 16 kHz`)**: 9 acoustically calibrated presets — `Flat`, `Speakers`, `Dialogue`, `Cinema`, `Anime`, `Deep Bass`, `Warm`, `Clarity`, and `Custom` — with instant session A/B bypass.
+- **Video Codecs &amp; Containers**: Hardware-first `H.264`, `HEVC Main10`, `VP9`, `AV1` (`Auto / HW+ / SW`), `Hi10P` guard, dedicated 192-byte **Blu-ray BDAV (`.m2ts` / `.ts`)** demuxer with PGS subtitles, `.mkv`, `.mp4`, `.mov`, `.webm`, `.avi`, HLS `.m3u8`, DASH `.mpd`, and **3D SBS / TAB / Full-SBS**.
+- **HDR &amp; Color**: Native `HDR10`, `HDR10+` (`KEY_HDR10_PLUS_INFO`), `HLG` (`arib-std-b67`), and `Dolby Vision` (Profile 5 / Profile 7 &amp; 8 `BT.2390` / Profile 10 AV1) via native `COLOR_MODE_HDR` without forced system brightness overrides.
+- **Audio &amp; Multichannel**: 32-bit float chain with `FFmpeg` (`DTS`, `DTS-HD Master Audio 7.1`, `Dolby TrueHD + Atmos`, `EAC3`, `FLAC`, `Opus`, `Vorbis`), external track pairing (`.mka`, `.flac`, `.aac`, `.ac3`, `.dts`) across 120+ languages, and smooth `WSOLA` speed stretching.
+- **Poweramp-Style 10-Band ISO EQ (`31 Hz – 16 kHz`)**: 9 acoustically calibrated built-in presets (`Flat`, `Speakers`, `Dialogue`, `Cinema`, `Anime`, `Deep Bass`, `Warm`, `Clarity`, `Custom`), dedicated vertical **Preamp** (`-12..+12 dB`), double-tap `0.0 dB` fader reset, unlimited custom named presets, automatic per-output-device assignment (Speaker, Wired, Bluetooth, USB DAC), Auto Headroom, and instant A/B bypass.
 
 </details>
 
@@ -181,7 +250,7 @@ Heavy neural weights stay out of the APK (`0 B` overhead until installed) and do
 | **RIFE v4.22-lite** (`negai_rife_v422_lite_fp16.bin`) | Motion (MEMC) | `9.28 MB` | On-Demand / `.bin` import | MIT |
 | **NovaSR** (`novasr.onnx`) | Audio HF Restore | `0.22 MB` | On-Demand | Apache-2.0 |
 | **Silero VAD v5** (`silero_vad_16k_op15.onnx`) | Speech Auto-Sync | `1.19 MB` | On-Demand | MIT |
-| **MobileNetV4-Conv-Small** (`mobilenetv4_conv_small_int8`) | Visual Smart Skip & Thumbs | `3.75 MB` | On-Demand | Apache-2.0 |
+| **MobileNetV4-Conv-Small** (`mobilenetv4_conv_small_int8`) | Visual Smart Skip &amp; Thumbs | `3.75 MB` | On-Demand | Apache-2.0 |
 | **OPUS-MT EN→RU INT8** (`opus_mt_en_ru_int8`) | Offline Translate | `108.67 MB` | On-Demand | Apache-2.0 / CC-BY-4.0 |
 | **OPUS-MT RU→EN INT8** (`opus_mt_ru_en_int8`) | Offline Translate | `108.93 MB` | On-Demand | Apache-2.0 / CC-BY-4.0 |
 | **Utrobin VITS RU** (`utrobin_ru_vits_low.onnx`) | Russian Neural Voiceover | `48.49 MB` | On-Demand | Apache-2.0 |
