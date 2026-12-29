@@ -81,7 +81,7 @@
     </td>
     <td width="33%" align="center" valign="top">
       <a href="assets/screenshots/ai-hub-ru.png"><img src="assets/screenshots/ai-hub-ru.png" alt="Раздел Нейросети и модели в Negai" width="100%" /></a><br />
-      <sub><strong>Нейросети и модели</strong> — учёт места по категориям, наборы в одно нажатие, проверка SHA-256 и встроенная ArtCNN (24 КБ)</sub>
+      <sub><strong>Нейросети и модели</strong> — учёт места по категориям, наборы в одно нажатие, проверка SHA-256 и встроенная ArtCNN (75 КБ, 3 варианта)</sub>
     </td>
   </tr>
 </table>
@@ -98,7 +98,7 @@
       <h4>Апскейл и постобработка</h4>
       <ul>
         <li>Нативный zero-copy конвейер <strong>Vulkan 1.1 SPIR-V</strong> и <strong>GLES 3.1 FP16</strong></li>
-        <li>Встроенная нейросеть <strong>ArtCNN C4F16 / DN / DS</strong> (2× стандарт, шумоподавление и резкость), <strong>Anime4K v4</strong>, <strong>AMD FSR 1.0</strong> и <strong>Qualcomm SGSR v1</strong></li>
+        <li>Встроенная нейросеть <strong>ArtCNN C4F16 / DN / DS</strong> (2× Стандарт, Шумодав и Шумодав+), <strong>Anime4K v4</strong>, <strong>AMD FSR 1.0</strong> и <strong>Qualcomm SGSR v1</strong></li>
         <li><strong>16-битный дебандинг</strong>, резкость CAS, зерно плёнки, подавление ореолов, автокадрирование и детектор стиля</li>
         <li>Шторка <strong>«До / После»</strong>, точный шаг <strong><code>−1к / +1к</code></strong>, ручной выбор пропорций и зеркальное отражение видео</li>
       </ul>
@@ -191,8 +191,8 @@
 
 | Файл (`app.negai.player`) | Точный размер | Контрольная сумма SHA-256 |
 | :--- | :--- | :--- |
-| [**`negai-arm64-v8a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.2.0/negai-arm64-v8a.apk)<br /><sub><code>arm64-v8a</code> · рекомендуется</sub> | `25 826 323 Б`<br /><sub><code>24.6 MiB</code> / <code>25.8 МБ</code></sub> | <sub><code>451839629bc6500aa75c14d126b19cf656d302e0dfa427bf1c758a07634f143d</code></sub><br /><sub>Проверка: <a href="https://github.com/Poison5820/Negai/releases/download/v6.2.0/negai-arm64-v8a.apk.sha256"><code>.sha256</code></a></sub> |
-| [**`negai-armeabi-v7a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.2.0/negai-armeabi-v7a.apk)<br /><sub><code>armeabi-v7a</code> · 32-битный ARM</sub> | `23 598 723 Б`<br /><sub><code>22.5 MiB</code> / <code>23.6 МБ</code></sub> | <sub><code>f7b8e19c16b28bed5c7c7c0553b496b77058ffe3c70b100ec05853cdcc0e51fd</code></sub><br /><sub>Проверка: <a href="https://github.com/Poison5820/Negai/releases/download/v6.2.0/negai-armeabi-v7a.apk.sha256"><code>.sha256</code></a></sub> |
+| [**`negai-arm64-v8a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.2.1/negai-arm64-v8a.apk)<br /><sub><code>arm64-v8a</code> · рекомендуется</sub> | `25 851 096 Б`<br /><sub><code>24.7 MiB</code> / <code>25.9 МБ</code></sub> | <sub><code>0387652f96d5cfc3aedaf99ad6e311d0256d2ab5285aef50cc98ffeedd05721c</code></sub><br /><sub>Проверка: <a href="https://github.com/Poison5820/Negai/releases/download/v6.2.1/negai-arm64-v8a.apk.sha256"><code>.sha256</code></a></sub> |
+| [**`negai-armeabi-v7a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.2.1/negai-armeabi-v7a.apk)<br /><sub><code>armeabi-v7a</code> · 32-битный ARM</sub> | `23 623 055 Б`<br /><sub><code>22.5 MiB</code> / <code>23.6 МБ</code></sub> | <sub><code>fded720501536e9b390eca578d62eff2981f478687e2cb408b2d1e8023d87e3b</code></sub><br /><sub>Проверка: <a href="https://github.com/Poison5820/Negai/releases/download/v6.2.1/negai-armeabi-v7a.apk.sha256"><code>.sha256</code></a></sub> |
 
 </details>
 
@@ -242,11 +242,11 @@
 <details>
 <summary><strong>Каталог докачиваемых ИИ-моделей (проверка SHA-256 · Negai-Models)</strong></summary>
 
-Тяжёлые веса не раздувают APK (`0 Б` до установки) и загружаются по желанию с проверкой SHA-256 и резервным зеркалом. Встроенными остаются только сверхкомпактные веса `ArtCNN C4F16 / DN / DS` (`3 × 24 КБ`).
+Тяжёлые веса не раздувают APK (`0 Б` до установки) и загружаются по желанию с проверкой SHA-256 и резервным зеркалом. Встроенными остаются только сверхкомпактные веса `ArtCNN C4F16 / DN / DS` (`75 КБ`, 3 варианта).
 
 | Пакет модели | Категория | Размер | Поставка | Лицензия |
 | :--- | :--- | :--- | :--- | :--- |
-| **ArtCNN C4F16 / DN / DS** (`artcnn_c4f16{,_dn,_ds}_fp16.bin`) | Апскейл видео (Стандарт / Шумодав / Резкость) | `3 × 24 КБ` | Встроен | MIT |
+| **ArtCNN C4F16 / DN / DS** (`artcnn_c4f16{,_dn,_ds}_fp16.bin`) | Апскейл видео (Стандарт / Шумодав / Шумодав+) | `75 КБ` (3 варианта) | Встроен | MIT |
 | **RIFE v4.25-lite** (`negai_rife_v425_lite_fp16.bin`) | Плавность (MEMC) · по умолчанию | `10.73 МБ` | По запросу / импорт `.bin` | MIT |
 | **RIFE v4.26** (`negai_rife_v426_fp16.bin`) | Плавность (MEMC) · макс. чистота | `10.81 МБ` | По запросу / импорт `.bin` | MIT |
 | **NovaSR** (`novasr.onnx`) | Реставрация ВЧ звука | `0.22 МБ` | По запросу | Apache-2.0 |

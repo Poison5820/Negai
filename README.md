@@ -81,7 +81,7 @@
     </td>
     <td width="33%" align="center" valign="top">
       <a href="assets/screenshots/ai-hub-en.png"><img src="assets/screenshots/ai-hub-en.png" alt="Negai On-Device AI and Models Hub" width="100%" /></a><br />
-      <sub><strong>AI &amp; Models Hub</strong> — On-demand SHA-256 verified packs, storage breakdown &amp; 24 KB built-in ArtCNN</sub>
+      <sub><strong>AI &amp; Models Hub</strong> — On-demand SHA-256 verified packs, storage breakdown &amp; 75 KB built-in ArtCNN (3 variants)</sub>
     </td>
   </tr>
 </table>
@@ -98,7 +98,7 @@ Disabled features stay completely bypassed across CPU, GPU, and audio pipelines 
       <h4>Upscaling &amp; Post-FX</h4>
       <ul>
         <li>Native <strong>Vulkan 1.1 SPIR-V</strong> &amp; <strong>GLES 3.1 FP16</strong> zero-copy compute pipeline</li>
-        <li>Built-in <strong>ArtCNN C4F16 / DN / DS</strong> (neural 2× standard, denoise &amp; sharpen), <strong>Anime4K v4</strong>, <strong>AMD FSR 1.0</strong> &amp; <strong>Qualcomm SGSR v1</strong></li>
+        <li>Built-in <strong>ArtCNN C4F16 / DN / DS</strong> (neural 2× Standard, Denoise &amp; Denoise+), <strong>Anime4K v4</strong>, <strong>AMD FSR 1.0</strong> &amp; <strong>Qualcomm SGSR v1</strong></li>
         <li><strong>16-bit Debanding</strong>, CAS sharpening, film grain, de-halo, smart auto-crop &amp; GPU style probe</li>
         <li>Live <strong>Split Compare</strong> curtain, exact <strong><code>-1f / +1f</code></strong> frame step, session aspect override &amp; horizontal <strong>Mirror</strong></li>
       </ul>
@@ -191,8 +191,8 @@ Disabled features stay completely bypassed across CPU, GPU, and audio pipelines 
 
 | Artifact (`app.negai.player`) | Exact Size | SHA-256 Checksum |
 | :--- | :--- | :--- |
-| [**`negai-arm64-v8a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.2.0/negai-arm64-v8a.apk)<br /><sub><code>arm64-v8a</code> · recommended</sub> | `25,826,323 B`<br /><sub><code>24.6 MiB</code> / <code>25.8 MB</code></sub> | <sub><code>451839629bc6500aa75c14d126b19cf656d302e0dfa427bf1c758a07634f143d</code></sub><br /><sub>Verify: <a href="https://github.com/Poison5820/Negai/releases/download/v6.2.0/negai-arm64-v8a.apk.sha256"><code>.sha256</code></a></sub> |
-| [**`negai-armeabi-v7a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.2.0/negai-armeabi-v7a.apk)<br /><sub><code>armeabi-v7a</code> · legacy 32-bit</sub> | `23,598,723 B`<br /><sub><code>22.5 MiB</code> / <code>23.6 MB</code></sub> | <sub><code>f7b8e19c16b28bed5c7c7c0553b496b77058ffe3c70b100ec05853cdcc0e51fd</code></sub><br /><sub>Verify: <a href="https://github.com/Poison5820/Negai/releases/download/v6.2.0/negai-armeabi-v7a.apk.sha256"><code>.sha256</code></a></sub> |
+| [**`negai-arm64-v8a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.2.1/negai-arm64-v8a.apk)<br /><sub><code>arm64-v8a</code> · recommended</sub> | `25,851,096 B`<br /><sub><code>24.7 MiB</code> / <code>25.9 MB</code></sub> | <sub><code>0387652f96d5cfc3aedaf99ad6e311d0256d2ab5285aef50cc98ffeedd05721c</code></sub><br /><sub>Verify: <a href="https://github.com/Poison5820/Negai/releases/download/v6.2.1/negai-arm64-v8a.apk.sha256"><code>.sha256</code></a></sub> |
+| [**`negai-armeabi-v7a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.2.1/negai-armeabi-v7a.apk)<br /><sub><code>armeabi-v7a</code> · legacy 32-bit</sub> | `23,623,055 B`<br /><sub><code>22.5 MiB</code> / <code>23.6 MB</code></sub> | <sub><code>fded720501536e9b390eca578d62eff2981f478687e2cb408b2d1e8023d87e3b</code></sub><br /><sub>Verify: <a href="https://github.com/Poison5820/Negai/releases/download/v6.2.1/negai-armeabi-v7a.apk.sha256"><code>.sha256</code></a></sub> |
 
 </details>
 
@@ -242,11 +242,11 @@ Disabled features stay completely bypassed across CPU, GPU, and audio pipelines 
 <details>
 <summary><strong>On-Demand AI Models Catalog (SHA-256 Verified · Hosted on Negai-Models)</strong></summary>
 
-Heavy neural weights stay out of the APK (`0 B` overhead until installed) and download on demand with SHA-256 verification and mirror fallback. Only the tiny 24 KB `ArtCNN C4F16 / DN / DS` weights are built in.
+Heavy neural weights stay out of the APK (`0 B` overhead until installed) and download on demand with SHA-256 verification and mirror fallback. Only the tiny 75 KB `ArtCNN C4F16 / DN / DS` weights (3 variants) are built in.
 
 | Model Pack | Category | Size | Delivery | License |
 | :--- | :--- | :--- | :--- | :--- |
-| **ArtCNN C4F16 / DN / DS** (`artcnn_c4f16{,_dn,_ds}_fp16.bin`) | Video Upscale (Standard / Denoise / Sharpen) | `3 × 24 KB` | Built-in | MIT |
+| **ArtCNN C4F16 / DN / DS** (`artcnn_c4f16{,_dn,_ds}_fp16.bin`) | Video Upscale (Standard / Denoise / Denoise+) | `75 KB` (3 variants) | Built-in | MIT |
 | **RIFE v4.25-lite** (`negai_rife_v425_lite_fp16.bin`) | Motion (MEMC) · default | `10.73 MB` | On-Demand / `.bin` import | MIT |
 | **RIFE v4.26** (`negai_rife_v426_fp16.bin`) | Motion (MEMC) · max cleanliness | `10.81 MB` | On-Demand / `.bin` import | MIT |
 | **NovaSR** (`novasr.onnx`) | Audio HF Restore | `0.22 MB` | On-Demand | Apache-2.0 |
