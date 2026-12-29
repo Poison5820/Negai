@@ -49,23 +49,23 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="assets/screenshots/player-hud-en.png"><img src="assets/screenshots/player-hud-en.png" alt="Negai Precision Studio Liquid Glass Player HUD" width="100%" /></a><br />
-      <sub><strong>Precision Studio Player HUD</strong> — 0-lag full-res AGSL Liquid Glass, live MEMC (<code>A · ×2</code>) &amp; <code>A4K · HQ</code> in a unified tray, and minimalist <code>10 dp</code> logarithmic waveform</sub>
+      <a href="assets/screenshots/player-hud-en-v2.png"><img src="assets/screenshots/player-hud-en-v2.png" alt="Negai Precision Studio Liquid Glass Player HUD" width="100%" /></a><br />
+      <sub><strong>Precision Studio Player HUD</strong> — 0-lag full-res AGSL Liquid Glass, unified MEMC &amp; <code>A4K · HQ</code> tray, Ambient Glow, and minimalist <code>10 dp</code> logarithmic waveform</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="assets/screenshots/player-drawer-eq-en.png"><img src="assets/screenshots/player-drawer-eq-en.png" alt="Negai Right-Edge Drawer with Poweramp-Style 10-Band Equalizer" width="100%" /></a><br />
+      <a href="assets/screenshots/player-drawer-eq-en-v2.png"><img src="assets/screenshots/player-drawer-eq-en-v2.png" alt="Negai Right-Edge Drawer with Poweramp-Style 10-Band Equalizer" width="100%" /></a><br />
       <sub><strong>Poweramp-Style 10-Band EQ Drawer</strong> — Dedicated vertical Preamp, double-tap <code>0 dB</code> reset, custom presets, per-output-device binding &amp; Auto Headroom</sub>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="assets/screenshots/themes-triptych-en.png"><img src="assets/screenshots/themes-triptych-en.png" alt="Negai Player Material Comparison: Flat vs Mineral Frosted vs Liquid Glass" width="100%" /></a><br />
+  <a href="assets/screenshots/themes-triptych-en-v2.png"><img src="assets/screenshots/themes-triptych-en-v2.png" alt="Negai Player Material Comparison: Flat vs Mineral Frosted vs Liquid Glass" width="100%" /></a><br />
   <sub><strong>Three Unified Materials on the Same Live Frame</strong> — Opaque matte <strong>Flat</strong>, calibrated <strong>Mineral Frosted</strong> grain, and real-time 0-lag <strong>Liquid Glass</strong> refraction</sub>
 </p>
 
 <p align="center">
-  <a href="assets/screenshots/split-compare-upscale.png"><img src="assets/screenshots/split-compare-upscale.png" alt="Negai Real-Time Split Compare: 480p Original vs Anime4K Ultra (1080p) with 3x Pixel Loupe" width="100%" /></a><br />
+  <a href="assets/screenshots/split-compare-upscale-480p.png"><img src="assets/screenshots/split-compare-upscale-480p.png" alt="Negai Real-Time Split Compare: 480p Original vs Anime4K Ultra (1080p) with 3x Pixel Loupe" width="100%" /></a><br />
   <sub><strong>Real-Time GPU Split Compare (<code>480p → 1080p</code>)</strong> — Interactive <code>Before / After</code> curtain inside the Vulkan 1.1 compute pipeline with an unedited <code>3×</code> nearest-neighbor same-region pixel loupe</sub>
 </p>
 

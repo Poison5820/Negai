@@ -49,23 +49,23 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="assets/screenshots/player-hud-ru.png"><img src="assets/screenshots/player-hud-ru.png" alt="Жидкое стекло в плеере Negai Precision Studio" width="100%" /></a><br />
-      <sub><strong>HUD плеера Precision Studio</strong> — полноразмерное Жидкое стекло без задержек, единый лоток MEMC (<code>A · ×2</code>) и <code>A4K · Чёткий</code>, минималистичная волна <code>10 dp</code></sub>
+      <a href="assets/screenshots/player-hud-ru-v2.png"><img src="assets/screenshots/player-hud-ru-v2.png" alt="Жидкое стекло в плеере Negai Precision Studio" width="100%" /></a><br />
+      <sub><strong>HUD плеера Precision Studio</strong> — полноразмерное Жидкое стекло без задержек, единый лоток MEMC и <code>A4K · Чёткий</code>, Ambient Glow и минималистичная волна <code>10 dp</code></sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="assets/screenshots/player-drawer-eq-ru.png"><img src="assets/screenshots/player-drawer-eq-ru.png" alt="Боковое меню плеера Negai с 10-полосным эквалайзером" width="100%" /></a><br />
+      <a href="assets/screenshots/player-drawer-eq-ru-v2.png"><img src="assets/screenshots/player-drawer-eq-ru-v2.png" alt="Боковое меню плеера Negai с 10-полосным эквалайзером" width="100%" /></a><br />
       <sub><strong>10-полосный эквалайзер в стиле Poweramp</strong> — вертикальный Преамп, сброс в <code>0 дБ</code> по двойному тапу, свои пресеты, привязка к устройствам вывода и Авто-запас</sub>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="assets/screenshots/themes-triptych-ru.png"><img src="assets/screenshots/themes-triptych-ru.png" alt="Сравнение материалов плеера Negai: Плоский, Минеральное матовое и Жидкое стекло" width="100%" /></a><br />
+  <a href="assets/screenshots/themes-triptych-ru-v2.png"><img src="assets/screenshots/themes-triptych-ru-v2.png" alt="Сравнение материалов плеера Negai: Плоский, Минеральное матовое и Жидкое стекло" width="100%" /></a><br />
   <sub><strong>Три единых материала на одном живом кадре</strong> — непрозрачный <strong>Плоский</strong>, калиброванное <strong>Минеральное матовое</strong> и <strong>Жидкое стекло</strong> без задержек</sub>
 </p>
 
 <p align="center">
-  <a href="assets/screenshots/split-compare-upscale.png"><img src="assets/screenshots/split-compare-upscale.png" alt="Шторка До / После в реальном времени: оригинал 480p против Anime4K Ultra (1080p) с 3x лупой" width="100%" /></a><br />
+  <a href="assets/screenshots/split-compare-upscale-480p.png"><img src="assets/screenshots/split-compare-upscale-480p.png" alt="Шторка До / После в реальном времени: оригинал 480p против Anime4K Ultra (1080p) с 3x лупой" width="100%" /></a><br />
   <sub><strong>Живая шторка «До / После» (<code>480p → 1080p</code>)</strong> — сравнение качества апскейла прямо в compute-конвейере Vulkan 1.1 с честной <code>3×</code> попиксельной лупой одного и того же участка кадра</sub>
 </p>
 
