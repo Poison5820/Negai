@@ -65,8 +65,13 @@
 </p>
 
 <p align="center">
-  <a href="assets/screenshots/split-compare-upscale-480p.png"><img src="assets/screenshots/split-compare-upscale-480p.png" alt="Negai Real-Time Split Compare: 480p Original vs Anime4K Ultra (1080p) with 3x Pixel Loupe" width="100%" /></a><br />
-  <sub><strong>Real-Time GPU Split Compare (<code>480p → 1080p</code>)</strong> — Interactive <code>Before / After</code> curtain inside the Vulkan 1.1 compute pipeline with an unedited <code>3×</code> nearest-neighbor same-region pixel loupe</sub>
+  <a href="assets/screenshots/palettes-diagonal-en.png"><img src="assets/screenshots/palettes-diagonal-en.png" alt="Negai Adaptive Color Palettes: Sakura, Amber, Mint, Ocean, Amethyst" width="100%" /></a><br />
+  <sub><strong>Adaptive Color Palettes Across Dark, AMOLED &amp; Light</strong> — Diagonal comparison of 5 calibrated accents (Sakura, Amber, Mint, Ocean, Amethyst) with live surface tinting</sub>
+</p>
+
+<p align="center">
+  <a href="assets/screenshots/split-compare-upscale-artcnn.png"><img src="assets/screenshots/split-compare-upscale-artcnn.png" alt="Negai Real-Time Split Compare: 540p Original vs ArtCNN C4F16 (1080p) with 2x Pixel Loupe" width="100%" /></a><br />
+  <sub><strong>Real-Time GPU Split Compare (<code>540p → 1080p</code> · <code>ArtCNN C4F16</code>)</strong> — Interactive <code>Before / After</code> curtain using the built-in 24 KB <code>2×</code> neural upscaler in Vulkan 1.1 with an unedited <code>2×</code> nearest-neighbor same-region pixel loupe (<em>WING IT!</em>, Blender Studio, CC-BY 4.0)</sub>
 </p>
 
 <table>
