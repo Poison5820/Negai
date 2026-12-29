@@ -65,13 +65,8 @@
 </p>
 
 <p align="center">
-  <a href="assets/screenshots/palettes-diagonal-en.png"><img src="assets/screenshots/palettes-diagonal-en.png" alt="Negai Adaptive Color Palettes: Sakura, Amber, Mint, Ocean, Amethyst" width="100%" /></a><br />
-  <sub><strong>Adaptive Color Palettes Across Dark, AMOLED &amp; Light</strong> — Diagonal comparison of 5 calibrated accents (Sakura, Amber, Mint, Ocean, Amethyst) with live surface tinting</sub>
-</p>
-
-<p align="center">
-  <a href="assets/screenshots/split-compare-upscale-artcnn.png"><img src="assets/screenshots/split-compare-upscale-artcnn.png" alt="Negai Real-Time Split Compare: 540p Original vs ArtCNN C4F16 (1080p) with 2x Pixel Loupe" width="100%" /></a><br />
-  <sub><strong>Real-Time GPU Split Compare (<code>540p → 1080p</code> · <code>ArtCNN C4F16</code>)</strong> — Interactive <code>Before / After</code> curtain using the built-in 24 KB <code>2×</code> neural upscaler in Vulkan 1.1 with an unedited <code>2×</code> nearest-neighbor same-region pixel loupe (<em>WING IT!</em>, Blender Studio, CC-BY 4.0)</sub>
+  <a href="assets/screenshots/split-compare-upscale-sol-artcnn.png"><img src="assets/screenshots/split-compare-upscale-sol-artcnn.png" alt="Negai Real-Time Split Compare: 540p Original vs ArtCNN C4F16 (1080p) with 2x Pixel Loupe" width="100%" /></a><br />
+  <sub><strong>Real-Time GPU Split Compare (<code>540p → 1080p</code>)</strong> — Interactive <code>Before / After</code> curtain running built-in <strong>ArtCNN C4F16</strong> (24 KB 2× neural) in Vulkan 1.1 with an unedited <code>2×</code> nearest-neighbor pixel loupe (<em>Sol Levante</em>, CC-BY 4.0)</sub>
 </p>
 
 <table>
@@ -81,8 +76,8 @@
       <sub><strong>AMOLED Library</strong> — Chamfered architectural cards, clean top-line dock &amp; tabular counters</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="assets/screenshots/library-frosted-en.png"><img src="assets/screenshots/library-frosted-en.png" alt="Negai Library in Mineral Frosted Glass Mode" width="100%" /></a><br />
-      <sub><strong>Mineral Frosted Glass</strong> — Subtle optical grain without plastic sheen across Light, Dark &amp; OLED</sub>
+      <a href="assets/screenshots/palettes-library-en.png"><img src="assets/screenshots/palettes-library-en.png" alt="Negai Library Adaptive Color Palettes: Sakura, Amber, Mint, Ocean" width="100%" /></a><br />
+      <sub><strong>Adaptive Color Palettes</strong> — Diagonal split of Sakura, Amber, Mint &amp; Ocean with live surface tinting across Dark, AMOLED &amp; Light</sub>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="assets/screenshots/ai-hub-en.png"><img src="assets/screenshots/ai-hub-en.png" alt="Negai On-Device AI and Models Hub" width="100%" /></a><br />
