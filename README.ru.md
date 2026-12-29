@@ -65,8 +65,8 @@
 </p>
 
 <p align="center">
-  <a href="assets/screenshots/split-compare-upscale.png"><img src="assets/screenshots/split-compare-upscale.png" alt="Шторка До / После в реальном времени: Оригинал против Anime4K Ultra" width="100%" /></a><br />
-  <sub><strong>Живая шторка «До / После»</strong> — интерактивное сравнение качества апскейла прямо внутри compute-конвейера Vulkan 1.1</sub>
+  <a href="assets/screenshots/split-compare-upscale.png"><img src="assets/screenshots/split-compare-upscale.png" alt="Шторка До / После в реальном времени: оригинал 480p против Anime4K Ultra (1080p) с 3x лупой" width="100%" /></a><br />
+  <sub><strong>Живая шторка «До / После» (<code>480p → 1080p</code>)</strong> — сравнение качества апскейла прямо в compute-конвейере Vulkan 1.1 с честной <code>3×</code> попиксельной лупой одного и того же участка кадра</sub>
 </p>
 
 <table>

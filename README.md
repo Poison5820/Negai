@@ -65,8 +65,8 @@
 </p>
 
 <p align="center">
-  <a href="assets/screenshots/split-compare-upscale.png"><img src="assets/screenshots/split-compare-upscale.png" alt="Negai Real-Time Split Compare: Original vs Anime4K Ultra" width="100%" /></a><br />
-  <sub><strong>Real-Time GPU Split Compare</strong> — Interactive <code>Before / After</code> curtain directly inside the Vulkan 1.1 compute shader pipeline</sub>
+  <a href="assets/screenshots/split-compare-upscale.png"><img src="assets/screenshots/split-compare-upscale.png" alt="Negai Real-Time Split Compare: 480p Original vs Anime4K Ultra (1080p) with 3x Pixel Loupe" width="100%" /></a><br />
+  <sub><strong>Real-Time GPU Split Compare (<code>480p → 1080p</code>)</strong> — Interactive <code>Before / After</code> curtain inside the Vulkan 1.1 compute pipeline with an unedited <code>3×</code> nearest-neighbor same-region pixel loupe</sub>
 </p>
 
 <table>
