@@ -107,7 +107,7 @@ Disabled features stay completely bypassed across CPU, GPU, and audio pipelines 
       <h4>Motion Smoothing (MEMC) &amp; VRR</h4>
       <ul>
         <li>10-frame lookahead FIFO with <code>1s / 2s / 3s</code> anime cadence detection</li>
-        <li>On-demand <strong>RIFE v4.22-lite</strong> neural interpolation &amp; <strong>OpenCV DIS</strong> bidirectional optical flow</li>
+        <li>On-demand <strong>RIFE v4.25-lite</strong> (default) &amp; <strong>RIFE v4.26</strong> neural interpolation &amp; <strong>OpenCV DIS</strong> bidirectional optical flow</li>
         <li><code>Auto / Anime / Cinema</code> content profiles &amp; <code>×2 / 60 FPS / Max Hz</code> targets</li>
         <li>Adaptive <strong>LTPO ARR / VRR / LFC</strong> refresh-rate pacing</li>
       </ul>
@@ -191,8 +191,8 @@ Disabled features stay completely bypassed across CPU, GPU, and audio pipelines 
 
 | Artifact (`app.negai.player`) | Exact Size | SHA-256 Checksum |
 | :--- | :--- | :--- |
-| [**`negai-arm64-v8a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.1.0/negai-arm64-v8a.apk)<br /><sub><code>arm64-v8a</code> · recommended</sub> | `22,101,674 B`<br /><sub><code>21.1 MiB</code> / <code>22.1 MB</code></sub> | <sub><code>6ef91bd70b9c2e33a6354c5b45ba88356f8093d3cf48c30253e0c3de11783843</code></sub><br /><sub>Verify: <a href="https://github.com/Poison5820/Negai/releases/download/v6.1.0/negai-arm64-v8a.apk.sha256"><code>.sha256</code></a></sub> |
-| [**`negai-armeabi-v7a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.1.0/negai-armeabi-v7a.apk)<br /><sub><code>armeabi-v7a</code> · legacy 32-bit</sub> | `20,540,853 B`<br /><sub><code>19.6 MiB</code> / <code>20.5 MB</code></sub> | <sub><code>32976aeae251f8d13876e8fc5685c6fe339c44875ed858c079c22536be0e4830</code></sub><br /><sub>Verify: <a href="https://github.com/Poison5820/Negai/releases/download/v6.1.0/negai-armeabi-v7a.apk.sha256"><code>.sha256</code></a></sub> |
+| [**`negai-arm64-v8a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.1.1/negai-arm64-v8a.apk)<br /><sub><code>arm64-v8a</code> · recommended</sub> | `22,182,101 B`<br /><sub><code>21.2 MiB</code> / <code>22.2 MB</code></sub> | <sub><code>0504b310028ab6d347658b23d8f8234767d44e2882fcdf72e677322f7f1aabed</code></sub><br /><sub>Verify: <a href="https://github.com/Poison5820/Negai/releases/download/v6.1.1/negai-arm64-v8a.apk.sha256"><code>.sha256</code></a></sub> |
+| [**`negai-armeabi-v7a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.1.1/negai-armeabi-v7a.apk)<br /><sub><code>armeabi-v7a</code> · legacy 32-bit</sub> | `20,619,939 B`<br /><sub><code>19.7 MiB</code> / <code>20.6 MB</code></sub> | <sub><code>51c3c191575d686532fd685509f54ab3f64b8dd31131cbbe19516dcfd7100148</code></sub><br /><sub>Verify: <a href="https://github.com/Poison5820/Negai/releases/download/v6.1.1/negai-armeabi-v7a.apk.sha256"><code>.sha256</code></a></sub> |
 
 </details>
 
@@ -247,7 +247,8 @@ Heavy neural weights stay out of the APK (`0 B` overhead until installed) and do
 | Model Pack | Category | Size | Delivery | License |
 | :--- | :--- | :--- | :--- | :--- |
 | **ArtCNN C4F16** (`artcnn_c4f16_fp16.bin`) | Video Upscale | `24 KB` | Built-in | MIT |
-| **RIFE v4.22-lite** (`negai_rife_v422_lite_fp16.bin`) | Motion (MEMC) | `9.28 MB` | On-Demand / `.bin` import | MIT |
+| **RIFE v4.25-lite** (`negai_rife_v425_lite_fp16.bin`) | Motion (MEMC) · default | `10.73 MB` | On-Demand / `.bin` import | MIT |
+| **RIFE v4.26** (`negai_rife_v426_fp16.bin`) | Motion (MEMC) · max cleanliness | `10.81 MB` | On-Demand / `.bin` import | MIT |
 | **NovaSR** (`novasr.onnx`) | Audio HF Restore | `0.22 MB` | On-Demand | Apache-2.0 |
 | **Silero VAD v5** (`silero_vad_16k_op15.onnx`) | Speech Auto-Sync | `1.19 MB` | On-Demand | MIT |
 | **MobileNetV4-Conv-Small** (`mobilenetv4_conv_small_int8`) | Visual Smart Skip &amp; Thumbs | `3.75 MB` | On-Demand | Apache-2.0 |
@@ -282,7 +283,7 @@ Heavy neural weights stay out of the APK (`0 B` overhead until installed) and do
 - **AMD FidelityFX Optical Flow &amp; Super Resolution 1.0 (MIT License)**: Scene-statistics concepts and edge-adaptive elliptical spatial upsampling (`EASU + RCAS`) adapted from the [AMD FidelityFX SDK](https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK) (Copyright © 2021–2026 Advanced Micro Devices, Inc.). See [`licenses/LICENSE_AMD_FIDELITYFX.txt`](licenses/LICENSE_AMD_FIDELITYFX.txt).
 - **OpenCV DIS Optical Flow (Apache License 2.0)**: Coarse-to-fine Dense Inverse Search (`dis_flow.cpp`, Kroeger et al., ECCV 2016) adapted from [opencv/opencv](https://github.com/opencv/opencv) (Copyright © 2000–2024 Intel Corporation, OpenCV Foundation, ETH Zurich). See [`licenses/LICENSE_OPENCV_DIS.txt`](licenses/LICENSE_OPENCV_DIS.txt).
 - **Qualcomm Snapdragon Game Super Resolution v1 (BSD-3-Clause License)**: Single-pass mobile directional spatial upscaler adapted from [SnapdragonStudios/snapdragon-gsr](https://github.com/SnapdragonStudios/snapdragon-gsr) (Copyright © 2023 Qualcomm Innovation Center, Inc.). See [`licenses/LICENSE_QUALCOMM_SGSR.txt`](licenses/LICENSE_QUALCOMM_SGSR.txt).
-- **RIFE / Practical-RIFE (MIT License)**: Neural frame interpolation architecture based on [megvii-research/ECCV2022-RIFE](https://github.com/megvii-research/ECCV2022-RIFE) and [hzwer/Practical-RIFE](https://github.com/hzwer/Practical-RIFE) (Copyright © 2020–2024 Megvii Research &amp; Zhewei Huang). Converted weights (`negai_rife_v422_lite_fp16.bin`) are distributed under the MIT License via [Poison5820/Negai](https://github.com/Poison5820/Negai) / [Negai-Models](https://github.com/Poison5820/Negai-Models). See [`licenses/LICENSE_RIFE.txt`](licenses/LICENSE_RIFE.txt).
+- **RIFE / Practical-RIFE (MIT License)**: Neural frame interpolation architecture based on [megvii-research/ECCV2022-RIFE](https://github.com/megvii-research/ECCV2022-RIFE) and [hzwer/Practical-RIFE](https://github.com/hzwer/Practical-RIFE) (Copyright © 2020–2024 Megvii Research &amp; Zhewei Huang). Converted weights (`negai_rife_v425_lite_fp16.bin` and `negai_rife_v426_fp16.bin`) are distributed under the MIT License via [Poison5820/Negai](https://github.com/Poison5820/Negai) / [Negai-Models](https://github.com/Poison5820/Negai-Models). See [`licenses/LICENSE_RIFE.txt`](licenses/LICENSE_RIFE.txt).
 - **MIT KEMAR HRTF (MIT License)**: Binaural spatial audio impulse responses derived from the [MIT Media Lab KEMAR HRTF Dataset](https://sound.media.mit.edu/resources/KEMAR.html) (Bill Gardner &amp; Keith Martin). See [`licenses/LICENSE_MIT_KEMAR_HRTF.txt`](licenses/LICENSE_MIT_KEMAR_HRTF.txt).
 - **FFmpeg (GNU LGPL v2.1+)**: Multichannel software audio decoding via AndroidX Media3 extension compiled strictly without GPL modules. See [`licenses/LICENSE_FFMPEG.txt`](licenses/LICENSE_FFMPEG.txt).
 - **libass (ISC License)**: Native ASS/SSA subtitle layout and typesetting renderer (`libass 0.17.5`). See [`licenses/LICENSE_LIBASS.txt`](licenses/LICENSE_LIBASS.txt).

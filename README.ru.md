@@ -103,7 +103,7 @@
       <h4>Плавность движений (MEMC) и VRR</h4>
       <ul>
         <li>10-кадровое FIFO-опережение с определением темпа аниме <code>1s / 2s / 3s</code></li>
-        <li>Скачиваемая нейросеть <strong>RIFE v4.22-lite</strong> и двунаправленный оптический поток <strong>OpenCV DIS</strong></li>
+        <li>Скачиваемые нейросети <strong>RIFE v4.25-lite</strong> (по умолчанию) и <strong>RIFE v4.26</strong>, а также двунаправленный оптический поток <strong>OpenCV DIS</strong></li>
         <li>Профили контента <code>Авто / Аниме / Кино</code> и цели <code>×2 / 60 к/с / Макс. Гц</code></li>
         <li>Адаптивная синхронизация частоты экрана <strong>LTPO ARR / VRR / LFC</strong></li>
       </ul>
@@ -187,8 +187,8 @@
 
 | Файл (`app.negai.player`) | Точный размер | Контрольная сумма SHA-256 |
 | :--- | :--- | :--- |
-| [**`negai-arm64-v8a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.1.0/negai-arm64-v8a.apk)<br /><sub><code>arm64-v8a</code> · рекомендуется</sub> | `22 101 674 Б`<br /><sub><code>21.1 MiB</code> / <code>22.1 МБ</code></sub> | <sub><code>6ef91bd70b9c2e33a6354c5b45ba88356f8093d3cf48c30253e0c3de11783843</code></sub><br /><sub>Проверка: <a href="https://github.com/Poison5820/Negai/releases/download/v6.1.0/negai-arm64-v8a.apk.sha256"><code>.sha256</code></a></sub> |
-| [**`negai-armeabi-v7a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.1.0/negai-armeabi-v7a.apk)<br /><sub><code>armeabi-v7a</code> · 32-битный ARM</sub> | `20 540 853 Б`<br /><sub><code>19.6 MiB</code> / <code>20.5 МБ</code></sub> | <sub><code>32976aeae251f8d13876e8fc5685c6fe339c44875ed858c079c22536be0e4830</code></sub><br /><sub>Проверка: <a href="https://github.com/Poison5820/Negai/releases/download/v6.1.0/negai-armeabi-v7a.apk.sha256"><code>.sha256</code></a></sub> |
+| [**`negai-arm64-v8a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.1.1/negai-arm64-v8a.apk)<br /><sub><code>arm64-v8a</code> · рекомендуется</sub> | `22 182 101 Б`<br /><sub><code>21.2 MiB</code> / <code>22.2 МБ</code></sub> | <sub><code>0504b310028ab6d347658b23d8f8234767d44e2882fcdf72e677322f7f1aabed</code></sub><br /><sub>Проверка: <a href="https://github.com/Poison5820/Negai/releases/download/v6.1.1/negai-arm64-v8a.apk.sha256"><code>.sha256</code></a></sub> |
+| [**`negai-armeabi-v7a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.1.1/negai-armeabi-v7a.apk)<br /><sub><code>armeabi-v7a</code> · 32-битный ARM</sub> | `20 619 939 Б`<br /><sub><code>19.7 MiB</code> / <code>20.6 МБ</code></sub> | <sub><code>51c3c191575d686532fd685509f54ab3f64b8dd31131cbbe19516dcfd7100148</code></sub><br /><sub>Проверка: <a href="https://github.com/Poison5820/Negai/releases/download/v6.1.1/negai-armeabi-v7a.apk.sha256"><code>.sha256</code></a></sub> |
 
 </details>
 
@@ -243,7 +243,8 @@
 | Пакет модели | Категория | Размер | Поставка | Лицензия |
 | :--- | :--- | :--- | :--- | :--- |
 | **ArtCNN C4F16** (`artcnn_c4f16_fp16.bin`) | Апскейл видео | `24 КБ` | Встроен | MIT |
-| **RIFE v4.22-lite** (`negai_rife_v422_lite_fp16.bin`) | Плавность (MEMC) | `9.28 МБ` | По запросу / импорт `.bin` | MIT |
+| **RIFE v4.25-lite** (`negai_rife_v425_lite_fp16.bin`) | Плавность (MEMC) · по умолчанию | `10.73 МБ` | По запросу / импорт `.bin` | MIT |
+| **RIFE v4.26** (`negai_rife_v426_fp16.bin`) | Плавность (MEMC) · макс. чистота | `10.81 МБ` | По запросу / импорт `.bin` | MIT |
 | **NovaSR** (`novasr.onnx`) | Реставрация ВЧ звука | `0.22 МБ` | По запросу | Apache-2.0 |
 | **Silero VAD v5** (`silero_vad_16k_op15.onnx`) | Авто-синхронизация речи | `1.19 МБ` | По запросу | MIT |
 | **MobileNetV4-Conv-Small** (`mobilenetv4_conv_small_int8`) | Визуальный Smart Skip и превью | `3.75 МБ` | По запросу | Apache-2.0 |
@@ -278,7 +279,7 @@
 - **AMD FidelityFX Optical Flow и Super Resolution 1.0 (MIT License)**: Статистика сцен и эллиптический пространственный апскейлер (`EASU + RCAS`) на базе [AMD FidelityFX SDK](https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK) (Copyright © 2021–2026 Advanced Micro Devices, Inc.). См. [`licenses/LICENSE_AMD_FIDELITYFX.txt`](licenses/LICENSE_AMD_FIDELITYFX.txt).
 - **OpenCV DIS Optical Flow (Apache License 2.0)**: Пирамидальный оптический поток Dense Inverse Search (`dis_flow.cpp`, Kroeger et al., ECCV 2016) из [opencv/opencv](https://github.com/opencv/opencv) (Copyright © 2000–2024 Intel Corporation, OpenCV Foundation, ETH Zurich). См. [`licenses/LICENSE_OPENCV_DIS.txt`](licenses/LICENSE_OPENCV_DIS.txt).
 - **Qualcomm Snapdragon Game Super Resolution v1 (BSD-3-Clause License)**: Однопроходный мобильный направленный апскейлер на базе [SnapdragonStudios/snapdragon-gsr](https://github.com/SnapdragonStudios/snapdragon-gsr) (Copyright © 2023 Qualcomm Innovation Center, Inc.). См. [`licenses/LICENSE_QUALCOMM_SGSR.txt`](licenses/LICENSE_QUALCOMM_SGSR.txt).
-- **RIFE / Practical-RIFE (MIT License)**: Архитектура нейросетевой интерполяции кадров на базе [megvii-research/ECCV2022-RIFE](https://github.com/megvii-research/ECCV2022-RIFE) и [hzwer/Practical-RIFE](https://github.com/hzwer/Practical-RIFE) (Copyright © 2020–2024 Megvii Research &amp; Zhewei Huang). Конвертированные веса (`negai_rife_v422_lite_fp16.bin`) распространяются по лицензии MIT через [Poison5820/Negai](https://github.com/Poison5820/Negai) / [Negai-Models](https://github.com/Poison5820/Negai-Models). См. [`licenses/LICENSE_RIFE.txt`](licenses/LICENSE_RIFE.txt).
+- **RIFE / Practical-RIFE (MIT License)**: Архитектура нейросетевой интерполяции кадров на базе [megvii-research/ECCV2022-RIFE](https://github.com/megvii-research/ECCV2022-RIFE) и [hzwer/Practical-RIFE](https://github.com/hzwer/Practical-RIFE) (Copyright © 2020–2024 Megvii Research &amp; Zhewei Huang). Конвертированные веса (`negai_rife_v425_lite_fp16.bin` и `negai_rife_v426_fp16.bin`) распространяются по лицензии MIT через [Poison5820/Negai](https://github.com/Poison5820/Negai) / [Negai-Models](https://github.com/Poison5820/Negai-Models). См. [`licenses/LICENSE_RIFE.txt`](licenses/LICENSE_RIFE.txt).
 - **MIT KEMAR HRTF (MIT License)**: Бинауральные импульсные характеристики на базе [MIT Media Lab KEMAR HRTF](https://sound.media.mit.edu/resources/KEMAR.html) (Bill Gardner &amp; Keith Martin). См. [`licenses/LICENSE_MIT_KEMAR_HRTF.txt`](licenses/LICENSE_MIT_KEMAR_HRTF.txt).
 - **FFmpeg (GNU LGPL v2.1+)**: Многоканальное программное декодирование звука через расширение AndroidX Media3 без GPL-модулей. См. [`licenses/LICENSE_FFMPEG.txt`](licenses/LICENSE_FFMPEG.txt).
 - **libass (ISC License)**: Нативный рендерер разметки и тайпсеттинга субтитров ASS/SSA (`libass 0.17.5`). См. [`licenses/LICENSE_LIBASS.txt`](licenses/LICENSE_LIBASS.txt).
