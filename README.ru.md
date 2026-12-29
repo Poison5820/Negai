@@ -65,7 +65,7 @@
 </p>
 
 <p align="center">
-  <a href="assets/screenshots/split-compare-upscale-sol-artcnn.png"><img src="assets/screenshots/split-compare-upscale-sol-artcnn.png" alt="Шторка До / После в реальном времени: оригинал 540p против ArtCNN C4F16 (1080p) с 2x лупой" width="100%" /></a><br />
+  <a href="assets/screenshots/split-compare-upscale-sol-v2.png"><img src="assets/screenshots/split-compare-upscale-sol-v2.png" alt="Шторка До / После в реальном времени: оригинал 540p против ArtCNN C4F16 (1080p) с 2x лупой" width="100%" /></a><br />
   <sub><strong>Живая шторка «До / После» (<code>540p → 1080p</code>)</strong> — сравнение встроенной нейросети <strong>ArtCNN C4F16</strong> (24 КБ, 2×) в compute-конвейере Vulkan 1.1 с честной <code>2×</code> попиксельной лупой (<em>Sol Levante</em>, CC-BY 4.0)</sub>
 </p>
 
@@ -76,8 +76,8 @@
       <sub><strong>Библиотека AMOLED</strong> — архитектурные карточки со скосами, лаконичный нижний док и табличные счётчики</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="assets/screenshots/palettes-library-ru.png"><img src="assets/screenshots/palettes-library-ru.png" alt="Адаптивные цветовые палитры библиотеки Negai: Сакура, Янтарь, Мята, Океан" width="100%" /></a><br />
-      <sub><strong>Адаптивные цветовые палитры</strong> — диагональное сравнение тем Сакура, Янтарь, Мята и Океан с тонировкой поверхностей</sub>
+      <a href="assets/screenshots/palettes-library-3t-ru.png"><img src="assets/screenshots/palettes-library-3t-ru.png" alt="Адаптивные цветовые палитры библиотеки Negai: Сакура, Янтарь, Океан" width="100%" /></a><br />
+      <sub><strong>Адаптивные цветовые палитры</strong> — диагональное сравнение тем Сакура, Янтарь и Океан с тонировкой поверхностей</sub>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="assets/screenshots/ai-hub-ru.png"><img src="assets/screenshots/ai-hub-ru.png" alt="Раздел Нейросети и модели в Negai" width="100%" /></a><br />
