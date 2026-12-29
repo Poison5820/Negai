@@ -187,12 +187,14 @@ Disabled features stay completely bypassed across CPU, GPU, and audio pipelines 
 - **System Requirements**: Android 8.0+ (`API 26+`); Android 10+ (`API 29+`) for native Vulkan 1.1 zero-copy playback; Android 13+ (`API 33+`) for AGSL Liquid Glass refraction. All native `.so` libraries are **16 KB page-size aligned**.
 
 <details>
-<summary><strong>Latest Published APK Checksums (<code>SHA-256</code>)</strong></summary>
+<summary><strong>APK Integrity Verification (<code>SHA-256</code>)</strong></summary>
 
-| Artifact (`app.negai.player`) | Exact Size | SHA-256 Checksum |
+| Artifact (`app.negai.player`) | Architecture | Checksum File |
 | :--- | :--- | :--- |
-| [**`negai-arm64-v8a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.2.1/negai-arm64-v8a.apk)<br /><sub><code>arm64-v8a</code> · recommended</sub> | `25,851,096 B`<br /><sub><code>24.7 MiB</code> / <code>25.9 MB</code></sub> | <sub><code>0387652f96d5cfc3aedaf99ad6e311d0256d2ab5285aef50cc98ffeedd05721c</code></sub><br /><sub>Verify: <a href="https://github.com/Poison5820/Negai/releases/download/v6.2.1/negai-arm64-v8a.apk.sha256"><code>.sha256</code></a></sub> |
-| [**`negai-armeabi-v7a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.2.1/negai-armeabi-v7a.apk)<br /><sub><code>armeabi-v7a</code> · legacy 32-bit</sub> | `23,623,055 B`<br /><sub><code>22.5 MiB</code> / <code>23.6 MB</code></sub> | <sub><code>fded720501536e9b390eca578d62eff2981f478687e2cb408b2d1e8023d87e3b</code></sub><br /><sub>Verify: <a href="https://github.com/Poison5820/Negai/releases/download/v6.2.1/negai-armeabi-v7a.apk.sha256"><code>.sha256</code></a></sub> |
+| [**`negai-arm64-v8a.apk`**](https://github.com/Poison5820/Negai/releases/latest/download/negai-arm64-v8a.apk) | `arm64-v8a` · recommended (64-bit) | [**`negai-arm64-v8a.apk.sha256`**](https://github.com/Poison5820/Negai/releases/latest/download/negai-arm64-v8a.apk.sha256) |
+| [**`negai-armeabi-v7a.apk`**](https://github.com/Poison5820/Negai/releases/latest/download/negai-armeabi-v7a.apk) | `armeabi-v7a` · legacy 32-bit | [**`negai-armeabi-v7a.apk.sha256`**](https://github.com/Poison5820/Negai/releases/latest/download/negai-armeabi-v7a.apk.sha256) |
+
+Exact file sizes and per-release checksums are always published in the [**Latest GitHub Release**](https://github.com/Poison5820/Negai/releases/latest).
 
 </details>
 

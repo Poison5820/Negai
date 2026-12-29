@@ -187,12 +187,14 @@
 - **Требования**: Android 8.0+ (`API 26+`); Android 10+ (`API 29+`) для нативного zero-copy конвейера Vulkan 1.1; Android 13+ (`API 33+`) для AGSL-преломления «Жидкого стекла». Все нативные библиотеки `.so` выровнены под **страницы памяти 16 КБ**.
 
 <details>
-<summary><strong>Контрольные суммы последнего опубликованного релиза (<code>SHA-256</code>)</strong></summary>
+<summary><strong>Проверка целостности APK (<code>SHA-256</code>)</strong></summary>
 
-| Файл (`app.negai.player`) | Точный размер | Контрольная сумма SHA-256 |
+| Файл (`app.negai.player`) | Архитектура | Файл контрольной суммы |
 | :--- | :--- | :--- |
-| [**`negai-arm64-v8a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.2.1/negai-arm64-v8a.apk)<br /><sub><code>arm64-v8a</code> · рекомендуется</sub> | `25 851 096 Б`<br /><sub><code>24.7 MiB</code> / <code>25.9 МБ</code></sub> | <sub><code>0387652f96d5cfc3aedaf99ad6e311d0256d2ab5285aef50cc98ffeedd05721c</code></sub><br /><sub>Проверка: <a href="https://github.com/Poison5820/Negai/releases/download/v6.2.1/negai-arm64-v8a.apk.sha256"><code>.sha256</code></a></sub> |
-| [**`negai-armeabi-v7a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.2.1/negai-armeabi-v7a.apk)<br /><sub><code>armeabi-v7a</code> · 32-битный ARM</sub> | `23 623 055 Б`<br /><sub><code>22.5 MiB</code> / <code>23.6 МБ</code></sub> | <sub><code>fded720501536e9b390eca578d62eff2981f478687e2cb408b2d1e8023d87e3b</code></sub><br /><sub>Проверка: <a href="https://github.com/Poison5820/Negai/releases/download/v6.2.1/negai-armeabi-v7a.apk.sha256"><code>.sha256</code></a></sub> |
+| [**`negai-arm64-v8a.apk`**](https://github.com/Poison5820/Negai/releases/latest/download/negai-arm64-v8a.apk) | `arm64-v8a` · рекомендуется (64-бит) | [**`negai-arm64-v8a.apk.sha256`**](https://github.com/Poison5820/Negai/releases/latest/download/negai-arm64-v8a.apk.sha256) |
+| [**`negai-armeabi-v7a.apk`**](https://github.com/Poison5820/Negai/releases/latest/download/negai-armeabi-v7a.apk) | `armeabi-v7a` · 32-битный ARM | [**`negai-armeabi-v7a.apk.sha256`**](https://github.com/Poison5820/Negai/releases/latest/download/negai-armeabi-v7a.apk.sha256) |
+
+Точные размеры файлов и контрольные суммы каждого релиза публикуются на странице [**последнего релиза на GitHub**](https://github.com/Poison5820/Negai/releases/latest).
 
 </details>
 
