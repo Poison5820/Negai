@@ -65,7 +65,7 @@
 </p>
 
 <p align="center">
-  <a href="assets/screenshots/split-compare-upscale-sol-v2.png"><img src="assets/screenshots/split-compare-upscale-sol-v2.png" alt="Negai Real-Time Split Compare: 540p Original vs ArtCNN C4F16 (1080p) with 2x Pixel Loupe" width="100%" /></a><br />
+  <a href="assets/screenshots/split-compare-upscale-sol-v3.png"><img src="assets/screenshots/split-compare-upscale-sol-v3.png" alt="Negai Real-Time Split Compare: 540p Original vs ArtCNN C4F16 (1080p) with 2x Pixel Loupe" width="100%" /></a><br />
   <sub><strong>Real-Time GPU Split Compare (<code>540p → 1080p</code>)</strong> — Interactive <code>Before / After</code> curtain running built-in <strong>ArtCNN C4F16</strong> (24 KB 2× neural) in Vulkan 1.1 with an unedited <code>2×</code> nearest-neighbor pixel loupe (<em>Sol Levante</em>, CC-BY 4.0)</sub>
 </p>
 
@@ -76,7 +76,7 @@
       <sub><strong>AMOLED Library</strong> — Chamfered architectural cards, clean top-line dock &amp; tabular counters</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="assets/screenshots/palettes-library-3t-en.png"><img src="assets/screenshots/palettes-library-3t-en.png" alt="Negai Library Adaptive Color Palettes: Sakura, Amber, Ocean" width="100%" /></a><br />
+      <a href="assets/screenshots/palettes-library-3t-slash-en.png"><img src="assets/screenshots/palettes-library-3t-slash-en.png" alt="Negai Library Adaptive Color Palettes: Sakura, Amber, Ocean" width="100%" /></a><br />
       <sub><strong>Adaptive Color Palettes</strong> — Diagonal split of Sakura, Amber &amp; Ocean with live surface tinting across Dark, AMOLED &amp; Light</sub>
     </td>
     <td width="33%" align="center" valign="top">
