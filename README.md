@@ -98,9 +98,9 @@ Disabled features stay completely bypassed across CPU, GPU, and audio pipelines 
       <h4>Upscaling &amp; Post-FX</h4>
       <ul>
         <li>Native <strong>Vulkan 1.1 SPIR-V</strong> &amp; <strong>GLES 3.1 FP16</strong> zero-copy compute pipeline</li>
-        <li>Built-in <strong>ArtCNN C4F16</strong> (24 KB neural 2×), <strong>Anime4K v4</strong>, <strong>AMD FSR 1.0</strong> &amp; <strong>Qualcomm SGSR v1</strong></li>
+        <li>Built-in <strong>ArtCNN C4F16 / DN / DS</strong> (neural 2× standard, denoise &amp; sharpen), <strong>Anime4K v4</strong>, <strong>AMD FSR 1.0</strong> &amp; <strong>Qualcomm SGSR v1</strong></li>
         <li><strong>16-bit Debanding</strong>, CAS sharpening, film grain, de-halo, smart auto-crop &amp; GPU style probe</li>
-        <li>Interactive live <strong>Split Compare</strong> curtain across active shaders</li>
+        <li>Live <strong>Split Compare</strong> curtain, exact <strong><code>-1f / +1f</code></strong> frame step, session aspect override &amp; horizontal <strong>Mirror</strong></li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -118,18 +118,18 @@ Disabled features stay completely bypassed across CPU, GPU, and audio pipelines 
       <h4>Color, HDR10 / Dolby Vision &amp; 3D</h4>
       <ul>
         <li>Hardware 10-bit <strong>HDR10</strong>, <strong>HDR10+</strong>, <strong>HLG</strong> &amp; <strong>Dolby Vision</strong> (incl. Profile 7/8 <code>BT.2390</code>)</li>
-        <li>7 calibrated color presets (including <code>Daylight</code>) plus 5 fine-tuning sliders</li>
-        <li>Full <strong>3D SBS / TAB / Full-SBS</strong> viewing modes</li>
+        <li>Optional <strong>GPU Dynamic HDR Peak Detection</strong> (<code>BT.2390</code> + soft gamut compression)</li>
+        <li>7 calibrated color presets (including <code>Daylight</code>), 5 fine-tuning sliders &amp; full <strong>3D SBS / TAB / Full-SBS</strong></li>
         <li>Asynchronous <code>64×36</code> <strong>Ambient Glow</strong> synchronized with playback</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h4>Precision UI, Optics &amp; AI Hub</h4>
       <ul>
-        <li>Single-window <strong>0-lag AGSL Liquid Glass</strong> refraction, matte <strong>Mineral Frosted</strong> &amp; opaque <strong>Flat</strong></li>
-        <li>Unified chamfered Library/AI Hub paired with a clean <code>8/6 dp</code> <strong>Precision Studio</strong> Player HUD</li>
-        <li>8-tab scrollable Player Menu starting on Video &amp; unified Gestures/Orientation</li>
-        <li>Orthogonal <strong>Frameless HUD</strong> toggle &amp; on-demand <strong>AI &amp; Models Hub</strong></li>
+        <li>Single-window <strong>AGSL Liquid Glass</strong> refraction, matte <strong>Mineral Frosted</strong> &amp; opaque <strong>Flat</strong> across cards &amp; micro-badges</li>
+        <li>Global <strong>Continue</strong> button on Folders, unified chamfered Library/AI Hub &amp; clean <code>8/6 dp</code> <strong>Precision Studio</strong> Player HUD</li>
+        <li>8-tab scrollable Player Menu starting on Video, orthogonal <strong>Frameless HUD</strong> toggle &amp; on-demand <strong>AI &amp; Models Hub</strong></li>
+        <li>Faster cold launch via Android <strong>Baseline Profiles</strong> &amp; shrunk app resources (<code>isShrinkResources</code>)</li>
       </ul>
     </td>
   </tr>
@@ -137,19 +137,19 @@ Disabled features stay completely bypassed across CPU, GPU, and audio pipelines 
     <td width="50%" valign="top">
       <h4>Studio Audio+ &amp; Poweramp-Style EQ</h4>
       <ul>
-        <li>32-bit <code>PCM_FLOAT</code> DSP with <strong>10-band ISO EQ</strong>, vertical <strong>Preamp</strong> &amp; double-tap <code>0 dB</code> reset</li>
-        <li>Custom named EQ presets &amp; automatic per-output-device binding (Speaker, BT, USB, Wired)</li>
-        <li><strong>MIT KEMAR HRTF</strong> 5.1/7.1 binaural spatial audio, stereo widening &amp; speaker <strong>XTC</strong></li>
-        <li><strong>NovaSR</strong> HF restore, <strong>LUFS</strong> loudness, <strong>WSOLA</strong> 2×, <strong>FFmpeg</strong> TrueHD/DTS-HD MA &amp; 300% boost</li>
+        <li>32-bit <code>PCM_FLOAT</code> DSP with <strong>10-band ISO EQ</strong>, vertical <strong>Preamp</strong>, double-tap <code>0 dB</code> reset &amp; per-device binding</li>
+        <li><strong>ReplayGain / R128</strong> loudness normalization (Track / Album + peak limiter) &amp; <strong>ITU-R LUFS</strong></li>
+        <li><strong>MIT KEMAR HRTF</strong> 5.1/7.1 binaural audio, <strong>BS2B</strong> headphone crossfeed, stereo widening &amp; speaker <strong>XTC</strong></li>
+        <li><strong>Signalsmith Stretch</strong> phase vocoder &amp; <strong>WSOLA</strong> speed stretch, <strong>NovaSR</strong> HF restore, <strong>FFmpeg</strong> TrueHD/DTS-HD MA &amp; 300% boost</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h4>Subtitles, Translation &amp; AI Dubbing</h4>
       <ul>
-        <li>Native <strong>libass 0.17.5</strong> (ASS/SSA + MKV fonts), PGS/VobSub/DVB &amp; dual-subtitle tracks</li>
-        <li>Tap-on-word lookup with <strong>Anki</strong> export &amp; offline <strong>OPUS-MT EN↔RU</strong> translation</li>
-        <li><strong>Silero VAD v5</strong> speech-aligned subtitle auto-sync</li>
-        <li>Pitch-matched neural voiceover (<strong>Utrobin VITS RU</strong>, <strong>Kokoro-82M</strong>, <strong>KittenTTS</strong>, Android TTS)</li>
+        <li>Native <strong>libass 0.17.5</strong> (AArch64 NEON ASM + <strong>SheenBidi v3.1.0</strong> + MKV fonts), PGS/VobSub/DVB &amp; dual subtitles</li>
+        <li>Interactive <strong>Subtitle Transcript</strong> drawer with tap-to-seek &amp; <strong>ASS Selective Style Override</strong></li>
+        <li>Tap-on-word lookup with <strong>Anki</strong> export, offline <strong>OPUS-MT EN↔RU &amp; JA→EN</strong> &amp; <strong>Silero VAD v6.3</strong> auto-sync</li>
+        <li>Pitch-matched neural voiceover (<strong>Utrobin VITS RU High</strong>, <strong>Kokoro-82M</strong> + <strong>Misaki</strong>, <strong>KittenTTS</strong>, Android TTS)</li>
       </ul>
     </td>
   </tr>
@@ -191,8 +191,8 @@ Disabled features stay completely bypassed across CPU, GPU, and audio pipelines 
 
 | Artifact (`app.negai.player`) | Exact Size | SHA-256 Checksum |
 | :--- | :--- | :--- |
-| [**`negai-arm64-v8a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.1.1/negai-arm64-v8a.apk)<br /><sub><code>arm64-v8a</code> · recommended</sub> | `22,182,101 B`<br /><sub><code>21.2 MiB</code> / <code>22.2 MB</code></sub> | <sub><code>0504b310028ab6d347658b23d8f8234767d44e2882fcdf72e677322f7f1aabed</code></sub><br /><sub>Verify: <a href="https://github.com/Poison5820/Negai/releases/download/v6.1.1/negai-arm64-v8a.apk.sha256"><code>.sha256</code></a></sub> |
-| [**`negai-armeabi-v7a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.1.1/negai-armeabi-v7a.apk)<br /><sub><code>armeabi-v7a</code> · legacy 32-bit</sub> | `20,619,939 B`<br /><sub><code>19.7 MiB</code> / <code>20.6 MB</code></sub> | <sub><code>51c3c191575d686532fd685509f54ab3f64b8dd31131cbbe19516dcfd7100148</code></sub><br /><sub>Verify: <a href="https://github.com/Poison5820/Negai/releases/download/v6.1.1/negai-armeabi-v7a.apk.sha256"><code>.sha256</code></a></sub> |
+| [**`negai-arm64-v8a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.2.0/negai-arm64-v8a.apk)<br /><sub><code>arm64-v8a</code> · recommended</sub> | `25,826,323 B`<br /><sub><code>24.6 MiB</code> / <code>25.8 MB</code></sub> | <sub><code>451839629bc6500aa75c14d126b19cf656d302e0dfa427bf1c758a07634f143d</code></sub><br /><sub>Verify: <a href="https://github.com/Poison5820/Negai/releases/download/v6.2.0/negai-arm64-v8a.apk.sha256"><code>.sha256</code></a></sub> |
+| [**`negai-armeabi-v7a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.2.0/negai-armeabi-v7a.apk)<br /><sub><code>armeabi-v7a</code> · legacy 32-bit</sub> | `23,598,723 B`<br /><sub><code>22.5 MiB</code> / <code>23.6 MB</code></sub> | <sub><code>f7b8e19c16b28bed5c7c7c0553b496b77058ffe3c70b100ec05853cdcc0e51fd</code></sub><br /><sub>Verify: <a href="https://github.com/Poison5820/Negai/releases/download/v6.2.0/negai-armeabi-v7a.apk.sha256"><code>.sha256</code></a></sub> |
 
 </details>
 
@@ -234,7 +234,7 @@ Disabled features stay completely bypassed across CPU, GPU, and audio pipelines 
 
 - **Video Codecs &amp; Containers**: Hardware-first `H.264`, `HEVC Main10`, `VP9`, `AV1` (`Auto / HW+ / SW`), `Hi10P` guard, dedicated 192-byte **Blu-ray BDAV (`.m2ts` / `.ts`)** demuxer with PGS subtitles, `.mkv`, `.mp4`, `.mov`, `.webm`, `.avi`, HLS `.m3u8`, DASH `.mpd`, and **3D SBS / TAB / Full-SBS**.
 - **HDR &amp; Color**: Native `HDR10`, `HDR10+` (`KEY_HDR10_PLUS_INFO`), `HLG` (`arib-std-b67`), and `Dolby Vision` (Profile 5 / Profile 7 &amp; 8 `BT.2390` / Profile 10 AV1) via native `COLOR_MODE_HDR` without forced system brightness overrides.
-- **Audio &amp; Multichannel**: 32-bit float chain with `FFmpeg` (`DTS`, `DTS-HD Master Audio 7.1`, `Dolby TrueHD + Atmos`, `EAC3`, `FLAC`, `Opus`, `Vorbis`), external track pairing (`.mka`, `.flac`, `.aac`, `.ac3`, `.dts`) across 120+ languages, and smooth `WSOLA` speed stretching.
+- **Audio &amp; Multichannel**: 32-bit float chain with `FFmpeg` (`DTS`, `DTS-HD Master Audio 7.1`, `Dolby TrueHD + Atmos`, `EAC3`, `FLAC`, `Opus`, `Vorbis`), external track pairing (`.mka`, `.flac`, `.aac`, `.ac3`, `.dts`) across 120+ languages, **ReplayGain / R128**, **BS2B** crossfeed, and **Signalsmith Stretch** / **WSOLA** speed stretching.
 - **Poweramp-Style 10-Band ISO EQ (`31 Hz – 16 kHz`)**: 9 acoustically calibrated built-in presets (`Flat`, `Speakers`, `Dialogue`, `Cinema`, `Anime`, `Deep Bass`, `Warm`, `Clarity`, `Custom`), dedicated vertical **Preamp** (`-12..+12 dB`), double-tap `0.0 dB` fader reset, unlimited custom named presets, automatic per-output-device assignment (Speaker, Wired, Bluetooth, USB DAC), Auto Headroom, and instant A/B bypass.
 
 </details>
@@ -242,19 +242,20 @@ Disabled features stay completely bypassed across CPU, GPU, and audio pipelines 
 <details>
 <summary><strong>On-Demand AI Models Catalog (SHA-256 Verified · Hosted on Negai-Models)</strong></summary>
 
-Heavy neural weights stay out of the APK (`0 B` overhead until installed) and download on demand with SHA-256 verification and mirror fallback. Only the tiny 24 KB `ArtCNN C4F16` weights are built in.
+Heavy neural weights stay out of the APK (`0 B` overhead until installed) and download on demand with SHA-256 verification and mirror fallback. Only the tiny 24 KB `ArtCNN C4F16 / DN / DS` weights are built in.
 
 | Model Pack | Category | Size | Delivery | License |
 | :--- | :--- | :--- | :--- | :--- |
-| **ArtCNN C4F16** (`artcnn_c4f16_fp16.bin`) | Video Upscale | `24 KB` | Built-in | MIT |
+| **ArtCNN C4F16 / DN / DS** (`artcnn_c4f16{,_dn,_ds}_fp16.bin`) | Video Upscale (Standard / Denoise / Sharpen) | `3 × 24 KB` | Built-in | MIT |
 | **RIFE v4.25-lite** (`negai_rife_v425_lite_fp16.bin`) | Motion (MEMC) · default | `10.73 MB` | On-Demand / `.bin` import | MIT |
 | **RIFE v4.26** (`negai_rife_v426_fp16.bin`) | Motion (MEMC) · max cleanliness | `10.81 MB` | On-Demand / `.bin` import | MIT |
 | **NovaSR** (`novasr.onnx`) | Audio HF Restore | `0.22 MB` | On-Demand | Apache-2.0 |
-| **Silero VAD v5** (`silero_vad_16k_op15.onnx`) | Speech Auto-Sync | `1.19 MB` | On-Demand | MIT |
+| **Silero VAD v6.3** (`silero_vad_16k_op15.onnx`) | Speech Auto-Sync | `1.19 MB` | On-Demand | MIT |
 | **MobileNetV4-Conv-Small** (`mobilenetv4_conv_small_int8`) | Visual Smart Skip &amp; Thumbs | `3.75 MB` | On-Demand | Apache-2.0 |
-| **OPUS-MT EN→RU INT8** (`opus_mt_en_ru_int8`) | Offline Translate | `108.67 MB` | On-Demand | Apache-2.0 / CC-BY-4.0 |
-| **OPUS-MT RU→EN INT8** (`opus_mt_ru_en_int8`) | Offline Translate | `108.93 MB` | On-Demand | Apache-2.0 / CC-BY-4.0 |
-| **Utrobin VITS RU** (`utrobin_ru_vits_low.onnx`) | Russian Neural Voiceover | `48.49 MB` | On-Demand | Apache-2.0 |
+| **OPUS-MT EN→RU INT8** (`opus_mt_en_ru_int8`) | Offline Translate | `108.67 MB` | On-Demand | Apache-2.0 |
+| **OPUS-MT RU→EN INT8** (`opus_mt_ru_en_int8`) | Offline Translate | `108.93 MB` | On-Demand | CC-BY-4.0 |
+| **OPUS-MT JA→EN INT8** (`opus_mt_ja_en_int8`) | Offline Translate | `135.1 MB` | On-Demand | Apache-2.0 |
+| **Utrobin VITS RU High** (`utrobin_ru_vits_high.onnx`) | Russian Neural Voiceover | `120.9 MB` | On-Demand | Apache-2.0 |
 | **KittenTTS v0.8 Nano** (`kitten_tts_v08_nano_en`) | English Voiceover (8 voices) | `57.26 MB` | On-Demand | Apache-2.0 |
 | **Kokoro-82M v1.0 INT8** (`kokoro_v1_int8_en`) | Studio English Voiceover (5 voices) | `90.57 MB` | On-Demand | Apache-2.0 |
 
@@ -279,7 +280,8 @@ Heavy neural weights stay out of the APK (`0 B` overhead until installed) and do
 
 - **Negai Player (Phosphene Software)**: Proprietary, closed-source software. Copyright © 2026 Phosphene Software / Negai Player. All Rights Reserved. This public repository serves as the official release distribution hub, issue tracker, and open-source attribution notice. See [`LICENSE`](LICENSE), [`PRIVACY.md`](PRIVACY.md), and the [Web Privacy Policy](https://phosphene-software.github.io/negai/privacy/).
 - **Anime4K (MIT License)**: Real-time anime line reconstruction shaders based on [bloc97/Anime4K](https://github.com/bloc97/Anime4K) (Copyright © 2019–2021 bloc97). See [`licenses/LICENSE_ANIME4K.txt`](licenses/LICENSE_ANIME4K.txt).
-- **ArtCNN C4F16 (MIT License)**: Compact neural 2× anime upscaling architecture and weights converted from [Artoriuz/ArtCNN](https://github.com/Artoriuz/ArtCNN) (Copyright © 2024 Joao Chrisostomo, Kacper Michajłow). See [`licenses/LICENSE_ARTCNN.txt`](licenses/LICENSE_ARTCNN.txt).
+- **ArtCNN C4F16 / DN / DS (MIT License)**: Compact neural 2× anime upscaling, denoising, and sharpening weights converted from [Artoriuz/ArtCNN](https://github.com/Artoriuz/ArtCNN) (Copyright © 2024 Joao Chrisostomo, Kacper Michajłow). See [`licenses/LICENSE_ARTCNN.txt`](licenses/LICENSE_ARTCNN.txt).
+- **Signalsmith Stretch 1.4.0 &amp; Signalsmith Linear 0.6.6 (MIT License)**: Header-only C++11 phase-vocoder time stretching and FFT/STFT DSP libraries from [Signalsmith-Audio/signalsmith-stretch](https://github.com/Signalsmith-Audio/signalsmith-stretch) and [Signalsmith-Audio/linear](https://github.com/Signalsmith-Audio/linear) (Copyright © 2022–2025 Geraint Luff / Signalsmith Audio Ltd.). See [`licenses/LICENSE_SIGNALSMITH_STRETCH.txt`](licenses/LICENSE_SIGNALSMITH_STRETCH.txt).
 - **AMD FidelityFX Optical Flow &amp; Super Resolution 1.0 (MIT License)**: Scene-statistics concepts and edge-adaptive elliptical spatial upsampling (`EASU + RCAS`) adapted from the [AMD FidelityFX SDK](https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK) (Copyright © 2021–2026 Advanced Micro Devices, Inc.). See [`licenses/LICENSE_AMD_FIDELITYFX.txt`](licenses/LICENSE_AMD_FIDELITYFX.txt).
 - **OpenCV DIS Optical Flow (Apache License 2.0)**: Coarse-to-fine Dense Inverse Search (`dis_flow.cpp`, Kroeger et al., ECCV 2016) adapted from [opencv/opencv](https://github.com/opencv/opencv) (Copyright © 2000–2024 Intel Corporation, OpenCV Foundation, ETH Zurich). See [`licenses/LICENSE_OPENCV_DIS.txt`](licenses/LICENSE_OPENCV_DIS.txt).
 - **Qualcomm Snapdragon Game Super Resolution v1 (BSD-3-Clause License)**: Single-pass mobile directional spatial upscaler adapted from [SnapdragonStudios/snapdragon-gsr](https://github.com/SnapdragonStudios/snapdragon-gsr) (Copyright © 2023 Qualcomm Innovation Center, Inc.). See [`licenses/LICENSE_QUALCOMM_SGSR.txt`](licenses/LICENSE_QUALCOMM_SGSR.txt).
@@ -287,10 +289,10 @@ Heavy neural weights stay out of the APK (`0 B` overhead until installed) and do
 - **MIT KEMAR HRTF (MIT License)**: Binaural spatial audio impulse responses derived from the [MIT Media Lab KEMAR HRTF Dataset](https://sound.media.mit.edu/resources/KEMAR.html) (Bill Gardner &amp; Keith Martin). See [`licenses/LICENSE_MIT_KEMAR_HRTF.txt`](licenses/LICENSE_MIT_KEMAR_HRTF.txt).
 - **FFmpeg (GNU LGPL v2.1+)**: Multichannel software audio decoding via AndroidX Media3 extension compiled strictly without GPL modules. See [`licenses/LICENSE_FFMPEG.txt`](licenses/LICENSE_FFMPEG.txt).
 - **libass (ISC License)**: Native ASS/SSA subtitle layout and typesetting renderer (`libass 0.17.5`). See [`licenses/LICENSE_LIBASS.txt`](licenses/LICENSE_LIBASS.txt).
-- **Microsoft ONNX Runtime (MIT License)**: Unified 16 KB page-aligned neural inference runtime (`onnxruntime-android 1.23.2`). See [`licenses/LICENSE_ONNX_RUNTIME.txt`](licenses/LICENSE_ONNX_RUNTIME.txt).
+- **Microsoft ONNX Runtime (MIT License)**: Unified 16 KB page-aligned neural inference runtime (`onnxruntime-android 1.32.0`). See [`licenses/LICENSE_ONNX_RUNTIME.txt`](licenses/LICENSE_ONNX_RUNTIME.txt).
 - **FreeType (FreeType License / FTL)**: Glyph rasterizer (`freetype 2.14.3`). Portions of this software are copyright © 2026 The FreeType Project (www.freetype.org). All rights reserved. See [`licenses/LICENSE_FREETYPE.txt`](licenses/LICENSE_FREETYPE.txt).
 - **HarfBuzz (MIT License)**: OpenType complex-script text shaping engine (`harfbuzz 15.2.0`). See [`licenses/LICENSE_HARFBUZZ.txt`](licenses/LICENSE_HARFBUZZ.txt).
-- **SheenBidi (Apache License 2.0) &amp; Unicode BidiBrackets**: Unicode Bidirectional Algorithm (`SheenBidi v2.9.0`) with bracket pairing table derived from Unicode `BidiBrackets.txt` (Unicode License v3). See [`licenses/LICENSE_SHEENBIDI.txt`](licenses/LICENSE_SHEENBIDI.txt).
+- **SheenBidi (Apache License 2.0) &amp; Unicode BidiBrackets**: Unicode Bidirectional Algorithm (`SheenBidi v3.1.0`) with bracket pairing table derived from Unicode `BidiBrackets.txt` (Unicode License v3). See [`licenses/LICENSE_SHEENBIDI.txt`](licenses/LICENSE_SHEENBIDI.txt).
 - **AndroidX Media3 (Apache License 2.0)**: Core media playback framework by Google LLC.
 - **AndroidLiquidGlass (Backdrop &amp; Capsule, Apache License 2.0)**: Real-time lens refraction and continuous superellipse geometry by [Kyant0/AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass).
 - **Hierynomus SMBJ (Apache License 2.0)**: Pure-Java SMB2/SMB3 client (`com.hierynomus:smbj`). See [`licenses/LICENSE_SMBJ.txt`](licenses/LICENSE_SMBJ.txt).
@@ -299,12 +301,12 @@ Heavy neural weights stay out of the APK (`0 B` overhead until installed) and do
 - **JSch (`mwiede/jsch`, BSD-3-Clause License)**: SSH2/SFTP client (`com.github.mwiede:jsch`). See [`licenses/LICENSE_JSCH.txt`](licenses/LICENSE_JSCH.txt).
 - **librqbit (`ikatson/rqbit`, Apache License 2.0)**: Built-in sequential BitTorrent streaming engine in Rust (GitHub Edition only). See [`licenses/LICENSE_LIBRQBIT.txt`](licenses/LICENSE_LIBRQBIT.txt).
 - **rust-glass (MIT OR Apache-2.0)**: Reference optical glass shader model adapted for Android 13+. See [`licenses/LICENSE_RUST_GLASS.txt`](licenses/LICENSE_RUST_GLASS.txt).
-- **Silero VAD v5 (MIT License)**: Optional on-demand speech activity detection model for subtitle auto-sync. See [`licenses/LICENSE_SILERO_VAD.txt`](licenses/LICENSE_SILERO_VAD.txt).
+- **Silero VAD v6.3 (MIT License)**: Optional on-demand speech activity detection model for subtitle auto-sync. See [`licenses/LICENSE_SILERO_VAD.txt`](licenses/LICENSE_SILERO_VAD.txt).
 - **KittenTTS v0.8 Nano (Apache License 2.0)**: Optional compact 8-voice English neural subtitle voiceover pack. See [`licenses/LICENSE_KITTENTTS.txt`](licenses/LICENSE_KITTENTTS.txt).
-- **OPUS-MT EN↔RU (Apache-2.0 / CC-BY-4.0)**: Optional on-demand local subtitle translation packs. See [`licenses/LICENSE_OPUS_MT.txt`](licenses/LICENSE_OPUS_MT.txt).
+- **OPUS-MT EN↔RU &amp; JA→EN (Apache-2.0 / CC-BY-4.0)**: Optional on-demand local subtitle translation packs. See [`licenses/LICENSE_OPUS_MT.txt`](licenses/LICENSE_OPUS_MT.txt).
 - **MobileNetV4-Conv-Small (Apache License 2.0)**: Optional visual feature model for Smart Skip fallback and thumbnail selection. See [`licenses/LICENSE_MOBILENETV4.txt`](licenses/LICENSE_MOBILENETV4.txt).
-- **Kokoro-82M v1.0 INT8 (Apache License 2.0)**: Optional studio-grade 5-voice English neural subtitle voiceover pack. See [`licenses/LICENSE_KOKORO.txt`](licenses/LICENSE_KOKORO.txt).
-- **Utrobin VITS RU (Apache License 2.0)**: Optional Russian neural subtitle voiceover pack. See [`licenses/LICENSE_UTROBIN_VITS.txt`](licenses/LICENSE_UTROBIN_VITS.txt).
+- **Kokoro-82M v1.0 INT8 &amp; Misaki (Apache License 2.0)**: Optional studio-grade 5-voice English neural subtitle voiceover pack and compact [hexgrad/misaki](https://github.com/hexgrad/misaki) English IPA lexicon. See [`licenses/LICENSE_KOKORO.txt`](licenses/LICENSE_KOKORO.txt).
+- **Utrobin VITS RU High (Apache License 2.0)**: Optional Russian neural subtitle voiceover High pack. See [`licenses/LICENSE_UTROBIN_VITS.txt`](licenses/LICENSE_UTROBIN_VITS.txt).
 - **NovaSR (Apache License 2.0)**: Optional lightweight neural high-frequency audio restoration model. See [`licenses/LICENSE_NOVASR.txt`](licenses/LICENSE_NOVASR.txt).
 
 </details>

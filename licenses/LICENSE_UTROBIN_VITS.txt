@@ -1,5 +1,6 @@
-Utrobin VITS Russian TTS (ONNX)
-Upstream: https://huggingface.co/utrobinmv/tts_ru_free_hf_vits_low_multispeaker
+Utrobin VITS Russian TTS High (ONNX)
+Upstream: https://huggingface.co/utrobinmv/tts_ru_free_hf_vits_high_multispeaker
+Legacy Upstream: https://huggingface.co/utrobinmv/tts_ru_free_hf_vits_low_multispeaker
 Copyright (c) Nikolay Utrobin (utrobinmv)
 
 Licensed under the Apache License, Version 2.0 (the "License");

@@ -98,9 +98,9 @@
       <h4>Апскейл и постобработка</h4>
       <ul>
         <li>Нативный zero-copy конвейер <strong>Vulkan 1.1 SPIR-V</strong> и <strong>GLES 3.1 FP16</strong></li>
-        <li>Встроенная нейросеть <strong>ArtCNN C4F16</strong> (24 КБ, 2×), <strong>Anime4K v4</strong>, <strong>AMD FSR 1.0</strong> и <strong>Qualcomm SGSR v1</strong></li>
+        <li>Встроенная нейросеть <strong>ArtCNN C4F16 / DN / DS</strong> (2× стандарт, шумоподавление и резкость), <strong>Anime4K v4</strong>, <strong>AMD FSR 1.0</strong> и <strong>Qualcomm SGSR v1</strong></li>
         <li><strong>16-битный дебандинг</strong>, резкость CAS, зерно плёнки, подавление ореолов, автокадрирование и детектор стиля</li>
-        <li>Интерактивная шторка <strong>«До / После»</strong> в реальном времени</li>
+        <li>Шторка <strong>«До / После»</strong>, точный шаг <strong><code>−1к / +1к</code></strong>, ручной выбор пропорций и зеркальное отражение видео</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -118,18 +118,18 @@
       <h4>Цвет, HDR10 / Dolby Vision и 3D</h4>
       <ul>
         <li>Аппаратный 10-битный <strong>HDR10</strong>, <strong>HDR10+</strong>, <strong>HLG</strong> и <strong>Dolby Vision</strong> (включая Profile 7/8 <code>BT.2390</code>)</li>
-        <li>7 откалиброванных профилей цвета (включая <code>День</code>) и 5 точных ползунков</li>
-        <li>Режимы просмотра <strong>3D SBS / TAB / Full-SBS</strong></li>
+        <li>Опциональное <strong>динамическое определение пика HDR на GPU</strong> (<code>BT.2390</code> + мягкое сжатие охвата)</li>
+        <li>7 откалиброванных профилей цвета (включая <code>День</code>), 5 ползунков и режимы <strong>3D SBS / TAB / Full-SBS</strong></li>
         <li>Асинхронная фоновая подсветка <strong>Ambient Glow</strong> <code>64×36</code></li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h4>Интерфейс, оптика и Центр ИИ</h4>
       <ul>
-        <li>Единооконное <strong>Жидкое стекло без задержек</strong> (AGSL), <strong>Минеральное матовое</strong> и непрозрачный <strong>Плоский</strong></li>
-        <li>Библиотека и Центр ИИ со скосами и строгий плеер <strong>Precision Studio</strong> (<code>8/6 dp</code>)</li>
-        <li>Прокручиваемое меню плеера на 8 вкладок (открывается на «Видео») и единые «Жесты и ориентация»</li>
-        <li>Независимый режим <strong>«Панели HUD без фона»</strong> и раздел <strong>«Нейросети и модели»</strong></li>
+        <li>Единооконное <strong>Жидкое стекло</strong> (AGSL), <strong>Минеральное матовое</strong> и непрозрачный <strong>Плоский</strong> для карточек и микро-бейджей</li>
+        <li>Глобальная кнопка <strong>«Продолжить»</strong> в «Папках», Библиотека со скосами и плеер <strong>Precision Studio</strong> (<code>8/6 dp</code>)</li>
+        <li>Меню плеера на 8 вкладок (открывается на «Видео»), <strong>«Панели HUD без фона»</strong> и раздел <strong>«Нейросети и модели»</strong></li>
+        <li>Ускоренный холодный запуск за счёт <strong>Baseline Profiles</strong> и сжатых ресурсов (<code>isShrinkResources</code>)</li>
       </ul>
     </td>
   </tr>
@@ -137,19 +137,19 @@
     <td width="50%" valign="top">
       <h4>Студийный Звук+ и Эквалайзер</h4>
       <ul>
-        <li>32-битный <code>PCM_FLOAT</code>, <strong>10-полосный ISO EQ</strong>, вертикальный <strong>Преамп</strong> и сброс в <code>0 дБ</code> по двойному тапу</li>
-        <li>Сохранение своих пресетов и автоподстановка под устройство вывода (Динамик, BT, USB, Наушники)</li>
-        <li>Бинауральный <strong>MIT KEMAR HRTF</strong> 5.1/7.1, расширение стерео и <strong>XTC</strong> для динамиков</li>
-        <li>Реставрация ВЧ <strong>NovaSR</strong>, <strong>LUFS</strong>, плавный <strong>WSOLA</strong> 2×, <strong>FFmpeg</strong> TrueHD/DTS-HD MA и буст до 300%</li>
+        <li>32-битный <code>PCM_FLOAT</code>, <strong>10-полосный ISO EQ</strong>, вертикальный <strong>Преамп</strong>, сброс <code>0 дБ</code> по двойному тапу и привязка к устройствам вывода</li>
+        <li>Выравнивание громкости <strong>ReplayGain / R128</strong> (Трек / Альбом + лимитер) и <strong>ITU-R LUFS</strong></li>
+        <li>Бинауральный <strong>MIT KEMAR HRTF</strong> 5.1/7.1, <strong>BS2B</strong> для наушников, расширение стерео и <strong>XTC</strong> для динамиков</li>
+        <li>Фазовый вокодер <strong>Signalsmith Stretch</strong> и <strong>WSOLA</strong>, реставрация ВЧ <strong>NovaSR</strong>, <strong>FFmpeg</strong> TrueHD/DTS-HD MA и буст до 300%</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h4>Субтитры, перевод и ИИ-озвучка</h4>
       <ul>
-        <li>Нативный <strong>libass 0.17.5</strong> (ASS/SSA + шрифты MKV), PGS/VobSub/DVB и двойные субтитры</li>
-        <li>Перевод по нажатию на слово с экспортом в <strong>Anki</strong> и офлайн-переводом <strong>OPUS-MT EN↔RU</strong></li>
-        <li>Авто-синхронизация субтитров по речи <strong>Silero VAD v5</strong></li>
-        <li>Нейро-озвучка с подбором голоса (<strong>Utrobin VITS RU</strong>, <strong>Kokoro-82M</strong>, <strong>KittenTTS</strong>, системный TTS)</li>
+        <li>Нативный <strong>libass 0.17.5</strong> (AArch64 NEON ASM + <strong>SheenBidi v3.1.0</strong> + шрифты MKV), PGS/VobSub/DVB и двойные субтитры</li>
+        <li>Интерактивный <strong>транскрипт субтитров</strong> с переходом по нажатию и <strong>«Стиль реплик ASS»</strong></li>
+        <li>Перевод по слову с экспортом в <strong>Anki</strong>, офлайн-перевод <strong>OPUS-MT EN↔RU и JA→EN</strong> и авто-синхронизация <strong>Silero VAD v6.3</strong></li>
+        <li>Нейро-озвучка с подбором голоса (<strong>Utrobin VITS RU High</strong>, <strong>Kokoro-82M</strong> + <strong>Misaki</strong>, <strong>KittenTTS</strong>, системный TTS)</li>
       </ul>
     </td>
   </tr>
@@ -191,8 +191,8 @@
 
 | Файл (`app.negai.player`) | Точный размер | Контрольная сумма SHA-256 |
 | :--- | :--- | :--- |
-| [**`negai-arm64-v8a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.1.1/negai-arm64-v8a.apk)<br /><sub><code>arm64-v8a</code> · рекомендуется</sub> | `22 182 101 Б`<br /><sub><code>21.2 MiB</code> / <code>22.2 МБ</code></sub> | <sub><code>0504b310028ab6d347658b23d8f8234767d44e2882fcdf72e677322f7f1aabed</code></sub><br /><sub>Проверка: <a href="https://github.com/Poison5820/Negai/releases/download/v6.1.1/negai-arm64-v8a.apk.sha256"><code>.sha256</code></a></sub> |
-| [**`negai-armeabi-v7a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.1.1/negai-armeabi-v7a.apk)<br /><sub><code>armeabi-v7a</code> · 32-битный ARM</sub> | `20 619 939 Б`<br /><sub><code>19.7 MiB</code> / <code>20.6 МБ</code></sub> | <sub><code>51c3c191575d686532fd685509f54ab3f64b8dd31131cbbe19516dcfd7100148</code></sub><br /><sub>Проверка: <a href="https://github.com/Poison5820/Negai/releases/download/v6.1.1/negai-armeabi-v7a.apk.sha256"><code>.sha256</code></a></sub> |
+| [**`negai-arm64-v8a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.2.0/negai-arm64-v8a.apk)<br /><sub><code>arm64-v8a</code> · рекомендуется</sub> | `25 826 323 Б`<br /><sub><code>24.6 MiB</code> / <code>25.8 МБ</code></sub> | <sub><code>451839629bc6500aa75c14d126b19cf656d302e0dfa427bf1c758a07634f143d</code></sub><br /><sub>Проверка: <a href="https://github.com/Poison5820/Negai/releases/download/v6.2.0/negai-arm64-v8a.apk.sha256"><code>.sha256</code></a></sub> |
+| [**`negai-armeabi-v7a.apk`**](https://github.com/Poison5820/Negai/releases/download/v6.2.0/negai-armeabi-v7a.apk)<br /><sub><code>armeabi-v7a</code> · 32-битный ARM</sub> | `23 598 723 Б`<br /><sub><code>22.5 MiB</code> / <code>23.6 МБ</code></sub> | <sub><code>f7b8e19c16b28bed5c7c7c0553b496b77058ffe3c70b100ec05853cdcc0e51fd</code></sub><br /><sub>Проверка: <a href="https://github.com/Poison5820/Negai/releases/download/v6.2.0/negai-armeabi-v7a.apk.sha256"><code>.sha256</code></a></sub> |
 
 </details>
 
@@ -234,7 +234,7 @@
 
 - **Кодеки и контейнеры**: аппаратный приоритет для `H.264`, `HEVC Main10`, `VP9`, `AV1` (`Авто / HW+ / SW`), защита `Hi10P`, собственный 192-байтный демультиплексор **Blu-ray BDAV (`.m2ts` / `.ts`)** с PGS-субтитрами, `.mkv`, `.mp4`, `.mov`, `.webm`, `.avi`, HLS `.m3u8`, DASH `.mpd` и **3D SBS / TAB / Full-SBS**.
 - **HDR и цвет**: нативные `HDR10`, `HDR10+` (`KEY_HDR10_PLUS_INFO`), `HLG` (`arib-std-b67`) и `Dolby Vision` (Profile 5 / Profile 7 и 8 `BT.2390` / Profile 10 AV1) в режиме `COLOR_MODE_HDR` без принудительного задирания системной яркости.
-- **Аудио и многоканал**: 32-битный тракт с `FFmpeg` (`DTS`, `DTS-HD Master Audio 7.1`, `Dolby TrueHD + Atmos`, `EAC3`, `FLAC`, `Opus`, `Vorbis`), автоподключение внешних дорожек (`.mka`, `.flac`, `.aac`, `.ac3`, `.dts`) на 120+ языках и плавный `WSOLA` для ускорения.
+- **Аудио и многоканал**: 32-битный тракт с `FFmpeg` (`DTS`, `DTS-HD Master Audio 7.1`, `Dolby TrueHD + Atmos`, `EAC3`, `FLAC`, `Opus`, `Vorbis`), автоподключение внешних дорожек (`.mka`, `.flac`, `.aac`, `.ac3`, `.dts`) на 120+ языках, **ReplayGain / R128**, **BS2B** для наушников и ускорение через **Signalsmith Stretch** / **WSOLA**.
 - **10-полосный эквалайзер ISO в стиле Poweramp (`31 Гц – 16 кГц`)**: 9 акустически откалиброванных пресетов (`Ровный`, `Динамики`, `Диалоги`, `Кино`, `Аниме`, `Глубокий бас`, `Мягкий`, `Чёткость`, `Пользовательский`), отдельный вертикальный **Преамп** (`-12..+12 дБ`), сброс любой полосы в `0.0 дБ` по двойному нажатию, сохранение своих пресетов, автопривязка к устройствам вывода (Динамик, Проводные, Bluetooth, USB DAC), Авто-запас громкости и мгновенный A/B-обход.
 
 </details>
@@ -242,19 +242,20 @@
 <details>
 <summary><strong>Каталог докачиваемых ИИ-моделей (проверка SHA-256 · Negai-Models)</strong></summary>
 
-Тяжёлые веса не раздувают APK (`0 Б` до установки) и загружаются по желанию с проверкой SHA-256 и резервным зеркалом. Встроенной остаётся только сверхкомпактная нейросеть `ArtCNN C4F16` (24 КБ).
+Тяжёлые веса не раздувают APK (`0 Б` до установки) и загружаются по желанию с проверкой SHA-256 и резервным зеркалом. Встроенными остаются только сверхкомпактные веса `ArtCNN C4F16 / DN / DS` (`3 × 24 КБ`).
 
 | Пакет модели | Категория | Размер | Поставка | Лицензия |
 | :--- | :--- | :--- | :--- | :--- |
-| **ArtCNN C4F16** (`artcnn_c4f16_fp16.bin`) | Апскейл видео | `24 КБ` | Встроен | MIT |
+| **ArtCNN C4F16 / DN / DS** (`artcnn_c4f16{,_dn,_ds}_fp16.bin`) | Апскейл видео (Стандарт / Шумодав / Резкость) | `3 × 24 КБ` | Встроен | MIT |
 | **RIFE v4.25-lite** (`negai_rife_v425_lite_fp16.bin`) | Плавность (MEMC) · по умолчанию | `10.73 МБ` | По запросу / импорт `.bin` | MIT |
 | **RIFE v4.26** (`negai_rife_v426_fp16.bin`) | Плавность (MEMC) · макс. чистота | `10.81 МБ` | По запросу / импорт `.bin` | MIT |
 | **NovaSR** (`novasr.onnx`) | Реставрация ВЧ звука | `0.22 МБ` | По запросу | Apache-2.0 |
-| **Silero VAD v5** (`silero_vad_16k_op15.onnx`) | Авто-синхронизация речи | `1.19 МБ` | По запросу | MIT |
+| **Silero VAD v6.3** (`silero_vad_16k_op15.onnx`) | Авто-синхронизация речи | `1.19 МБ` | По запросу | MIT |
 | **MobileNetV4-Conv-Small** (`mobilenetv4_conv_small_int8`) | Визуальный Smart Skip и превью | `3.75 МБ` | По запросу | Apache-2.0 |
-| **OPUS-MT EN→RU INT8** (`opus_mt_en_ru_int8`) | Офлайн-перевод | `108.67 МБ` | По запросу | Apache-2.0 / CC-BY-4.0 |
-| **OPUS-MT RU→EN INT8** (`opus_mt_ru_en_int8`) | Офлайн-перевод | `108.93 МБ` | По запросу | Apache-2.0 / CC-BY-4.0 |
-| **Utrobin VITS RU** (`utrobin_ru_vits_low.onnx`) | Русская нейро-озвучка | `48.49 МБ` | По запросу | Apache-2.0 |
+| **OPUS-MT EN→RU INT8** (`opus_mt_en_ru_int8`) | Офлайн-перевод | `108.67 МБ` | По запросу | Apache-2.0 |
+| **OPUS-MT RU→EN INT8** (`opus_mt_ru_en_int8`) | Офлайн-перевод | `108.93 МБ` | По запросу | CC-BY-4.0 |
+| **OPUS-MT JA→EN INT8** (`opus_mt_ja_en_int8`) | Офлайн-перевод | `135.1 МБ` | По запросу | Apache-2.0 |
+| **Utrobin VITS RU High** (`utrobin_ru_vits_high.onnx`) | Русская нейро-озвучка | `120.9 МБ` | По запросу | Apache-2.0 |
 | **KittenTTS v0.8 Nano** (`kitten_tts_v08_nano_en`) | Английская озвучка (8 голосов) | `57.26 МБ` | По запросу | Apache-2.0 |
 | **Kokoro-82M v1.0 INT8** (`kokoro_v1_int8_en`) | Студийная английская озвучка (5 голосов) | `90.57 МБ` | По запросу | Apache-2.0 |
 
@@ -279,7 +280,8 @@
 
 - **Negai Player (Phosphene Software)**: Проприетарное программное обеспечение с закрытым исходным кодом. Copyright © 2026 Phosphene Software / Negai Player. Все права защищены. Публичный репозиторий используется для публикации официальных сборок, приёма обращений и уведомлений об открытых лицензиях. См. [`LICENSE`](LICENSE), [`PRIVACY.md`](PRIVACY.md) и [Политику конфиденциальности (веб)](https://phosphene-software.github.io/negai/privacy/).
 - **Anime4K (MIT License)**: Шейдеры реконструкции линий аниме на базе [bloc97/Anime4K](https://github.com/bloc97/Anime4K) (Copyright © 2019–2021 bloc97). См. [`licenses/LICENSE_ANIME4K.txt`](licenses/LICENSE_ANIME4K.txt).
-- **ArtCNN C4F16 (MIT License)**: Компактная нейросеть 2× масштабирования аниме из [Artoriuz/ArtCNN](https://github.com/Artoriuz/ArtCNN) (Copyright © 2024 Joao Chrisostomo, Kacper Michajłow). См. [`licenses/LICENSE_ARTCNN.txt`](licenses/LICENSE_ARTCNN.txt).
+- **ArtCNN C4F16 / DN / DS (MIT License)**: Компактные нейросети 2× масштабирования, шумоподавления и резкости аниме из [Artoriuz/ArtCNN](https://github.com/Artoriuz/ArtCNN) (Copyright © 2024 Joao Chrisostomo, Kacper Michajłow). См. [`licenses/LICENSE_ARTCNN.txt`](licenses/LICENSE_ARTCNN.txt).
+- **Signalsmith Stretch 1.4.0 и Signalsmith Linear 0.6.6 (MIT License)**: Заголовочные C++11-библиотеки фазового вокодера и БПФ/STFT из [Signalsmith-Audio/signalsmith-stretch](https://github.com/Signalsmith-Audio/signalsmith-stretch) и [Signalsmith-Audio/linear](https://github.com/Signalsmith-Audio/linear) (Copyright © 2022–2025 Geraint Luff / Signalsmith Audio Ltd.). См. [`licenses/LICENSE_SIGNALSMITH_STRETCH.txt`](licenses/LICENSE_SIGNALSMITH_STRETCH.txt).
 - **AMD FidelityFX Optical Flow и Super Resolution 1.0 (MIT License)**: Статистика сцен и эллиптический пространственный апскейлер (`EASU + RCAS`) на базе [AMD FidelityFX SDK](https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK) (Copyright © 2021–2026 Advanced Micro Devices, Inc.). См. [`licenses/LICENSE_AMD_FIDELITYFX.txt`](licenses/LICENSE_AMD_FIDELITYFX.txt).
 - **OpenCV DIS Optical Flow (Apache License 2.0)**: Пирамидальный оптический поток Dense Inverse Search (`dis_flow.cpp`, Kroeger et al., ECCV 2016) из [opencv/opencv](https://github.com/opencv/opencv) (Copyright © 2000–2024 Intel Corporation, OpenCV Foundation, ETH Zurich). См. [`licenses/LICENSE_OPENCV_DIS.txt`](licenses/LICENSE_OPENCV_DIS.txt).
 - **Qualcomm Snapdragon Game Super Resolution v1 (BSD-3-Clause License)**: Однопроходный мобильный направленный апскейлер на базе [SnapdragonStudios/snapdragon-gsr](https://github.com/SnapdragonStudios/snapdragon-gsr) (Copyright © 2023 Qualcomm Innovation Center, Inc.). См. [`licenses/LICENSE_QUALCOMM_SGSR.txt`](licenses/LICENSE_QUALCOMM_SGSR.txt).
@@ -287,10 +289,10 @@
 - **MIT KEMAR HRTF (MIT License)**: Бинауральные импульсные характеристики на базе [MIT Media Lab KEMAR HRTF](https://sound.media.mit.edu/resources/KEMAR.html) (Bill Gardner &amp; Keith Martin). См. [`licenses/LICENSE_MIT_KEMAR_HRTF.txt`](licenses/LICENSE_MIT_KEMAR_HRTF.txt).
 - **FFmpeg (GNU LGPL v2.1+)**: Многоканальное программное декодирование звука через расширение AndroidX Media3 без GPL-модулей. См. [`licenses/LICENSE_FFMPEG.txt`](licenses/LICENSE_FFMPEG.txt).
 - **libass (ISC License)**: Нативный рендерер разметки и тайпсеттинга субтитров ASS/SSA (`libass 0.17.5`). См. [`licenses/LICENSE_LIBASS.txt`](licenses/LICENSE_LIBASS.txt).
-- **Microsoft ONNX Runtime (MIT License)**: Единый 16 КБ-выровненный движок нейросетевого инференса (`onnxruntime-android 1.23.2`). См. [`licenses/LICENSE_ONNX_RUNTIME.txt`](licenses/LICENSE_ONNX_RUNTIME.txt).
+- **Microsoft ONNX Runtime (MIT License)**: Единый 16 КБ-выровненный движок нейросетевого инференса (`onnxruntime-android 1.32.0`). См. [`licenses/LICENSE_ONNX_RUNTIME.txt`](licenses/LICENSE_ONNX_RUNTIME.txt).
 - **FreeType (FreeType License / FTL)**: Движок растеризации глифов (`freetype 2.14.3`). Portions of this software are copyright © 2026 The FreeType Project (www.freetype.org). All rights reserved. См. [`licenses/LICENSE_FREETYPE.txt`](licenses/LICENSE_FREETYPE.txt).
 - **HarfBuzz (MIT License)**: Движок сложного шейпинга OpenType (`harfbuzz 15.2.0`). См. [`licenses/LICENSE_HARFBUZZ.txt`](licenses/LICENSE_HARFBUZZ.txt).
-- **SheenBidi (Apache License 2.0) и Unicode BidiBrackets**: Реализация Unicode Bidirectional Algorithm (`SheenBidi v2.9.0`) с таблицей скобок из Unicode `BidiBrackets.txt` (Unicode License v3). См. [`licenses/LICENSE_SHEENBIDI.txt`](licenses/LICENSE_SHEENBIDI.txt).
+- **SheenBidi (Apache License 2.0) и Unicode BidiBrackets**: Реализация Unicode Bidirectional Algorithm (`SheenBidi v3.1.0`) с таблицей скобок из Unicode `BidiBrackets.txt` (Unicode License v3). См. [`licenses/LICENSE_SHEENBIDI.txt`](licenses/LICENSE_SHEENBIDI.txt).
 - **AndroidX Media3 (Apache License 2.0)**: Мультимедийный стек воспроизведения от Google LLC.
 - **AndroidLiquidGlass (Backdrop и Capsule, Apache License 2.0)**: Физическое преломление стеклянных поверхностей и непрерывная геометрия капсул от [Kyant0/AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass).
 - **Hierynomus SMBJ (Apache License 2.0)**: Клиент сетевых папок SMB2/SMB3 (`com.hierynomus:smbj`). См. [`licenses/LICENSE_SMBJ.txt`](licenses/LICENSE_SMBJ.txt).
@@ -299,12 +301,12 @@
 - **JSch (`mwiede/jsch`, BSD-3-Clause License)**: Клиент SSH2/SFTP (`com.github.mwiede:jsch`). См. [`licenses/LICENSE_JSCH.txt`](licenses/LICENSE_JSCH.txt).
 - **librqbit (`ikatson/rqbit`, Apache License 2.0)**: Встроенный последовательный BitTorrent-движок на Rust (только в сборке GitHub). См. [`licenses/LICENSE_LIBRQBIT.txt`](licenses/LICENSE_LIBRQBIT.txt).
 - **rust-glass (MIT OR Apache-2.0)**: Референс оптической шейдерной модели жидкого стекла для Android 13+. См. [`licenses/LICENSE_RUST_GLASS.txt`](licenses/LICENSE_RUST_GLASS.txt).
-- **Silero VAD v5 (MIT License)**: Опциональная модель определения речи для авто-синхронизации субтитров. См. [`licenses/LICENSE_SILERO_VAD.txt`](licenses/LICENSE_SILERO_VAD.txt).
+- **Silero VAD v6.3 (MIT License)**: Опциональная модель определения речи для авто-синхронизации субтитров. См. [`licenses/LICENSE_SILERO_VAD.txt`](licenses/LICENSE_SILERO_VAD.txt).
 - **KittenTTS v0.8 Nano (Apache License 2.0)**: Опциональная компактная англоязычная нейро-озвучка на 8 голосов. См. [`licenses/LICENSE_KITTENTTS.txt`](licenses/LICENSE_KITTENTTS.txt).
-- **OPUS-MT EN↔RU (Apache-2.0 / CC-BY-4.0)**: Опциональные локальные пакеты офлайн-перевода субтитров. См. [`licenses/LICENSE_OPUS_MT.txt`](licenses/LICENSE_OPUS_MT.txt).
+- **OPUS-MT EN↔RU и JA→EN (Apache-2.0 / CC-BY-4.0)**: Опциональные локальные пакеты офлайн-перевода субтитров. См. [`licenses/LICENSE_OPUS_MT.txt`](licenses/LICENSE_OPUS_MT.txt).
 - **MobileNetV4-Conv-Small (Apache License 2.0)**: Опциональная модель визуальных признаков для Smart Skip и оценки превью. См. [`licenses/LICENSE_MOBILENETV4.txt`](licenses/LICENSE_MOBILENETV4.txt).
-- **Kokoro-82M v1.0 INT8 (Apache License 2.0)**: Опциональная студийная англоязычная нейро-озвучка на 5 голосов. См. [`licenses/LICENSE_KOKORO.txt`](licenses/LICENSE_KOKORO.txt).
-- **Utrobin VITS RU (Apache License 2.0)**: Опциональная русская нейро-озвучка субтитров. См. [`licenses/LICENSE_UTROBIN_VITS.txt`](licenses/LICENSE_UTROBIN_VITS.txt).
+- **Kokoro-82M v1.0 INT8 и Misaki (Apache License 2.0)**: Опциональная студийная англоязычная нейро-озвучка на 5 голосов и компактный словарь английских фонем [hexgrad/misaki](https://github.com/hexgrad/misaki). См. [`licenses/LICENSE_KOKORO.txt`](licenses/LICENSE_KOKORO.txt).
+- **Utrobin VITS RU High (Apache License 2.0)**: Опциональная русская нейро-озвучка субтитров (версия High). См. [`licenses/LICENSE_UTROBIN_VITS.txt`](licenses/LICENSE_UTROBIN_VITS.txt).
 - **NovaSR (Apache License 2.0)**: Опциональная лёгкая нейросеть реставрации высоких частот звука. См. [`licenses/LICENSE_NOVASR.txt`](licenses/LICENSE_NOVASR.txt).
 
 </details>

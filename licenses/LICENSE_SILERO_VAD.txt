@@ -1,5 +1,5 @@
-Silero VAD v5 (Voice Activity Detection ONNX Model)
-Copyright (c) 2020–2025 Silero Team
+Silero VAD v6.3 (Voice Activity Detection ONNX Model)
+Copyright (c) 2020–2026 Silero Team
 Repository: https://github.com/snakers4/silero-vad
 License: MIT License
 

@@ -1,7 +1,8 @@
-Kokoro-82M (v1.0 ONNX INT8)
+Kokoro-82M (v1.0 ONNX INT8) & Misaki English G2P Lexicon
 Upstream: https://huggingface.co/hexgrad/Kokoro-82M
+Misaki G2P Lexicon: https://github.com/hexgrad/misaki
 ONNX Export: https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX
-Copyright (c) 2024-2025 hexgrad and contributors
+Copyright (c) 2024-2026 hexgrad and contributors
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
@@ -17,3 +18,6 @@ limitations under the License.
 
 Note: Kokoro-82M weights are NOT bundled in the Negai APK. They are downloaded
 strictly on demand by the user via the AI Models hub with SHA-256 verification.
+Negai includes a compact (~877-word) English IPA lookup table derived from
+hexgrad/misaki (us_gold.json, Apache-2.0) normalized to standard IPA for
+Kokoro-82M v1.0 and KittenTTS v0.8 ONNX synthesis.

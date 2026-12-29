@@ -1,4 +1,4 @@
-ArtCNN (C4F16) Upstream Attribution
+ArtCNN (C4F16 / DN / DS) Upstream Attribution
 https://github.com/Artoriuz/ArtCNN
 Copyright (c) 2024 Joao Chrisostomo, Kacper Michajłow
 
