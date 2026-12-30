@@ -226,7 +226,7 @@ Exact file sizes and per-release checksums are always published in the [**Latest
 └────────────────────────────────────────┘  └────────────────────────────────┘
 ```
 
-- **Zero-Copy Vulkan 1.1 (`NDK 27 / C++20 / SPIR-V`)**: Hardware-decoded SDR, HDR10/HDR10+/HLG, and 3D frames enter Vulkan via `AImageReader` / `AHardwareBuffer` (`VkSamplerYcbcrConversion`). Glass themes render into a unified single-window `TextureView` for true `0-frame` refraction sync at full resolution, while Flat, native 10-bit PQ/HLG HDR, and Dolby Vision route directly to `SurfaceView` with `VK_GOOGLE_display_timing`.
+- **Zero-Copy Vulkan 1.1 (`NDK 30 / C++20 / SPIR-V`)**: Hardware-decoded SDR, HDR10/HDR10+/HLG, and 3D frames enter Vulkan via `AImageReader` / `AHardwareBuffer` (`VkSamplerYcbcrConversion`). Glass themes render into a unified single-window `TextureView` for true `0-frame` refraction sync at full resolution, while Flat, native 10-bit PQ/HLG HDR, and Dolby Vision route directly to `SurfaceView` with `VK_GOOGLE_display_timing`.
 - **Built-In Diagnostics**: Live `Stream Info` overlay (active render surface & compute backend, decoded vs presented FPS, real display Hz & VRR multiplier, shader resolution, GPU pass `ms`, active Audio DSP modules, live download speed & buffer) plus a **15-Stage Hardware Video & UI Benchmark** with JSON/Markdown export.
 
 </details>

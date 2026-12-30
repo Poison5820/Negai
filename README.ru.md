@@ -226,7 +226,7 @@
 └────────────────────────────────────────┘  └────────────────────────────────┘
 ```
 
-- **Нативный Zero-Copy Vulkan 1.1 (`NDK 27 / C++20 / SPIR-V`)**: кадры SDR, HDR10/HDR10+/HLG и 3D поступают в Vulkan напрямую через `AImageReader` / `AHardwareBuffer` (`VkSamplerYcbcrConversion`). Стеклянные темы работают в едином окне `TextureView` с истинной нулевой задержкой преломления в полном разрешении, а Плоская тема, нативный 10-битный PQ/HLG HDR и Dolby Vision выводятся напрямую на `SurfaceView` с синхронизацией `VK_GOOGLE_display_timing`.
+- **Нативный Zero-Copy Vulkan 1.1 (`NDK 30 / C++20 / SPIR-V`)**: кадры SDR, HDR10/HDR10+/HLG и 3D поступают в Vulkan напрямую через `AImageReader` / `AHardwareBuffer` (`VkSamplerYcbcrConversion`). Стеклянные темы работают в едином окне `TextureView` с истинной нулевой задержкой преломления в полном разрешении, а Плоская тема, нативный 10-битный PQ/HLG HDR и Dolby Vision выводятся напрямую на `SurfaceView` с синхронизацией `VK_GOOGLE_display_timing`.
 - **Диагностика**: живой монитор `Инфо потока` (тип поверхности и compute-бэкенд, декодируемый и выходной FPS, герцовка и VRR, разрешение шейдеров, время GPU в `мс`, активные модули Audio DSP, скорость сети и буфер) и **15-этапный аппаратный бенчмарк видео и UI** с экспортом в JSON/Markdown.
 
 </details>
