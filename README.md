@@ -184,6 +184,7 @@ Disabled features stay completely bypassed across CPU, GPU, and audio pipelines 
 
 - **Permanent APK Signing Certificate (`SHA-256`)**: `25014c9151ce77586bb5fab69da3f13a0a13dfe65044fd138f93ec63a0128c16`
 - **Direct Latest Downloads**: [`negai-arm64-v8a.apk` (Recommended · 64-bit)](https://github.com/Poison5820/Negai/releases/latest/download/negai-arm64-v8a.apk) &nbsp;·&nbsp; [`negai-armeabi-v7a.apk` (Legacy 32-bit)](https://github.com/Poison5820/Negai/releases/latest/download/negai-armeabi-v7a.apk) &nbsp;·&nbsp; [All Releases](https://github.com/Poison5820/Negai/releases)
+- **Google Play Store (`com.negai.player`)**: Not yet publicly available (currently in closed testing). Use GitHub Releases or Obtainium for the latest signed builds.
 - **System Requirements**: Android 8.0+ (`API 26+`); Android 10+ (`API 29+`) for native Vulkan 1.1 zero-copy playback; Android 13+ (`API 33+`) for AGSL Liquid Glass refraction. All native `.so` libraries are **16 KB page-size aligned**.
 
 <details>
@@ -264,11 +265,13 @@ Heavy neural weights stay out of the APK (`0 B` overhead until installed) and do
 </details>
 
 <details>
-<summary><strong>Editions Comparison — GitHub Community vs Google Play Store</strong></summary>
+<summary><strong>Editions Comparison — GitHub Community vs Google Play Store (not yet publicly available)</strong></summary>
 
-| Feature | Community Edition (`app.negai.player`) | Store Edition (`com.negai.player`) |
+> **Note:** The Google Play Store edition (`com.negai.player`) is currently in closed testing and is not yet publicly available. Use the GitHub Community Edition (`app.negai.player`) from GitHub Releases or Obtainium in the meantime.
+
+| Feature | Community Edition (`app.negai.player`) | Store Edition (`com.negai.player`, unavailable yet) |
 | :--- | :--- | :--- |
-| **Distribution** | GitHub Releases &amp; Obtainium | Google Play Store |
+| **Distribution** | GitHub Releases &amp; Obtainium | Google Play Store *(not yet publicly available — closed testing)* |
 | **Core 4K HDR / Vulkan 1.1 / GLES 3.1 / `HRTF` Player** | Included | Included |
 | **120+ World Languages &amp; External Track Pairing** | Included | Included |
 | **Negai Premium (`HQ/Ultra` Upscale, `60/Max Hz` MEMC, `BWE` Audio, Glass Themes, Dual Palettes &amp; Folder Profiles)** | Unlocked out of the box | Optional one-time **Negai Premium** unlock via Google Play Billing |

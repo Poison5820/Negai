@@ -184,6 +184,7 @@
 
 - **Постоянный сертификат подписи APK (`SHA-256`)**: `25014c9151ce77586bb5fab69da3f13a0a13dfe65044fd138f93ec63a0128c16`
 - **Постоянные ссылки на последний релиз**: [`negai-arm64-v8a.apk` (Рекомендуется · 64-бит)](https://github.com/Poison5820/Negai/releases/latest/download/negai-arm64-v8a.apk) &nbsp;·&nbsp; [`negai-armeabi-v7a.apk` (32-битный ARM)](https://github.com/Poison5820/Negai/releases/latest/download/negai-armeabi-v7a.apk) &nbsp;·&nbsp; [Все релизы на GitHub](https://github.com/Poison5820/Negai/releases)
+- **Google Play Store (`com.negai.player`)**: версия для маркета пока недоступна публично (проходит закрытое тестирование). Актуальные подписанные сборки доступны в GitHub Releases и через Obtainium.
 - **Требования**: Android 8.0+ (`API 26+`); Android 10+ (`API 29+`) для нативного zero-copy конвейера Vulkan 1.1; Android 13+ (`API 33+`) для AGSL-преломления «Жидкого стекла». Все нативные библиотеки `.so` выровнены под **страницы памяти 16 КБ**.
 
 <details>
@@ -264,11 +265,13 @@
 </details>
 
 <details>
-<summary><strong>Сравнение редакций — GitHub Community и Google Play Store</strong></summary>
+<summary><strong>Сравнение редакций — GitHub Community и Google Play Store (пока недоступна)</strong></summary>
 
-| Возможность | Community Edition (`app.negai.player`) | Store Edition (`com.negai.player`) |
+> **Примечание:** версия для Google Play Store (`com.negai.player`) сейчас проходит закрытое тестирование и пока недоступна публично. Пока используйте GitHub Community Edition (`app.negai.player`) из GitHub Releases или Obtainium.
+
+| Возможность | Community Edition (`app.negai.player`) | Store Edition (`com.negai.player`, пока недоступна) |
 | :--- | :--- | :--- |
-| **Канал распространения** | GitHub Releases и Obtainium | Google Play Store |
+| **Канал распространения** | GitHub Releases и Obtainium | Google Play Store *(пока недоступна публично — закрытое тестирование)* |
 | **Ядро 4K HDR / Vulkan 1.1 / GLES 3.1 / `HRTF` плеера** | Включено | Включено |
 | **120+ языков мира и автоподбор внешних дорожек** | Включено | Включено |
 | **Negai Premium (`HQ/Ultra` апскейл, `60/Макс Гц` MEMC, `BWE` звук, стеклянные темы, палитры и профили папок)** | Разблокированы сразу | Разовая покупка **Negai Premium** через Google Play Billing |
