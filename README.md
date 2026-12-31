@@ -245,22 +245,22 @@ Exact file sizes and per-release checksums are always published in the [**Latest
 <details>
 <summary><strong>On-Demand AI Models Catalog (SHA-256 Verified · Hosted on Negai-Models)</strong></summary>
 
-Heavy neural weights stay out of the APK (`0 B` overhead until installed) and download on demand with SHA-256 verification and mirror fallback. Only the tiny 75 KB `ArtCNN C4F16 / DN / DS` weights (3 variants) are built in.
+Heavy neural weights stay out of the APK (`0 B` overhead until installed) and download on demand with SHA-256 verification. All files are hosted in [Negai-Models Releases](https://github.com/Poison5820/Negai-Models/releases); the full list with exact sizes and hashes is in the [Negai-Models README](https://github.com/Poison5820/Negai-Models#readme). Only the tiny 75 KB `ArtCNN C4F16 / DN / DS` weights (3 variants) are built in.
 
 | Model Pack | Category | Size | Delivery | License |
 | :--- | :--- | :--- | :--- | :--- |
-| **ArtCNN C4F16 / DN / DS** (`artcnn_c4f16{,_dn,_ds}_fp16.bin`) | Video Upscale (Standard / Denoise / Denoise+) | `75 KB` (3 variants) | Built-in | MIT |
-| **RIFE v4.25-lite** (`negai_rife_v425_lite_fp16.bin`) | Motion (MEMC) · default | `10.73 MB` | On-Demand / `.bin` import | MIT |
-| **RIFE v4.26** (`negai_rife_v426_fp16.bin`) | Motion (MEMC) · max cleanliness | `10.81 MB` | On-Demand / `.bin` import | MIT |
-| **NovaSR** (`novasr.onnx`) | Audio HF Restore | `0.22 MB` | On-Demand | Apache-2.0 |
-| **Silero VAD v6.3** (`silero_vad_16k_op15.onnx`) | Speech Auto-Sync | `1.19 MB` | On-Demand | MIT |
-| **MobileNetV4-Conv-Small** (`mobilenetv4_conv_small_int8`) | Visual Smart Skip &amp; Thumbs | `3.75 MB` | On-Demand | Apache-2.0 |
-| **OPUS-MT EN→RU INT8** (`opus_mt_en_ru_int8`) | Offline Translate | `108.67 MB` | On-Demand | Apache-2.0 |
-| **OPUS-MT RU→EN INT8** (`opus_mt_ru_en_int8`) | Offline Translate | `108.93 MB` | On-Demand | CC-BY-4.0 |
-| **OPUS-MT JA→EN INT8** (`opus_mt_ja_en_int8`) | Offline Translate | `135.1 MB` | On-Demand | Apache-2.0 |
-| **Utrobin VITS RU High** (`utrobin_ru_vits_high.onnx`) | Russian Neural Voiceover | `120.9 MB` | On-Demand | Apache-2.0 |
-| **KittenTTS v0.8 Nano** (`kitten_tts_v08_nano_en`) | English Voiceover (8 voices) | `57.26 MB` | On-Demand | Apache-2.0 |
-| **Kokoro-82M v1.0 INT8** (`kokoro_v1_int8_en`) | Studio English Voiceover (5 voices) | `90.57 MB` | On-Demand | Apache-2.0 |
+| **ArtCNN C4F16 / DN / DS** (`artcnn_c4f16{,_dn,_ds}_fp16.bin`) | Video Upscale (Standard / Denoise / Denoise+) | `75 KB (3 variants)` | Built-in | MIT |
+| **RIFE v4.25-lite** (`negai_rife_v425_lite_fp16.bin`) | Motion (MEMC) · default | `10.73 MiB` | On-Demand / `.bin` import | MIT |
+| **RIFE v4.26** (`negai_rife_v426_fp16.bin`) | Motion (MEMC) · max cleanliness | `10.81 MiB` | On-Demand / `.bin` import | MIT |
+| **NovaSR** (`novasr.onnx`) | Audio HF Restore | `0.22 MiB` | On-Demand | Apache-2.0 |
+| **Silero VAD v6.3** (`silero_vad_16k_op15.onnx`) | Speech Auto-Sync | `1.19 MiB` | On-Demand | MIT |
+| **MobileNetV4-Conv-Small** (`mobilenetv4_conv_small_int8.onnx`) | Visual Smart Skip &amp; Thumbs | `3.75 MiB` | On-Demand | Apache-2.0 |
+| **OPUS-MT EN→RU INT8** (`opus_en_ru_encoder_int8.onnx` + `opus_en_ru_decoder_merged_int8.onnx` + `opus_en_ru_vocab.json` + `opus_en_ru_sp_pieces.json`) | Offline Translate | `108.67 MiB` | On-Demand | Apache-2.0 |
+| **OPUS-MT RU→EN INT8** (`opus_ru_en_encoder_int8.onnx` + `opus_ru_en_decoder_merged_int8.onnx` + `opus_ru_en_vocab.json` + `opus_ru_en_sp_pieces.json`) | Offline Translate | `108.93 MiB` | On-Demand | CC-BY-4.0 |
+| **OPUS-MT JA→EN INT8** (`opus_ja_en_encoder_int8.onnx` + `opus_ja_en_decoder_merged_int8.onnx` + `opus_ja_en_vocab.json` + `opus_ja_en_sp_pieces.json`) | Offline Translate | `135.07 MiB` | On-Demand | Apache-2.0 |
+| **Utrobin VITS RU High** (`utrobin_ru_vits_high.onnx` + `utrobin_ru_vits_vocab.json`) | Russian Neural Voiceover | `120.93 MiB` | On-Demand | Apache-2.0 |
+| **KittenTTS v0.8 Nano** (`kitten_tts_nano_v0_8.onnx` + `kitten_tts_v0_8_voices.npz`) | English Voiceover (8 voices) | `57.26 MiB` | On-Demand | Apache-2.0 |
+| **Kokoro-82M v1.0 INT8** (`kokoro_v1_model_quantized.onnx` + 5 voices `kokoro_v1_{af_heart,af_bella,am_adam,bf_emma,bm_george}.bin`) | Studio English Voiceover (5 voices) | `90.57 MiB` | On-Demand | Apache-2.0 |
 
 </details>
 

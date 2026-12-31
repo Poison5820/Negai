@@ -245,22 +245,22 @@
 <details>
 <summary><strong>Каталог докачиваемых ИИ-моделей (проверка SHA-256 · Negai-Models)</strong></summary>
 
-Тяжёлые веса не раздувают APK (`0 Б` до установки) и загружаются по желанию с проверкой SHA-256 и резервным зеркалом. Встроенными остаются только сверхкомпактные веса `ArtCNN C4F16 / DN / DS` (`75 КБ`, 3 варианта).
+Тяжёлые веса не раздувают APK (`0 Б` до установки) и загружаются по желанию с проверкой SHA-256. Все файлы лежат в [релизах Negai-Models](https://github.com/Poison5820/Negai-Models/releases); полный список с точными размерами и хешами — в [README Negai-Models](https://github.com/Poison5820/Negai-Models#readme). Встроенными остаются только сверхкомпактные веса `ArtCNN C4F16 / DN / DS` (`75 КБ`, 3 варианта).
 
 | Пакет модели | Категория | Размер | Поставка | Лицензия |
 | :--- | :--- | :--- | :--- | :--- |
-| **ArtCNN C4F16 / DN / DS** (`artcnn_c4f16{,_dn,_ds}_fp16.bin`) | Апскейл видео (Стандарт / Шумодав / Шумодав+) | `75 КБ` (3 варианта) | Встроен | MIT |
-| **RIFE v4.25-lite** (`negai_rife_v425_lite_fp16.bin`) | Плавность (MEMC) · по умолчанию | `10.73 МБ` | По запросу / импорт `.bin` | MIT |
-| **RIFE v4.26** (`negai_rife_v426_fp16.bin`) | Плавность (MEMC) · макс. чистота | `10.81 МБ` | По запросу / импорт `.bin` | MIT |
-| **NovaSR** (`novasr.onnx`) | Реставрация ВЧ звука | `0.22 МБ` | По запросу | Apache-2.0 |
-| **Silero VAD v6.3** (`silero_vad_16k_op15.onnx`) | Авто-синхронизация речи | `1.19 МБ` | По запросу | MIT |
-| **MobileNetV4-Conv-Small** (`mobilenetv4_conv_small_int8`) | Визуальный Smart Skip и превью | `3.75 МБ` | По запросу | Apache-2.0 |
-| **OPUS-MT EN→RU INT8** (`opus_mt_en_ru_int8`) | Офлайн-перевод | `108.67 МБ` | По запросу | Apache-2.0 |
-| **OPUS-MT RU→EN INT8** (`opus_mt_ru_en_int8`) | Офлайн-перевод | `108.93 МБ` | По запросу | CC-BY-4.0 |
-| **OPUS-MT JA→EN INT8** (`opus_mt_ja_en_int8`) | Офлайн-перевод | `135.1 МБ` | По запросу | Apache-2.0 |
-| **Utrobin VITS RU High** (`utrobin_ru_vits_high.onnx`) | Русская нейро-озвучка | `120.9 МБ` | По запросу | Apache-2.0 |
-| **KittenTTS v0.8 Nano** (`kitten_tts_v08_nano_en`) | Английская озвучка (8 голосов) | `57.26 МБ` | По запросу | Apache-2.0 |
-| **Kokoro-82M v1.0 INT8** (`kokoro_v1_int8_en`) | Студийная английская озвучка (5 голосов) | `90.57 МБ` | По запросу | Apache-2.0 |
+| **ArtCNN C4F16 / DN / DS** (`artcnn_c4f16{,_dn,_ds}_fp16.bin`) | Апскейл видео (Стандарт / Шумодав / Шумодав+) | `75 КБ (3 варианта)` | Встроен | MIT |
+| **RIFE v4.25-lite** (`negai_rife_v425_lite_fp16.bin`) | Плавность (MEMC) · по умолчанию | `10.73 МиБ` | По запросу / импорт `.bin` | MIT |
+| **RIFE v4.26** (`negai_rife_v426_fp16.bin`) | Плавность (MEMC) · макс. чистота | `10.81 МиБ` | По запросу / импорт `.bin` | MIT |
+| **NovaSR** (`novasr.onnx`) | Реставрация ВЧ звука | `0.22 МиБ` | По запросу | Apache-2.0 |
+| **Silero VAD v6.3** (`silero_vad_16k_op15.onnx`) | Авто-синхронизация речи | `1.19 МиБ` | По запросу | MIT |
+| **MobileNetV4-Conv-Small** (`mobilenetv4_conv_small_int8.onnx`) | Визуальный Smart Skip и превью | `3.75 МиБ` | По запросу | Apache-2.0 |
+| **OPUS-MT EN→RU INT8** (`opus_en_ru_encoder_int8.onnx` + `opus_en_ru_decoder_merged_int8.onnx` + `opus_en_ru_vocab.json` + `opus_en_ru_sp_pieces.json`) | Офлайн-перевод | `108.67 МиБ` | По запросу | Apache-2.0 |
+| **OPUS-MT RU→EN INT8** (`opus_ru_en_encoder_int8.onnx` + `opus_ru_en_decoder_merged_int8.onnx` + `opus_ru_en_vocab.json` + `opus_ru_en_sp_pieces.json`) | Офлайн-перевод | `108.93 МиБ` | По запросу | CC-BY-4.0 |
+| **OPUS-MT JA→EN INT8** (`opus_ja_en_encoder_int8.onnx` + `opus_ja_en_decoder_merged_int8.onnx` + `opus_ja_en_vocab.json` + `opus_ja_en_sp_pieces.json`) | Офлайн-перевод | `135.07 МиБ` | По запросу | Apache-2.0 |
+| **Utrobin VITS RU High** (`utrobin_ru_vits_high.onnx` + `utrobin_ru_vits_vocab.json`) | Русская нейро-озвучка | `120.93 МиБ` | По запросу | Apache-2.0 |
+| **KittenTTS v0.8 Nano** (`kitten_tts_nano_v0_8.onnx` + `kitten_tts_v0_8_voices.npz`) | Английская озвучка (8 голосов) | `57.26 МиБ` | По запросу | Apache-2.0 |
+| **Kokoro-82M v1.0 INT8** (`kokoro_v1_model_quantized.onnx` + 5 голосов `kokoro_v1_{af_heart,af_bella,am_adam,bf_emma,bm_george}.bin`) | Студийная английская озвучка (5 голосов) | `90.57 МиБ` | По запросу | Apache-2.0 |
 
 </details>
 
