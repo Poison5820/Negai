@@ -222,7 +222,7 @@
 │     Media3 / ExoPlayer + GPU/DSP       │  │    Хранилище и сетевой стек    │
 │ · Vulkan 1.1 NDK / SPIR-V (Zero-Copy)  │  │ · DataStore + бэкап JSON       │
 │ · OpenGL ES 3.1 FP16 / Direct HWC HDR  │  │ · Room история и защита смен   │
-│ · ArtCNN · SGSR · Anime4K · FSR · MEMC │  │ · 120+ языков и парсер сабов   │
+│ · ArtCNN · SGSR · Anime4K · FSR · MEMC │  │ · Автовыбор дорожек и сабов    │
 │ · BDAV .m2ts · FFmpeg · KEMAR HRTF DSP │  │ · Rust P2P / TorrServer / DoH  │
 └────────────────────────────────────────┘  └────────────────────────────────┘
 ```
@@ -237,8 +237,8 @@
 
 - **Кодеки и контейнеры**: аппаратный приоритет для `H.264`, `HEVC Main10`, `VP9`, `AV1` (`Авто / HW+ / SW`), защита `Hi10P`, собственный 192-байтный демультиплексор **Blu-ray BDAV (`.m2ts` / `.ts`)** с PGS-субтитрами, `.mkv`, `.mp4`, `.mov`, `.webm`, `.avi`, HLS `.m3u8`, DASH `.mpd` и **3D SBS / TAB / Full-SBS**.
 - **HDR и цвет**: нативные `HDR10`, `HDR10+` (`KEY_HDR10_PLUS_INFO`), `HLG` (`arib-std-b67`) и `Dolby Vision` (Profile 5 / Profile 7 и 8 `BT.2390` / Profile 10 AV1) в режиме `COLOR_MODE_HDR` без принудительного задирания системной яркости.
-- **Аудио и многоканал**: 32-битный тракт с `FFmpeg` (`DTS`, `DTS-HD Master Audio 7.1`, `Dolby TrueHD + Atmos`, `EAC3`, `FLAC`, `Opus`, `Vorbis`), автоподключение внешних дорожек (`.mka`, `.flac`, `.aac`, `.ac3`, `.dts`) на 120+ языках, **ReplayGain / R128**, **BS2B** для наушников и ускорение через **Signalsmith Stretch** / **WSOLA**.
-- **10-полосный эквалайзер ISO в стиле Poweramp (`31 Гц – 16 кГц`)**: 9 акустически откалиброванных пресетов (`Ровный`, `Динамики`, `Диалоги`, `Кино`, `Аниме`, `Глубокий бас`, `Мягкий`, `Чёткость`, `Пользовательский`), отдельный вертикальный **Преамп** (`-12..+12 дБ`), сброс любой полосы в `0.0 дБ` по двойному нажатию, сохранение своих пресетов, автопривязка к устройствам вывода (Динамик, Проводные, Bluetooth, USB DAC), Авто-запас громкости и мгновенный A/B-обход.
+- **Аудио и многоканал**: 32-битный тракт с `FFmpeg` (`DTS`, `DTS-HD Master Audio 7.1`, `Dolby TrueHD + Atmos`, `EAC3`, `FLAC`, `Opus`, `Vorbis`), автоподключение внешних дорожек (`.mka`, `.flac`, `.aac`, `.ac3`, `.dts`) с автовыбором языка дорожек по ISO-кодам (130+ кодов), **ReplayGain / R128**, **BS2B** для наушников и ускорение через **Signalsmith Stretch** / **WSOLA**.
+- **10-полосный эквалайзер ISO в стиле Poweramp (`31 Гц – 16 кГц`)**: 9 акустически откалиброванных пресетов (`Ровный`, `Динамики`, `Диалоги`, `Кино`, `Аниме`, `Глубокий бас`, `Мягкий`, `Чёткость`, `Пользовательский`), отдельный вертикальный **Преамп** (`-12..+12 дБ`), сброс любой полосы в `0.0 дБ` по двойному нажатию, сохранение своих пресетов, автопривязка к устройствам вывода (Динамик, Проводные, Bluetooth, USB DAC), Авто-запас громкости и мгновенный A/B-обход. Дополнительно: **параметрический эквалайзер** с интерактивной кривой и 300 встроенными офлайн-профилями наушников **AutoEQ** (импорт/экспорт EqualizerAPO `.txt`) и **True-Peak лимитер** с упреждением (`-0.3` / `-1.0 dBTP` / выкл.).
 
 </details>
 
@@ -273,7 +273,7 @@
 | :--- | :--- | :--- |
 | **Канал распространения** | GitHub Releases и Obtainium | Google Play Store *(пока недоступна публично — закрытое тестирование)* |
 | **Ядро 4K HDR / Vulkan 1.1 / GLES 3.1 / `HRTF` плеера** | Включено | Включено |
-| **120+ языков мира и автоподбор внешних дорожек** | Включено | Включено |
+| **Автовыбор языка дорожек (ISO) и внешние аудио/субтитры** | Включено | Включено |
 | **Negai Premium (`HQ/Ultra` апскейл, `60/Макс Гц` MEMC, `BWE` звук, стеклянные темы, палитры и профили папок)** | Разблокированы сразу | Разовая покупка **Negai Premium** через Google Play Billing |
 | **Встроенный Rust P2P-движок и каталог индексаторов** | Включён (с настройкой и своими API) | Исключён по правилам Google Play (только пользовательские адреса) |
 | **Реклама и трекеры аналитики** | Отсутствуют | Отсутствуют |
@@ -291,6 +291,7 @@
 - **OpenCV DIS Optical Flow (Apache License 2.0)**: Пирамидальный оптический поток Dense Inverse Search (`dis_flow.cpp`, Kroeger et al., ECCV 2016) из [opencv/opencv](https://github.com/opencv/opencv) (Copyright © 2000–2024 Intel Corporation, OpenCV Foundation, ETH Zurich). См. [`licenses/LICENSE_OPENCV_DIS.txt`](licenses/LICENSE_OPENCV_DIS.txt).
 - **Qualcomm Snapdragon Game Super Resolution v1 (BSD-3-Clause License)**: Однопроходный мобильный направленный апскейлер на базе [SnapdragonStudios/snapdragon-gsr](https://github.com/SnapdragonStudios/snapdragon-gsr) (Copyright © 2023 Qualcomm Innovation Center, Inc.). См. [`licenses/LICENSE_QUALCOMM_SGSR.txt`](licenses/LICENSE_QUALCOMM_SGSR.txt).
 - **RIFE / Practical-RIFE (MIT License)**: Архитектура нейросетевой интерполяции кадров на базе [megvii-research/ECCV2022-RIFE](https://github.com/megvii-research/ECCV2022-RIFE) и [hzwer/Practical-RIFE](https://github.com/hzwer/Practical-RIFE) (Copyright © 2020–2024 Megvii Research &amp; Zhewei Huang). Конвертированные веса (`negai_rife_v425_lite_fp16.bin` и `negai_rife_v426_fp16.bin`) распространяются по лицензии MIT через [Poison5820/Negai](https://github.com/Poison5820/Negai) / [Negai-Models](https://github.com/Poison5820/Negai-Models). См. [`licenses/LICENSE_RIFE.txt`](licenses/LICENSE_RIFE.txt).
+- **DRBA / VS-DRBA (MIT License)**: 3-кадровый адаптер фазы по отношению дистанций движения для аниме на базе [routineLife1/DRBA](https://github.com/routineLife1/DRBA) и [routineLife1/VS-DRBA](https://github.com/routineLife1/VS-DRBA) (Copyright © 2025 routineLife1). См. [`licenses/LICENSE_DRBA.txt`](licenses/LICENSE_DRBA.txt).
 - **MIT KEMAR HRTF (MIT License)**: Бинауральные импульсные характеристики на базе [MIT Media Lab KEMAR HRTF](https://sound.media.mit.edu/resources/KEMAR.html) (Bill Gardner &amp; Keith Martin). См. [`licenses/LICENSE_MIT_KEMAR_HRTF.txt`](licenses/LICENSE_MIT_KEMAR_HRTF.txt).
 - **FFmpeg (GNU LGPL v2.1+)**: Многоканальное программное декодирование звука через расширение AndroidX Media3 без GPL-модулей. См. [`licenses/LICENSE_FFMPEG.txt`](licenses/LICENSE_FFMPEG.txt).
 - **libass (ISC License)**: Нативный рендерер разметки и тайпсеттинга субтитров ASS/SSA (`libass 0.17.5`). См. [`licenses/LICENSE_LIBASS.txt`](licenses/LICENSE_LIBASS.txt).

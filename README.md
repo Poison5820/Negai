@@ -222,7 +222,7 @@ Exact file sizes and per-release checksums are always published in the [**Latest
 │     Media3 / ExoPlayer + GPU/DSP       │  │   Persistence & Network Layer  │
 │ · Vulkan 1.1 NDK / SPIR-V (Zero-Copy)  │  │ · DataStore + JSON Backup      │
 │ · OpenGL ES 3.1 FP16 / Direct HWC HDR  │  │ · Room History & Resume Guard  │
-│ · ArtCNN · SGSR · Anime4K · FSR · MEMC │  │ · 120+ Languages & Subtitles   │
+│ · ArtCNN · SGSR · Anime4K · FSR · MEMC │  │ · ISO Track Auto-Select & Subs │
 │ · BDAV .m2ts · FFmpeg · KEMAR HRTF DSP │  │ · Rust P2P / TorrServer / DoH  │
 └────────────────────────────────────────┘  └────────────────────────────────┘
 ```
@@ -237,8 +237,8 @@ Exact file sizes and per-release checksums are always published in the [**Latest
 
 - **Video Codecs &amp; Containers**: Hardware-first `H.264`, `HEVC Main10`, `VP9`, `AV1` (`Auto / HW+ / SW`), `Hi10P` guard, dedicated 192-byte **Blu-ray BDAV (`.m2ts` / `.ts`)** demuxer with PGS subtitles, `.mkv`, `.mp4`, `.mov`, `.webm`, `.avi`, HLS `.m3u8`, DASH `.mpd`, and **3D SBS / TAB / Full-SBS**.
 - **HDR &amp; Color**: Native `HDR10`, `HDR10+` (`KEY_HDR10_PLUS_INFO`), `HLG` (`arib-std-b67`), and `Dolby Vision` (Profile 5 / Profile 7 &amp; 8 `BT.2390` / Profile 10 AV1) via native `COLOR_MODE_HDR` without forced system brightness overrides.
-- **Audio &amp; Multichannel**: 32-bit float chain with `FFmpeg` (`DTS`, `DTS-HD Master Audio 7.1`, `Dolby TrueHD + Atmos`, `EAC3`, `FLAC`, `Opus`, `Vorbis`), external track pairing (`.mka`, `.flac`, `.aac`, `.ac3`, `.dts`) across 120+ languages, **ReplayGain / R128**, **BS2B** crossfeed, and **Signalsmith Stretch** / **WSOLA** speed stretching.
-- **Poweramp-Style 10-Band ISO EQ (`31 Hz – 16 kHz`)**: 9 acoustically calibrated built-in presets (`Flat`, `Speakers`, `Dialogue`, `Cinema`, `Anime`, `Deep Bass`, `Warm`, `Clarity`, `Custom`), dedicated vertical **Preamp** (`-12..+12 dB`), double-tap `0.0 dB` fader reset, unlimited custom named presets, automatic per-output-device assignment (Speaker, Wired, Bluetooth, USB DAC), Auto Headroom, and instant A/B bypass.
+- **Audio &amp; Multichannel**: 32-bit float chain with `FFmpeg` (`DTS`, `DTS-HD Master Audio 7.1`, `Dolby TrueHD + Atmos`, `EAC3`, `FLAC`, `Opus`, `Vorbis`), external track pairing (`.mka`, `.flac`, `.aac`, `.ac3`, `.dts`) with ISO track language auto-selection (130+ language codes), **ReplayGain / R128**, **BS2B** crossfeed, and **Signalsmith Stretch** / **WSOLA** speed stretching.
+- **Poweramp-Style 10-Band ISO EQ (`31 Hz – 16 kHz`)**: 9 acoustically calibrated built-in presets (`Flat`, `Speakers`, `Dialogue`, `Cinema`, `Anime`, `Deep Bass`, `Warm`, `Clarity`, `Custom`), dedicated vertical **Preamp** (`-12..+12 dB`), double-tap `0.0 dB` fader reset, unlimited custom named presets, automatic per-output-device assignment (Speaker, Wired, Bluetooth, USB DAC), Auto Headroom, and instant A/B bypass. Also available: a **Parametric EQ** with an interactive curve and 300 built-in offline **AutoEQ** headphone profiles (plus EqualizerAPO `.txt` import/export), and a lookahead **True-Peak limiter** (`-0.3` / `-1.0 dBTP` / Off).
 
 </details>
 
@@ -273,7 +273,7 @@ Heavy neural weights stay out of the APK (`0 B` overhead until installed) and do
 | :--- | :--- | :--- |
 | **Distribution** | GitHub Releases &amp; Obtainium | Google Play Store *(not yet publicly available — closed testing)* |
 | **Core 4K HDR / Vulkan 1.1 / GLES 3.1 / `HRTF` Player** | Included | Included |
-| **120+ World Languages &amp; External Track Pairing** | Included | Included |
+| **ISO Track Language Auto-Select &amp; External Audio/Sub Pairing** | Included | Included |
 | **Negai Premium (`HQ/Ultra` Upscale, `60/Max Hz` MEMC, `BWE` Audio, Glass Themes, Dual Palettes &amp; Folder Profiles)** | Unlocked out of the box | Optional one-time **Negai Premium** unlock via Google Play Billing |
 | **Built-in Rust P2P Engine &amp; Indexer Catalog** | Included (configurable + custom APIs) | Omitted for Play Store policy compliance (user-configured endpoints only) |
 | **Ads &amp; User Tracking** | None | None |
@@ -291,6 +291,7 @@ Heavy neural weights stay out of the APK (`0 B` overhead until installed) and do
 - **OpenCV DIS Optical Flow (Apache License 2.0)**: Coarse-to-fine Dense Inverse Search (`dis_flow.cpp`, Kroeger et al., ECCV 2016) adapted from [opencv/opencv](https://github.com/opencv/opencv) (Copyright © 2000–2024 Intel Corporation, OpenCV Foundation, ETH Zurich). See [`licenses/LICENSE_OPENCV_DIS.txt`](licenses/LICENSE_OPENCV_DIS.txt).
 - **Qualcomm Snapdragon Game Super Resolution v1 (BSD-3-Clause License)**: Single-pass mobile directional spatial upscaler adapted from [SnapdragonStudios/snapdragon-gsr](https://github.com/SnapdragonStudios/snapdragon-gsr) (Copyright © 2023 Qualcomm Innovation Center, Inc.). See [`licenses/LICENSE_QUALCOMM_SGSR.txt`](licenses/LICENSE_QUALCOMM_SGSR.txt).
 - **RIFE / Practical-RIFE (MIT License)**: Neural frame interpolation architecture based on [megvii-research/ECCV2022-RIFE](https://github.com/megvii-research/ECCV2022-RIFE) and [hzwer/Practical-RIFE](https://github.com/hzwer/Practical-RIFE) (Copyright © 2020–2024 Megvii Research &amp; Zhewei Huang). Converted weights (`negai_rife_v425_lite_fp16.bin` and `negai_rife_v426_fp16.bin`) are distributed under the MIT License via [Poison5820/Negai](https://github.com/Poison5820/Negai) / [Negai-Models](https://github.com/Poison5820/Negai-Models). See [`licenses/LICENSE_RIFE.txt`](licenses/LICENSE_RIFE.txt).
+- **DRBA / VS-DRBA (MIT License)**: 3-frame distance-ratio anime cadence phase adjuster adapted from [routineLife1/DRBA](https://github.com/routineLife1/DRBA) and [routineLife1/VS-DRBA](https://github.com/routineLife1/VS-DRBA) (Copyright © 2025 routineLife1). See [`licenses/LICENSE_DRBA.txt`](licenses/LICENSE_DRBA.txt).
 - **MIT KEMAR HRTF (MIT License)**: Binaural spatial audio impulse responses derived from the [MIT Media Lab KEMAR HRTF Dataset](https://sound.media.mit.edu/resources/KEMAR.html) (Bill Gardner &amp; Keith Martin). See [`licenses/LICENSE_MIT_KEMAR_HRTF.txt`](licenses/LICENSE_MIT_KEMAR_HRTF.txt).
 - **FFmpeg (GNU LGPL v2.1+)**: Multichannel software audio decoding via AndroidX Media3 extension compiled strictly without GPL modules. See [`licenses/LICENSE_FFMPEG.txt`](licenses/LICENSE_FFMPEG.txt).
 - **libass (ISC License)**: Native ASS/SSA subtitle layout and typesetting renderer (`libass 0.17.5`). See [`licenses/LICENSE_LIBASS.txt`](licenses/LICENSE_LIBASS.txt).
